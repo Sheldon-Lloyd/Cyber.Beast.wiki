@@ -1,0 +1,1 @@
+The story takes place on a planet called earth like our on but the inhabitants have evolved from planets instead of animals. 
