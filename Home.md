@@ -2,7 +2,7 @@ Welcome to the Cyber.Beast wiki!
 
 Cyber.Beast is a creative commons webcomic that is meant to expanded upon.
 
-###The Concept
+### The Concept
 
 The concept reflects a future that could be possible on earth. Based on the rise of eSports and advancing technology like quantum computers. The threat of Ai requiring a universal basic income (UBI) and the potential impact cryptocurrency will have on the economy.
 
