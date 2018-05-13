@@ -1,9 +1,18 @@
 ## World
 The planet sits in a two star solar system orbiting them in a way that prevents night from ever occurring. It dos however have two moons causing quit frequent eclipses this is the only "night fall" that can be experienced.
 
-The inhabitants of the world call their planet earth like our own. These people aren't human as they have evolved from planets instead of animals.
+The planet only has a winter on the north and south poles. No one lives on these poles so people don't ever experience winter.
 
-The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dyrads they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
+The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals.
+
+## Inhabitants
+The planet doesn't have animals at least that is what they first thought. These the case up until craters started appearing on the. One day strange beast began to arise from the crater venturing in the cities. They could only be seen cybervators who feared them and called them Cyber.Beast. The citizens however could not see them think that its was all in the heads of the cybervators and were stigmatized because of this.
+
+Eventually these "imagined" Cyber.Beast began materializing wreaking havoc at times even destroying entire cities. They were unstoppable and would only stop after running out of energy only to start all over again once they were recharged.
+
+Eventually they began to see a pattern to these events
+
+The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
 
 There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
 
