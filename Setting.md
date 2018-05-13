@@ -12,6 +12,10 @@ Eventually these "imagined" Cyber.Beast began materializing wreaking havoc at ti
 
 Eventually they began to see a pattern to these events
 
+The first thing they noticed was that Cyber.Beast would never appear when their was no light. Cybervators claimed they all had the same reaccruing dream of be chased by cyber.beast. The same one that will eventually appear the day before it appears the same cybervator eatin in a dream would be eaten in real life. relatives eaten be a Cyber.Beast. The next day they were gone eaten by the Cyber.beast.
+
+
+
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
 
 There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
