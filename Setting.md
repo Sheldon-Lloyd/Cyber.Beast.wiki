@@ -1,5 +1,5 @@
 ## World
-The planet sits in a two star solar system orbiting them in a way that prevents night from ever occurring. It dos however have two moons causing quit frequent eclipses this is the only "night fall" that can be experienced.
+The planet sits in a 3 star solar system orbiting them in a way that prevents night from ever occurring. It dos however have two moons causing quit frequent eclipses this is the only "night fall" that can be experienced.
 
 The planet only has a winter on the north and south poles. No one lives on these poles so people don't ever experience winter.
 
@@ -14,7 +14,17 @@ Eventually they began to see a pattern to these events
 
 The first thing they noticed was that Cyber.Beast would never appear when their was no light. Cybervators claimed they all had the same reaccruing dream of be chased by cyber.beast. The same one that will eventually appear the day before it appears the same cybervator eatin in a dream would be eaten in real life. relatives eaten be a Cyber.Beast. The next day they were gone eaten by the Cyber.beast.
 
+This eventually gave cybervators a little more respect as they used them to predict when cyber.beast would attack
 
+how ever this respect was short live as they soon learned that the Cyber.Beast seemed to be attracted to the Cybervators. Where ever their were cybervators cyber.beast was sure to follow. This promopt the citzens to demanded that all cybervator be placed in the crater that cyber.beast came from. This is when the organization now known as stepped in to protect the cybervators they propsed that cybervators not be placed in the craters until they turned 18.
+
+For years the cybervators suffered died and perished down in these craters. That until they eventually turned on each other. In order to survive They began selectively sacrificing one sibling of families. The Cybervators would place them in the deepest most central parts of the craters.
+
+This is how the citizens of this world survived for hundreds of years until a major world war broke out.
+
+The Blue country though of a brilint stratgey turn turn the tides of the war by using cyber.beast.
+
+How? By freeing cybervators of enmemy cities using them as bate allowing the cyber.beast to destory these cities. among thier people they disquised it as freeing cybervators from oppresion when it was quit the opposite.
 
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
 
