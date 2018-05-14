@@ -16,13 +16,15 @@ The first thing they noticed was that Cyber.Beast would never appear when their 
 
 This eventually gave cybervators a little more respect as they used them to predict when cyber.beast would attack
 
-how ever this respect was short live as they soon learned that the Cyber.Beast seemed to be attracted to the Cybervators. Where ever their were cybervators cyber.beast was sure to follow. This promopt the citzens to demanded that all cybervator be placed in the crater that cyber.beast came from. This is when the organization now known as stepped in to protect the cybervators they propsed that cybervators not be placed in the craters until they turned 18.
+However this respect was short live as they soon learned that the Cyber.Beast seemed to be attracted to the Cybervators. Where ever their were cybervators cyber.beast was sure to follow. This promopt the citzens to demanded that all cybervator be placed in the crater that cyber.beast came from. This is when the organization now known as stepped in to protect the cybervators they propsed that cybervators not be placed in the craters until they turned 18.
 
 For years the cybervators suffered died and perished down in these craters. That until they eventually turned on each other. In order to survive They began selectively sacrificing one sibling of families. The Cybervators would place them in the deepest most central parts of the craters.
 
 This is how the citizens of this world survived for hundreds of years until a major world war broke out.
 
-The Blue country though of a brilint stratgey turn turn the tides of the war by using cyber.beast.
+The Blue country thought of a brilliant strategy turn turn the tides of the war by using cyber.beast.
+
+The Red country began to freeing Cybervator as they feel that it wrong to force them to live this way
 
 How? By freeing cybervators of enmemy cities using them as bate allowing the cyber.beast to destory these cities. among thier people they disquised it as freeing cybervators from oppresion when it was quit the opposite.
 
