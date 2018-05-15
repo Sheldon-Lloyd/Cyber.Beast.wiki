@@ -16,18 +16,23 @@ The first thing they noticed was that Cyber.Beast would never appear when their 
 
 This eventually gave cybervators a little more respect as they used them to predict when cyber.beast would attack
 
-However this respect was short live as they soon learned that the Cyber.Beast seemed to be attracted to the Cybervators. Where ever their were cybervators cyber.beast was sure to follow. This promopt the citzens of the red and black nations to demanded that all cybervators be placed in the crater that cyber.beast came from. 
+However this respect was short live as they soon learned the Cyber.Beast seemed to be attracted to the Cybervators. Where ever their were cybervators cyber.beast was sure to follow. This promopt the citzens of the red and black nations to demanded all Cybervators be placed in the crater that cyber.beast came from. 
 
-Many of the red nation was not OK with this which sparked a civil war among them.
-The black nation helped the red nation to surprise them.
+This sparked a civil war in the Black nation among the Cybervators and citizens.
 
-For years the cybervators suffered died and perished down in these craters. That until they eventually turned on each other. In order to survive They began selectively sacrificing one sibling of families. The Cybervators would place them in the deepest most central parts of the craters.
+The white nation takes it upon their self to aid the Black cybervators to save them from oppression. They trained and gave them with weapons that they purchased from the green nation but supplied by the Blue Nation. The Red nation recognizes that the weapons are coming from the Blue nation and they decide to help the Black nation sending their troops. With the rebels now being at a disadvantage goes all in.
+
+The green nation stops suppling the White nation instead giving the Blue nat
+
+At this point the Blue nation joins 
+
+For years the cybervators suffered died and perished down in these craters. That was until they eventually turned on each other. In order to survive They began selectively sacrificing one sibling of families. The Cybervators would place them in the deepest most central parts of the craters.
 
 This is how the citizens of this world survived for hundreds of years until a major world war broke out.
 
 The Blue country thought of a brilliant strategy turn turn the tides of the war by using cyber.beast.
 
-The Red country began to freeing Cybervator as they feel that it wrong to force them to live. This this had an unintended consequence in that freeing cybervator also meant letting lose the cyber.beast 
+The Red country began to freeing Cybervator as they feel that it's wrong to force them to live. This this had an unintended consequence in that freeing cybervator also meant letting lose the cyber.beast 
 
 How? By freeing cybervators of enmemy cities using them as bate allowing the cyber.beast to destory these cities. among thier people they disquised it as freeing cybervators from oppresion when it was quit the opposite.
 
