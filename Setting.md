@@ -22,17 +22,21 @@ This sparked a civil war in the Black nation among the Cybervators and citizens.
 
 The white nation takes it upon their self to aid the Black cybervators to save them from oppression. They trained and gave them with weapons that they purchased from the green nation but supplied by the Blue Nation. The Red nation recognizes that the weapons are coming from the Blue nation and they decide to help the Black nation sending their troops. With the rebels now being at a disadvantage goes all in.
 
-The green nation stops suppling the White nation instead giving the Blue nat
+The green nation stops suppling the White nation instead giving the Blue nations weapons to the red nation and manipulates the red nation into attacking the Blue nation. This sparks a full world war as The Blue nation attack the Green nation as they no that it is their fault all the while defending their self against the red nation.
 
-At this point the Blue nation joins 
+The Blue nation knows that they will lose the war if they don't come up with a way to turn the tides. Taking into account the cyber.beast attacks the Blue nation decides to help the white nation.
+
+The plan is to harness the cyber.beast by placing them in the cybervators. Byt it has to be done before they hit puberty and it has 99.9% fail rate and if the implantation doesn't work the cybervator will die.
+
+They don't want to sacrifice their own Cybervators so they secretly use the cybervators of the red and black nations. 1000's of them die before they finally create the first Cybervator Bursun who almost single handily takes down the black nation.
 
 For years the cybervators suffered died and perished down in these craters. That was until they eventually turned on each other. In order to survive They began selectively sacrificing one sibling of families. The Cybervators would place them in the deepest most central parts of the craters.
 
 This is how the citizens of this world survived for hundreds of years until a major world war broke out.
 
-The Blue country thought of a brilliant strategy turn turn the tides of the war by using cyber.beast.
+The White country began to freeing Cybervator as they feel that it's wrong to force them to live. This this had an unintended consequence in that freeing cybervator also meant letting lose the cyber.beast 
 
-The Red country began to freeing Cybervator as they feel that it's wrong to force them to live. This this had an unintended consequence in that freeing cybervator also meant letting lose the cyber.beast 
+The Blue country thought of a brilliant strategy turn turn the tides of the war by using cyber.beast.
 
 How? By freeing cybervators of enmemy cities using them as bate allowing the cyber.beast to destory these cities. among thier people they disquised it as freeing cybervators from oppresion when it was quit the opposite.
 
