@@ -3,7 +3,7 @@ The planet sits in a 3 star solar system orbiting them in a way that prevents ni
 
 The planet only has a winter on the north and south poles. No one lives on these poles so people don't ever experience winter.
 
-The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals.
+The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy.
 
 ## Inhabitants
 The planet doesn't have animals at least that is what they first thought. These the case up until craters started appearing on the. One day strange beast began to arise from the crater venturing in the cities. They could only be seen cybervators who feared them and called them Cyber.Beast. The citizens however could not see them think that its was all in the heads of the cybervators and were stigmatized because of this.
