@@ -6,6 +6,14 @@ The planet only has a winter on the north and south poles. No one lives on these
 The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy.
 
 ## Inhabitants
+The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
+
+There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
+
+There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
+
+The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specficly for the cyberbeast who are attracted to the energy that radiates within these tails
+
 The planet doesn't have animals at least that is what they first thought. These the case up until craters started appearing on the. One day strange beast began to arise from the crater venturing in the cities. They could only be seen cybervators who feared them and called them Cyber.Beast. The citizens however could not see them think that its was all in the heads of the cybervators and were stigmatized because of this.
 
 Eventually these "imagined" Cyber.Beast began materializing wreaking havoc at times even destroying entire cities. They were unstoppable and would only stop during eclipses.
@@ -34,23 +42,8 @@ The Blue country thought of a brilliant strategy turn turn the tides of the war 
 
 The plan ― harness the cyber.beast by placing them in the cybervators. This had to be done before they hit puberty and it had 99.9% fail rate and if the implantation doesn't work the cybervator will die.
 
-They don't want to sacrifice their own Cybervators so they secretly use the cybervators of the red and black nations. 1000's of them die before they finally created the first Cybervator Bursun who almost single handily takes down the black nation.
+They don't want to sacrifice their own Cybervators so they secretly use the cybervators of the red and black nations. Among their people they disguised it as freeing cybervators from oppression. when it was quit the opposite. Thousand's of them died before they finally created the first Cybervator Bursun who almost single handily takes down the black nation.
 
 This power allowed Bursun and the rest of the cybervators to not only gain freedom but to become the new elites and leaders of a new world order.
 
 Years after the wars the world has united into a borderless world devoid of conflict. What is left of the war is BluNet and ReNet to companies who's roots come from the blue and red nations.
-
-
-This is how the citizens of this world survived for hundreds of years until a major world war broke out.
-
-
-
-How? By freeing cybervators of enmemy cities using them as bate allowing the cyber.beast to destory these cities. among thier people they disquised it as freeing cybervators from oppresion when it was quit the opposite.
-
-The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
-
-There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
-
-There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
-
-The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specficly for the cyberbeast who are attracted to the energy that radiates within these tails
