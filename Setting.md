@@ -12,8 +12,16 @@ There are 5 races that are classified by the color of their hair, eyes, and ears
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
 
-The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specficly for the cyberbeast who are attracted to the energy that radiates within these tails
+The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails.
 
+### Red
+### Green
+### Blue
+### Black
+### White
+### Cybervators
+
+## History
 The planet doesn't have animals at least that is what they first thought. These the case up until craters started appearing on the. One day strange beast began to arise from the crater venturing in the cities. They could only be seen cybervators who feared them and called them Cyber.Beast. The citizens however could not see them think that its was all in the heads of the cybervators and were stigmatized because of this.
 
 Eventually these "imagined" Cyber.Beast began materializing wreaking havoc at times even destroying entire cities. They were unstoppable and would only stop during eclipses.
@@ -44,6 +52,6 @@ The plan ― harness the cyber.beast by placing them in the cybervators. This ha
 
 They don't want to sacrifice their own Cybervators so they secretly use the cybervators of the red and black nations. Among their people they disguised it as freeing cybervators from oppression. when it was quit the opposite. Thousand's of them died before they finally created the first Cybervator Bursun who almost single handily takes down the black nation.
 
-This power allowed Bursun and the rest of the cybervators to not only gain freedom but to become the new elites and leaders of a new world order.
+This power allowed Bursun and the rest of the cybervators to not only gain freedom, but to become the new elites and leaders of a new world order.
 
 Years after the wars the world has united into a borderless world devoid of conflict. What is left of the war is BluNet and ReNet to companies who's roots come from the blue and red nations.
