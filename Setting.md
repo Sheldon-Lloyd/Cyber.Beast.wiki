@@ -3,7 +3,7 @@ The planet sits in a 3 star solar system orbiting them in a way that prevents ni
 
 The planet only has a winter on the north and south poles. No one lives on these poles so people don't ever experience winter.
 
-The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy.
+The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy. They have wooden bones
 
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
@@ -15,7 +15,8 @@ There are two classes of people. Citizens who are the majority and Cybervators w
 The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails.
 
 ### Red
-They have red, hair, eyes, and ears and tend to be shorter in stature compared to others
+**Physical description:**
+They have red hair, eyes, and ears and tend to be shorter in stature compared to others
 
 They can see seconds into the future but can only see one possible future this what makes them more impulsive, acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. 
 
