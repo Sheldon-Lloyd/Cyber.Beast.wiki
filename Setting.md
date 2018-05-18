@@ -31,7 +31,7 @@ Offense: Attacks are widespread affecting all of an opponents armor at once. The
 Defense:Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
 
 ### Green
-They look into others past and like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. They are often savvy in things of the past as they do a lot of research from the past. Not having an affinity to any cyber.beast in particular using the one that fits the strategy and situation.
+They look into others past and like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. They are often savvy in things of the past as they do a lot of research from the past. 
 
 **Physical description:**
 They have green hair, eyes, and ears and tend to be average in stature compared to others
@@ -43,13 +43,33 @@ Using trickery, traps and a midrange fighting style enables them to contain and 
 
 It can detach while linked by an energy rope/vine and will have a weapon in its mouth. Once the weapon is taken out of the mouth it can be triggered to explode at any time by the user. It can be left in the ground or wall and also placed in a directly in another cybervator. If it's placed in a cybervator it will automatically activate its ability. The kind a cybervator can have is numerous depending on the cyber.beast (draining or stealing energy and making opponent weaker or slower, etc),  The ability will last for a length of time depending on the power level of the cybervator using it. The person that set the trap can also trigger it to just explode before the time limit is over. When it is not placed directly on another fighter but instead on the ground or wall it will attach itself when it's in close proximity of said opponent. It is usually placed in the back making it harder to notice and reach. Once a vine trap is released it can’t used until the cybervator recharges while not fighting. Normal a cyber.beast takes control of a Cybervators body and is guided by emotion but their vine is controlled with their emotion, rather than their body.
 
+They charge their weapon by putting it in the mouth of their Cyber.Beast they are using.
+
 Although they may seem over powered the down side is that when they start out they have lower skill which takes longer to develop since the cyber.beast does not assist them as much.
 
 Offense: they set unique traps depending on and to their cyber.beast. They can create an illusion duplicate embedded with traps which can also have the elements of an complement element of an ally. A signature move is throwing opponents in air with then attacking with cyber.beast to hit them or pull them back down slamming them into the ground. Green Cybervators that fly will wrap their opponent's throat with a string flying them to the air then sling them back to the ground
 
 Defense: grappling(judo) blocks to pull long range opponents towards them and throw short range opponents away. Traps, illusions and duplicates are also apart of their defense.
 
+**Cyber.Beast Affinity:**
+Not having an affinity to any cyber.beast in particular using the one that fits the strategy and situation.
+
 ### Blue
+They​ ​can​ ​see​ ​two​ ​possible​ ​futures​. They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
+
+Fighting Style
+They form their cyber.beast and element on their legs. They​ ​fight​ ​in​ ​a passive​ ​style, they'll use close to mid range fast past style that focuses on counter moves and dodging rather than heavy defense. Given that they use their legs to fight they aren’t good at close quarter combat. The main reason being that they use distance and their perception of time​ ​slowing​ ​down​ ​for​ ​them​ ​​plan and then react to attacks. This​ ​ ​makes​ ​them are​ ​more​ ​tactical​ ​when​ ​fighting​ ​as​ ​they​ ​must​ ​decide​ ​which​ ​future to act on.​ ​
+
+Because they form ​Cyber.Best​ ​Elimiters​ ​around​ ​their​ ​lower​ ​body​ ​they have higher​ ​utilization of their brain capacities while fight compared to Red Cybervators​. ​They​ ​make​ ​each attack​ ​with​ ​precision​ ​and can render slicing elements through their kicks.
+
+
+Offense: Attack primarily with their feet but in a tactical manner
+
+Defense: dodging and counterattack
+
+**Cyber.Beast Affinity:**
+They have an affinity for using cyber.beast with high speed and like to divert the most of their energy toward speed
+
 ### Black
 ### White
 ### Cybervators
