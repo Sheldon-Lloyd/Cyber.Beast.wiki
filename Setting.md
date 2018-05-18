@@ -8,6 +8,8 @@ The inhabitants of the world call their planet earth like our own. Despite calli
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
 
+The average height 6'-5" for men and 6'-0" for women.
+
 There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
@@ -15,10 +17,10 @@ There are two classes of people. Citizens who are the majority and Cybervators w
 The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails.
 
 ### Red
+They can see seconds into the future but can only see one possible future this what makes them more impulsive, acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. 
+
 **Physical description:**
 They have red hair, eyes, and ears and tend to be shorter in stature compared to others
-
-They can see seconds into the future but can only see one possible future this what makes them more impulsive, acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. 
 
 **Fighting style for cybervators:**
 Both hands can emit energy but it gets a large amount since no other part of their body has it. Most if their energy when they are synergized forms around their upper body utilizing its abilities and elements at high capacities. Red class fighters are often aggressive,  due to the Cyber.Beast synergising  closer to their head. They have an affinity for using cyber.beast with high strength and like to divert the most of their energy toward strength
@@ -30,7 +32,10 @@ Defense:Their defensive strategy is blocking attacks with attacks. Focusing on c
 
 ### Green
 They like to control the situation at hand send will do anything to achieve their goal, often misleading and manipulating others doing so. Often takes on managerial roles and jobs with high responsibly. They enjoy dealing with money and keeping things in line. They are often unliked but listened to regardless. They are often savvy in things of the past as they do a lot of research from the past. They don't have any cyber.beast particular afity and will use whatever strategy that fits the situation
-Fighting Style
+
+**Physical description:**
+They have green hair, eyes, and ears and tend to be average in stature compared to others
+**Fighting Style:**
 Since they can see into past of their opponent and will use it to strategize so they are slower to react but makes up for it with their traps and grappling fighting style without knowing the future but only someone's past they tend to be untrusting of others. Green style fighter can trick rgb fighters cyber.beast by creating illusions, since b&w fighters don’t have blinders they can see through illusions with their visors and they try to warn their partner before it’s too late the do side is that when they start out they have lower skill and take longer to develop since the cyber.beat does not assist them as much. Midrange style that try to contain and slow down their opponent, as well as using trickery and traps. If they have the rebound/absorb ability the rebound and poison instead of healing others. They can only render their element on one limb at a time, they don't have a blinder hood because instead of sitting on the back ―the CSD rendered as the head of the cyberbeast― sits on the elemender limb of the cyberbeast element to compensate they wear a visor. It can detach while linked by an energy rope/vine and will have a weapon in its mouth. Once the vine weapon is taken out of the mouth it can be triggered to explode at any time by the user. It can be left in the ground or wall and also placed in a directly in another cybervator. If placed in a cybervator it will automatically activate its ability, which is numerous depending on the cyber.beast (draining/stealing energy, making opponent weaker, or slower…)  lasting for a length of time depending on the power level of the cybervator using it. The person that set the trap can also trigger it to just explode. When it is not placed directly on another fighter but instead on the ground or wall it will attach itself when in close proximity of said opponent. It is usually placed in the back making it harder to notice and reach. Once a vine trap is released it can’t used until the cybervator recharges while not fighting. Their vine is guided with their emotion, rather than their body
 
 Offense: they set different traps depending on and unique to their cyber.beast they can create an illusion duplicate embedded with traps these which can also have the elements of an complement element of an ally. Throwing opponent in air with elemender gauntlet then attacking with cyber.beast hit them or slamming them back to the ground. Cybervators that fly will wrap their opponent's throat with a string flying them to the air then sling them back to the ground
