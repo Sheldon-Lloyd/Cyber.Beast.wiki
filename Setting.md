@@ -17,7 +17,7 @@ There are two classes of people. Citizens who are the majority and Cybervators w
 The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails.
 
 ### Red
-They can see seconds into the future but can only see one possible future this what makes them more impulsive, acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. 
+They can see seconds into the future but can only see one possible future this what makes them more impulsive, acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. Being emotional makes them easy to manipulate even though despite not trusting authority.
 
 **Physical description:**
 They have red hair, eyes, and ears and tend to be shorter in stature compared to others
@@ -31,7 +31,7 @@ Offense: Attacks are widespread affecting all of an opponents armor at once. The
 Defense:Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
 
 ### Green
-They like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. 
+They like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles as well as marketing and selling to individuals. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. 
 
 **Physical description:**
 They have green hair, eyes, and ears and tend to be average in stature compared to others
@@ -64,7 +64,6 @@ They form their cyber.beast and element on their legs. They​ ​fight​ ​in
 
 Because they form ​Cyber.Best​ ​Elimiters​ ​around​ ​their​ ​lower​ ​body​ ​they have higher​ ​utilization of their brain capacities while fight compared to Red Cybervators​. ​They​ ​make​ ​each attack​ ​with​ ​precision​ ​and can render slicing elements through their kicks.
 
-
 Offense: Attack primarily with their feet but in a tactical manner
 
 Defense: dodging and counterattack
@@ -74,7 +73,7 @@ They have an affinity for using cyber.beast with high speed and like to divert t
 
 ### Black
 They are very protective but this is usually limited to their own people or people considered to be apart of their tribe.
-Because they're also very observant they are best in law enforcement medicine, and marketing and selling product to individuals. They overlook things around them giving advice. 
+Because they're also very observant they are best in law enforcement and nursing. They overlook things around them giving advice. 
 
 **Fighting Style:**
 Defensive style of fighting with the model being a the best offense is a good defense, allowing their opponent the wear out before they do. They as absorb most damage from attacks as energy. Although they can hold their own ground defending their self they are best when protecting team members. Black cybervators can fully tame Cyber.Beast commanding it at distance to act as a shield or a battering ram. This allows them to charge although at a slow rate with a constant flow of their energy without detaching their cyber.beast. Black Cybervators usually are only used as support fighters using their Cyber.Beast to shield teammates. Black Cybervators can also fuse their Cyber.Beast with others. Giving other Cybervators their Elements and abilities for a brief period. It can also boost team members speed and strength with the extra energy they give them. If they have a complement element it gives the user an added boost and vice versa if it is weakness. When a barrier/shield is activated it last until it runs out of energy or is broken. They can absorb and attacks it reuse it for teammates or their self. When teammates are behind the front lines they provide weapon/cyber.beast exchange when someone is recharging.
@@ -87,13 +86,12 @@ Defense: When teammates are recharging Black Cybervators provide a shield defend
 They have an affinity for using cyber.beast with strong Q-Fields and like to divert the most of their energy toward strength
 
 ### White
-Great with people and observant they are an analytical type that strategize and plans ahead. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life. They are the scientist and analytical thinkers. They are often savvy in things of the past as they do a lot of research from the past. 
+They are protective but does not discriminate although they prefer to protect the weak. This makes them Great with people and observant they are an analytical type that strategize and plans ahead. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life. They are the doctors, surgens, scientist, and analytical thinkers. They are often savvy in things of the past as they do a lot of research from the past. 
 
-Fighting Style
-When fighting or performing other task they are very inefficient at using energy as every shot they take uses up 20% of their energy. Because of this they strategize and plans ahead before making an attack. They are best when giving long range support taking out enemies from a distance. While an ally is on the sidelines they can combine their elements and abilities to attack with. Although their Cyber.Beast are essentially sniper riffles it also doubles as a short range weapon. Using it as a short range weapon is more efficient although damage dealt is minimum. They can also use it to block attack which can rebound the damage back but it requires a great amount of precision. The big drawback of snipping is that they must recharge for long time intervals after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks.
-they can use the elements of their teammates and they can see the past which they use to strategize what their opponent might do
+**Fighting Style:**
+When fighting or performing other attacks they are very inefficient at using energy as every shot they take uses up 20% of their energy. Because of their ability to see the past of others they can strategize and plan around it before making an attack. They are best when giving long range support taking out enemies from a distance. While an ally is on the sidelines they can combine their elements and abilities to attack with. Although their Cyber.Beast are essentially sniper riffles it also doubles as a short range weapon. Using it as a short range weapon is more efficient although damage dealt is minimum. They can also use it to block attack which can rebound the damage back but it requires a great amount of precision. The big drawback of snipping is that they must recharge for long time intervals after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks. Their vision and precession makes prefect for the job of disarming traps and removing poisons created by Green Cybervators.
 
-Offense: they prefer to attack from a distance but can fight up close with their weapon that doubles as a gun. Their long range attacks will either be a power one shot if they favor strength or rapid fire in one succession  if they favor speed. They can also make the powershot separate in mid air into a rapid fire shot
+Offense: they prefer to attack from a distance but can fight up close with their weapon that doubles as a gun. Their long range attacks will either be one power shot if they favor strength or rapid fire in one succession  if they favor speed. They can also make the power shot separate in mid air into a rapid fire shot
 
 Defense: They will use their weapon to block and retreating to attack with long range attacks.
 
