@@ -31,7 +31,7 @@ Offense: Attacks are widespread affecting all of an opponents armor at once. The
 Defense:Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
 
 ### Green
-They look into others past and like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. They are often savvy in things of the past as they do a lot of research from the past. 
+They like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. 
 
 **Physical description:**
 They have green hair, eyes, and ears and tend to be average in stature compared to others
@@ -39,7 +39,7 @@ They have green hair, eyes, and ears and tend to be average in stature compared 
 **Fighting Style:**
 they see into a person’s past to strategize and choose each one this is started before fight even begins.
 
-With the ability to see into past of their opponent they will use it to strategize. This makes them slower to react but makes up for it with their traps and grappling fighting style. Without knowing the future only someone's past they tend to be untrusting of others. Green style fighter can trick red, black, white, and blue Cybervators by creating illusions. Since they don’t have blinders these illusions don't work on them. They can see through illusions with their visors and they try to warn their partner before it’s too late. 
+With the ability to link with Red and Blue Cybervator ability to see the future and Black and white ability see into past of their opponent. They will use this information to strategize and lead the team. This makes them slower to react but they make up for it with their traps and grappling fighting style. Without knowing the future only someone's past they tend to be untrusting of others. Green style fighter can trick red, black, white, and blue Cybervators by creating illusions. Since they don’t have blinders these illusions don't work on them. They can see through illusions with their visors and they try to warn their partner before it’s too late. 
 
 Using trickery, traps and a midrange fighting style enables them to contain and slow down their opponent. If they have the rebound/absorb ability the rebound and poison instead of healing others. They can only render their element on one limb at a time, they don't have a blinder hood. This is because instead of sitting on their  back the CSD rendered as the head of the cyberbeast― sits on the limb of the Cybervator's element to compensate they wear a visor. 
 
@@ -74,34 +74,31 @@ They have an affinity for using cyber.beast with high speed and like to divert t
 
 ### Black
 They are very protective but this is usually limited to their own people or people considered to be apart of their tribe.
-They are very observant thus they are best in law enforcement medicine, and marketing and selling product to individuals. They overlook things around them giving advice. 
-
+Because they're also very observant they are best in law enforcement medicine, and marketing and selling product to individuals. They overlook things around them giving advice. 
 
 **Fighting Style:**
-Defensive style of fighting with the model being a the best offense is a good defense, allowing their opponent the wear out before they do. They as absorb most damage from attacks as energy. Although they can hold their own ground defending their self they are best when protecting team members. Black cybervators can fully tame Cyber.Beast commanding it at distance to act as a shield or a battering ram. The only problem is that it can only be used in short bouts and then must be recharged as it uses every once of energy given to it. Because of this Black Cybervators usually are only used as support fighters using their Cyber.Beast to shield teammates. Black Cybervators can also fuse their Cyber.Beast with others. Giving other Cybervators their Elements and abilities for a brief period, they can also boost team members speed and strength with the extra energy they give them. When a barrier/shield is activated it last until it runs out of energy or is broken. They can absorb and attacks it reuse it for teammates or their self
+Defensive style of fighting with the model being a the best offense is a good defense, allowing their opponent the wear out before they do. They as absorb most damage from attacks as energy. Although they can hold their own ground defending their self they are best when protecting team members. Black cybervators can fully tame Cyber.Beast commanding it at distance to act as a shield or a battering ram. This allows them to charge although at a slow rate with a constant flow of their energy without detaching their cyber.beast. Black Cybervators usually are only used as support fighters using their Cyber.Beast to shield teammates. Black Cybervators can also fuse their Cyber.Beast with others. Giving other Cybervators their Elements and abilities for a brief period. It can also boost team members speed and strength with the extra energy they give them. If they have a complement element it gives the user an added boost and vice versa if it is weakness. When a barrier/shield is activated it last until it runs out of energy or is broken. They can absorb and attacks it reuse it for teammates or their self. When teammates are behind the front lines they provide weapon/cyber.beast exchange when someone is recharging.
 
-Offense: bouncing attacks back at opponent and using their shield to ram their opponent
+Offense: Using their shield to ram their opponent. They also give teammates they carry some of their energy and if it is a 
 
-Defense: when defending they are normally the one behind the shield and will provide aid in the form of shields, and providing weapon exchange when someone is recharging. They also give the persons weapon they carry some of their element and if it is a complement element it gives the user an added boost. This is a result of the fact they can charge weapons with their energy to use it without attaching it
-
-Hacking: they will hack whenever taking or sending large amounts of data is involved they often send large files the overloads the system and when unleashed synergy with Cyber.Beast of any kind is impossible to their advantage as they can escape without being attack since normal Cyber.Beast attacks don’t work on them. In cyberspace they have the ability to compress, store, and carry mass amounts of data so they are best on missions when they need to carry a lot of data or in the workforce they are transporters. Because of this they can carry more cyber tactics or items for cyberbeast and carry large viruses or steal large files.
+Defense: When teammates are recharging Black Cybervators provide a shield defending and will provide support to Cybervator engaged in combat with shields.
 
 **Cyber.Beast Affinity:**
 They have an affinity for using cyber.beast with strong Q-Fields and like to divert the most of their energy toward strength
 
 ### White
-great with people and observant 
-Analytical type that strategize and plans ahead. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life. They have an affinity for using cyber.beast with high strong Q-fields and like to divert most of their energy toward speed
+Great with people and observant they are an analytical type that strategize and plans ahead. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life. They are the scientist and analytical thinkers. They are often savvy in things of the past as they do a lot of research from the past. 
 
 Fighting Style
-When fighting or performing other task they are very inefficient at using energy. While an ally is on the sidelines they can also use their elements and abilities to attack with but the key is that they are in the shield bubble with them. They strategize and plans ahead before making an attack they are best at giving long range support taking out enemies from a distance. These are the scientist and analytical thinkers. These are the Snipers on the team they can only use Cyber.Beast with gun type Elimiter mediums that doubles as a short range weapon, shots fired from these weapons are at 100% capacity. The only drawback is that it must be charged for long intervals of time after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks.
+When fighting or performing other task they are very inefficient at using energy as every shot they take uses up 20% of their energy. Because of this they strategize and plans ahead before making an attack. They are best when giving long range support taking out enemies from a distance. While an ally is on the sidelines they can combine their elements and abilities to attack with. Although their Cyber.Beast are essentially sniper riffles it also doubles as a short range weapon. Using it as a short range weapon is more efficient although damage dealt is minimum. They can also use it to block attack which can rebound the damage back but it requires a great amount of precision. The big drawback of snipping is that they must recharge for long time intervals after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks.
 they can use the elements of their teammates and they can see the past which they use to strategize what their opponent might do
 
 Offense: they prefer to attack from a distance but can fight up close with their weapon that doubles as a gun. Their long range attacks will either be a power one shot if they favor strength or rapid fire in one succession  if they favor speed. They can also make the powershot separate in mid air into a rapid fire shot
 
-Defense: retreating then attacking with long range attack
-                                                                                                                                                                              
-Hacking: they will hack when puzzle needs to be broken, or they need to steal a code for something. They then relay this to the other teams on missions in that same tower in cyberspace or for later use for their missions. It is also known as key-logging. Some time this puzzles are scattered other times it's in one place depending on security. They also reconfigure software to act in their favor
+Defense: They will use their weapon to block and retreating to attack with long range attacks.
+
+**Cyber.Beast Affinity:**
+They have an affinity for using cyber.beast with high strong Q-fields and like to divert most of their energy toward speed
 
 ### Cybervators
 
