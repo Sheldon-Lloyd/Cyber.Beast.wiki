@@ -91,9 +91,11 @@ They are protective but does not discriminate although they prefer to protect th
 **Fighting Style:**
 When fighting or performing other attacks they are very inefficient at using energy as every shot they take uses up 20% of their energy. Because of their ability to see the past of others they can strategize and plan around it before making an attack. They are best when giving long range support taking out enemies from a distance. While an ally is on the sidelines they can combine their elements and abilities to attack with. Although their Cyber.Beast are essentially sniper riffles it also doubles as a short range weapon. Using it as a short range weapon is more efficient although damage dealt is minimum. They can also use it to block attack which can rebound the damage back but it requires a great amount of precision. The big drawback of snipping is that they must recharge for long time intervals after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks. Their vision and precession makes prefect for the job of disarming traps and removing poisons created by Green Cybervators.
 
+Their repulsion ability enables them to fly when they are equip with a cyber.beast with the ability to fly. However when in flight the Cyber.Beast can't be used as a weapon.
+
 Offense: they prefer to attack from a distance but can fight up close with their weapon that doubles as a gun. Their long range attacks will either be one power shot if they favor strength or rapid fire in one succession  if they favor speed. They can also make the power shot separate in mid air into a rapid fire shot
 
-Defense: They will use their weapon to block and retreating to attack with long range attacks.
+Defense: They will use their weapon to block rebounding attacks and then retreating to attack with long range attacks. 
 
 **Cyber.Beast Affinity:**
 They have an affinity for using cyber.beast with high strong Q-fields and like to divert most of their energy toward speed
