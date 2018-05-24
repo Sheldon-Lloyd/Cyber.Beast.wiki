@@ -17,7 +17,9 @@ There are two classes of people. Citizens who are the majority and Cybervators w
 The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails.
 
 ### Red
-They can see seconds into the future but can only see one possible future this what makes them more impulsive, acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. Being emotional makes them easy to manipulate even though despite not trusting authority.
+proactive they are a combo of all the nation which i what sparks the civil war and are very emotional and are close to the  blue except they are more disjointed 
+They can see seconds into the future but can only see one possible future this what makes them more proactive to the point of being impulsive--acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. Being emotional makes them easy to manipulate even though despite being paranoid of everyone especially when it comes to trusting authority. They have a habit of pressing actual and metaphorical buttons
+
 
 **Physical description:**
 They have red hair, eyes, and ears and tend to be shorter in stature compared to others
@@ -57,7 +59,9 @@ Defense: grappling(judo) blocks to pull long range opponents towards them and th
 Not having an affinity to any cyber.beast in particular using the one that fits the strategy and situation.
 
 ### Blue
-They​ ​can​ ​see​ ​two​ ​possible​ ​futures​. They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
+They believe the path to a better world is through knowledge and technology. They tend to taper their emotion giving the perception of being calm when they are actually depressed. They don't like red people because they don't like emotions. They actively try to not hurt peoples feelings.
+
+They​ ​can​ ​see​ ​two​ ​possible​ ​futures​ this makes them trends towards being more reactive. This  They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
 
 Fighting Style
 They form their cyber.beast and element on their legs. They​ ​fight​ ​in​ ​a passive​ ​style, they'll use close to mid range fast past style that focuses on counter moves and dodging rather than heavy defense. Given that they use their legs to fight they aren’t good at close quarter combat. The main reason being that they use distance and their perception of time​ ​slowing​ ​down​ ​for​ ​them​ ​​plan and then react to attacks. This​ ​ ​makes​ ​them are​ ​more​ ​tactical​ ​when​ ​fighting​ ​as​ ​they​ ​must​ ​decide​ ​which​ ​future to act on.​ ​
@@ -86,7 +90,9 @@ Defense: When teammates are recharging Black Cybervators provide a shield defend
 They have an affinity for using cyber.beast with strong Q-Fields and like to divert the most of their energy toward strength
 
 ### White
-They are protective but does not discriminate although they prefer to protect the weak. This makes them Great with people and observant they are an analytical type that strategize and plans ahead. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life. They are the doctors, surgens, scientist, and analytical thinkers. They are often savvy in things of the past as they do a lot of research from the past. 
+They are protective and does not discriminate, although they can be overly altruistic when trying to protect the weak. It can be questioned if they truly want to help other and change the world as they claim or if they just want to look good in the process. This is especially true in that it seems they are always finding faults in the current state of the world. Many times they were the ones that initiated the change created the state the become unsatisfied with.
+
+This does however make them great with people. Along with being observant and the analytical type that strategize and plans ahead. They make great doctors, surgeons, and scientists. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life.  They are often savvy in things of the past as they do a lot of research from the past. 
 
 **Fighting Style:**
 When fighting or performing other attacks they are very inefficient at using energy as every shot they take uses up 20% of their energy. Because of their ability to see the past of others they can strategize and plan around it before making an attack. They are best when giving long range support taking out enemies from a distance. While an ally is on the sidelines they can combine their elements and abilities to attack with. Although their Cyber.Beast are essentially sniper riffles it also doubles as a short range weapon. Using it as a short range weapon is more efficient although damage dealt is minimum. They can also use it to block attack which can rebound the damage back but it requires a great amount of precision. The big drawback of snipping is that they must recharge for long time intervals after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks. Their vision and precession makes prefect for the job of disarming traps and removing poisons created by Green Cybervators.
