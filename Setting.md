@@ -14,8 +14,6 @@ There are 5 races that are classified by the color of their hair, eyes, and ears
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
 
-The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails.
-
 ### Red
 proactive they are a combo of all the nation which i what sparks the civil war and are very emotional and are close to the  blue except they are more disjointed 
 They can see seconds into the future but can only see one possible future this what makes them more proactive to the point of being impulsive--acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. Being emotional makes them easy to manipulate even though despite being paranoid of everyone especially when it comes to trusting authority. They have a habit of pressing actual and metaphorical buttons
@@ -33,6 +31,8 @@ Offense: Attacks are widespread affecting all of an opponents armor at once. The
 Defense:Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
 
 ### Green
+they are capitalistic and believe in every man for their self and have no problem stepping on the small guy. Therefore are always at peace with state of the world as long as they have a way monetize on it
+
 They like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles as well as marketing and selling to individuals. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. 
 
 **Physical description:**
@@ -63,7 +63,7 @@ They believe the path to a better world is through knowledge and technology. The
 
 They​ ​can​ ​see​ ​two​ ​possible​ ​futures​ this makes them trends towards being more reactive. This  They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
 
-Fighting Style
+**Fighting Style:**
 They form their cyber.beast and element on their legs. They​ ​fight​ ​in​ ​a passive​ ​style, they'll use close to mid range fast past style that focuses on counter moves and dodging rather than heavy defense. Given that they use their legs to fight they aren’t good at close quarter combat. The main reason being that they use distance and their perception of time​ ​slowing​ ​down​ ​for​ ​them​ ​​plan and then react to attacks. This​ ​ ​makes​ ​them are​ ​more​ ​tactical​ ​when​ ​fighting​ ​as​ ​they​ ​must​ ​decide​ ​which​ ​future to act on.​ ​
 
 Because they form ​Cyber.Best​ ​Elimiters​ ​around​ ​their​ ​lower​ ​body​ ​they have higher​ ​utilization of their brain capacities while fight compared to Red Cybervators​. ​They​ ​make​ ​each attack​ ​with​ ​precision​ ​and can render slicing elements through their kicks.
@@ -107,6 +107,10 @@ Defense: They will use their weapon to block rebounding attacks and then retreat
 They have an affinity for using cyber.beast with high strong Q-fields and like to divert most of their energy toward speed
 
 ### Cybervators
+Cybervators are are just like every one but they have a mutation that cause them to grow a tail in the 
+The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails. Because they have this tail to store energy they can't get fat.
+
+Cybervators use cyber.beast  through a process called synergization. This gives them extraordinary abilities unique to each cyber.beast. They also augment abilities they already a have one of which is the ability to grow an armor. Most of humans of the the cyber suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue cybervators can see a clearer picture of the future. Black and white Cybervators can see a future into the past of others. Green Cybervators can more easily read the present thoughts of others.
 
 ## History
 The planet doesn't have animals at least that is what they first thought. These the case up until craters started appearing on the. One day strange beast began to arise from the crater venturing in the cities. They could only be seen cybervators who feared them and called them Cyber.Beast. The citizens however could not see them think that its was all in the heads of the cybervators and were stigmatized because of this.
