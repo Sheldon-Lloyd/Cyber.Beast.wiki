@@ -139,7 +139,7 @@ With the White country freeing Cybervators, they created an unintended consequen
 
 The Blue country thought of a brilliant strategy turn turn the tides of the war by using cyber.beast.
 
-The plan ― harness the cyber.beast by placing them in the cybervators. This had to be done before they hit puberty and it had 99.9% fail rate and if the implantation doesn't work the cybervator will die.
+The plan ― harness the cyber.beast by placing them in the cybervators. This had to be done before they hit puberty and it had 99.9% failure rate and if the pairing doesn't work the cybervator will die.
 
 They don't want to sacrifice their own Cybervators so they secretly use the cybervators of the red and black nations. Among their people they disguised it as freeing cybervators from oppression. when it was quit the opposite. Thousand's of them died before they finally created the first Cybervator Bursun who almost single handily takes down the black nation.
 
