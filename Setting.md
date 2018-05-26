@@ -6,7 +6,9 @@ The planet only has a winter on the north and south poles. No one lives on these
 The inhabitants of the world call their planet earth like our own. Despite calling their self humans these people have evolved from planets instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy. They have wooden bones
 
 ## Inhabitants
-The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit
+The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit.
+
+They are a combination of birch tree, air plant, and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. This gave them the skeltal syestem skin and bark of the birch tree, the digistive system and reproduce system of the air plant. They combined this with thier own digestive and muscular system.
 
 The average height 6'-5" for men and 6'-0" for women.
 
