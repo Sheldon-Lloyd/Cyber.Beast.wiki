@@ -10,9 +10,11 @@ This is when a Cybervator Synergizes with a cyber.beast in cyberspace
 #### BurstDrive
 This is when a Cybervator Synergizes with a cyber.beast in cyberspace
 ### Delimiter
+Limits the strength of cyber.beast and limits how long Synergy can last between between a Cybervator and their cyber.beast
 ## Hubs
 ## Satellite
 ## Transportation
 ### Hyperloop
+An under ground vacuum tube train system that is the main source of transportation for citizens. It is connected and to and circles the hubs across the globe
 ### Teleportation
 Only Cybervators can teleport when the situation calls for it they can teleport citizens as well. 
