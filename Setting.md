@@ -8,9 +8,9 @@ The inhabitants of the world call their planet earth like our own. Despite calli
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit.
 
-They are a combination of birch tree, air plant, and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. This gave them the skeltal syestem skin and bark of the birch tree, the digistive system and reproduce system of the air plant. They combined this with thier own digestive and muscular system.
+They are a combination of birch tree, air plant, and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. This gave them the skeletal system skin and bark of the birch tree, the digestive system and reproduce system of the air plant. They combined this with their own digestive and muscular system.
 
-The average height 6'-5" for men and 6'-0" for women.
+The average height is 6'-5" for men and 6'-0" for women.
 
 There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
 
