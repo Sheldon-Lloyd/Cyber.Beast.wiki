@@ -33,7 +33,9 @@ Offense: Attacks are widespread affecting all of an opponents armor at once. The
 Defense:Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
 
 ### Green
-they are capitalistic and believe in every man for their self and have no problem stepping on the small guy. Therefore are always at peace with state of the world as long as they have a way monetize on it
+they are capitalistic and believe in every man for their self and have no problem stepping on the small guy. Therefore are always at peace with state of the world as long as they have a way monetize on it.
+
+It is harder to see thier future and past thanks to thier constant lieing
 
 They like to control situations at hand send-- doing anything to achieve their goal-- often misleading and manipulating others doing so. They tend to take on leadership and managerial roles as well as marketing and selling to individuals. They're often unliked but listened to regardless. They enjoy dealing with money and keeping things in line. 
 
