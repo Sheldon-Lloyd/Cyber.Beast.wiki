@@ -8,11 +8,19 @@ The inhabitants of the world call their planet earth like our own. Despite calli
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit.
 
-They are a combination of birch tree, air plant, and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. This gave them the skeletal system skin and bark of the birch tree, the digestive system and reproduce system of the air plant. They combined this with their own digestive and muscular system.
+They are a combination of birch tree, air plant, and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. 
 
-The average height is 6'-5" for men and 6'-0" for women.
+This gave them the wood which became the skeletal system of the birch tree. Because the [cambium](https://www.britannica.com/science/cambium) of the birch tree evolved to serve their circulatory system and skin they don't have a central heart. 
 
-There are 5 races that are classified by the color of their hair, eyes, and ears. These 5 races are Red, Green, Blue, Black and White people.
+Having the digestive system of the air planet means they don't need to be rooted to the ground, but they still have their own digestive system meaning they have an appetite for other plants.
+
+They have the reproductive system of the air plant so they can only have one to two children once in their life time, but because it is combined with the birch tree they don't die after giving birth. Only the women develop a reproductive system they reproduce after taking the DNA of another man or woman by biting them on the tongue. Once they get new DNA their breast will turn into seeds or embryos. Once fully grown the seed will essentially become the brain located in the head. This means in order for the to be killed they have brain damage. Otherwise their body parts will grow back including the entire body if the head will grow back. 
+
+They kept their dodder plant muscular system which sits in between the wood(bones) and cambium(skin).
+
+The average height is 6'-5" for men and 6'-0" for women. The average life span is 200 years.
+
+There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people.
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
 
