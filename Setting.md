@@ -8,11 +8,11 @@ The inhabitants of the world call their planet earth like our own. Despite calli
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit.
 
-They are a combination of birch tree, air plant, and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. 
+They are a combination of birch tree, [air plant](https://shop.pistilsnursery.com/blogs/the-care-blog/18673779-air-plant-care-how-to-care-for-air-plants-aeriums-and-tillandsia-mounts), and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. 
 
 This gave them the wood which became the skeletal system of the birch tree. Because the [cambium](https://www.britannica.com/science/cambium) of the birch tree evolved to serve their circulatory system and skin they don't have a central heart. 
 
-Having the digestive system of the air planet means they don't need to be rooted to the ground, but they still have their own digestive system meaning they have an appetite for other plants.
+Having the digestive system of the air planet means they don't need to be rooted to the ground and only need water and light to survive, but they still partially inherited a dodder digestive system meaning they have an appetite for other plants. If they over eat a short  time they will become fat but if they slightly overeat over a extended duration they will grow in height instead. Because they enjoy food it is a large part of their economy and is [endorsed by cybervators](/economy#cybervator/endorsment)
 
 They have the reproductive system of the air plant so they can only have one to two children once in their life time, but because it is combined with the birch tree they don't die after giving birth. Only the women develop a reproductive system they reproduce after taking the DNA of another man or woman by biting them on the tongue. Once they get new DNA their breast will turn into seeds or embryos. Once fully grown the seed will essentially become the brain located in the head. This means in order for the to be killed they have brain damage. Otherwise their body parts will grow back including the entire body if the head will grow back. 
 
@@ -120,6 +120,6 @@ They have an affinity for using cyber.beast with high strong Q-fields and like t
 
 ### Cybervators
 Cybervators are are just like every one but they have a mutation that cause them to grow a tail in the 
-The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails. Because they have this tail to store energy they can't get fat.
+The tail the Cyberavtors have serve three purposes the biggest one being that it enables them to see and control Cyber.Beast. It allows them to store extra energy which they uses specifically for the cyber.beast who are attracted to the energy that radiates within these tails. Because they have this [tail to store energy](https://en.wikipedia.org/wiki/African_fat-tailed_gecko) they can't get fat.
 
 Cybervators use cyber.beast  through a process called synergization. This gives them extraordinary abilities unique to each cyber.beast. They also augment abilities they already a have one of which is the ability to grow an armor. Most of humans of the the cyber suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue cybervators can see a clearer picture of the future. Black and white Cybervators can see a future into the past of others. Green Cybervators can more easily read the present thoughts of others.
