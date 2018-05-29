@@ -19,15 +19,20 @@ Battling cyber.beast in cyberspace while hyperLinked can resemble a turn-based s
 
 Cybervators can also use HyperLinking to relay messages between each other. Emotion Memories can more easily transverse space and time than anything else so the closer people are in relation and proximity the stronger the connection to another cybervator. This is taken advantage of in battles, which is why originally teams were composed of family members and couples until it was discovered being genetically similar to being [4th cousins was all that is needed](https://www.youtube.com/watch?v=bCIWB51zkJw). 
 
+Team members that are not family but have developed chemistry with similar DNA and a strong emotional attachment can hyperlink by using a [fistbump glove](#fistbump-glove).
+
 Family members have the strongest connection as they [share the same brain cells minus the father](https://www.sciencenews.org/blog/growth-curve/children’s-cells-live-mothers). The downside is that the [mother loses some gray matter](https://www.scientificamerican.com/article/pregnancy-causes-lasting-changes-in-a-womans-brain/) in order to gain this connection.
 
 By simply making eye contact they can synergize. The shared pieces of their brain cells acting as quantum computer which is quantum entangled activates. So when one changes such as thought so does the other But still needs to synced through eye contact. Because of this relatives make stronger teams.
 
-Team members that have deleoped chemistry and a strong emotional attachment can hyperlink by using a fistbump glove also gives them the ability to communicate to the people from the same hub as them as that is the hub they are linked to and they have a stronger emotional attachment.  But they are not obligated to that hub and can link to a new hub at any time(when their contract ends).
-
 “Your thoughts create endless ripples — even waves — of consequence all around you. While praying and/or meditating for a large portion of time, the level of your thoughts will elevate. And interesting things will begin happening. If you’re uncomfortable with the idea of miracles, you can think of it as luck. Whatever you call it, when you spend large portions of time every day in deep reflection mode, luck strikes. Stuff happens that is completely outside of your control for your benefit.” ―Benjamin P. Hardy  
 #### BurstDrive
-This is when a Cybervator Synergizes with a cyber.beast in cyberspace
+This is when a Cybervator Synergizes with a cyber.beast in cyberspace.
+
+When going in to burst drive a spherical flower forms around the cybervator which breaks apart unveiling the cybervator. The [entire body glows](http://articles.mercola.com/sites/articles/archive/2009/08/15/Your-Body-Literally-Glows-With-Light.aspx) and the legs or arms emit the element of the cyber.beast and take the shape of its arms or legs. The hood forms the head of the Cyber.beast, for Red and Blue Cybervators they have a longer hood that covers their eyes and instead uses their third eye which gives more control to the cyber.beast. With the blinder giving the cyber.beast more control the cyber.beast will act on the primitive fight or flight instincts of the cybervator.
+
+They have armor made of tree-like bark made from the new elements on our periodic table that are unstable and has a short half-life and is constantly replenished using energy from the cybervators tail. This is possible from the cyber.beast morphing their DNA to produce this armour which also serves as a firewall for the cyber.beast. The gembits/bitgems are distributed throughout the armour with most of it  (80%) concentrated in the element concentrated part of armour. Every time they take damage they lose BitGems, once they run out of BitGems they can no longer fight. All though regardless of the damage they take RGB cybervators can only fight for 220 seconds.
+
 ### Delimiter
 Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast
 
