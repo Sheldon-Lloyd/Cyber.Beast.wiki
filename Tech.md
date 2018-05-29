@@ -23,13 +23,16 @@ Family members have the strongest connection as they [share the same brain cells
 
 By simply making eye contact they can synergize. The shared pieces of their brain cells acting as quantum computer which is quantum entangled activates. So when one changes such as thought so does the other But still needs to synced through eye contact. Because of this relatives make stronger teams.
 
-This hyperlinking also gives them the ability to communicate to the people from the same hub as them as that is the hub they are linked to and they have a stronger emotional attachment.  But they are not obligated to that hub and can link to a new hub at any time(when their contract ends).
+Team members that have deleoped chemistry and a strong emotional attachment can hyperlink by using a fistbump glove also gives them the ability to communicate to the people from the same hub as them as that is the hub they are linked to and they have a stronger emotional attachment.  But they are not obligated to that hub and can link to a new hub at any time(when their contract ends).
 
 “Your thoughts create endless ripples — even waves — of consequence all around you. While praying and/or meditating for a large portion of time, the level of your thoughts will elevate. And interesting things will begin happening. If you’re uncomfortable with the idea of miracles, you can think of it as luck. Whatever you call it, when you spend large portions of time every day in deep reflection mode, luck strikes. Stuff happens that is completely outside of your control for your benefit.” ―Benjamin P. Hardy  
 #### BurstDrive
 This is when a Cybervator Synergizes with a cyber.beast in cyberspace
 ### Delimiter
-Limits the strength of cyber.beast and limits how long Synergy can last between between a Cybervator and their cyber.beast
+Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast
+
+### FistBump glove
+A glove design to pierces the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign DNA and cells.
 ## Hubs
 ## Satellite
 ## Transportation
