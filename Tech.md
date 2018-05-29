@@ -1,8 +1,7 @@
 ## Cyber.Beast
 ### CSD
 ### Synergization
-
-Is the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast is not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
+It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast is not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
 
 Thanks to [delimiters](#delimiter) synergization can only last for 220 seconds. This prevents the cyber.beast from taking over a cybervators body.
 
@@ -18,10 +17,13 @@ HyperLinking with cyber.beast gives them the ability to fight other cyber.beast 
 
 Battling cyber.beast in cyberspace while hyperLinked can resemble a turn-based strategy game as the Cybervators cyber.beast travel from node to node trough railspace protecting hubs from free cyber.beast this is within a hub or throughout the planet. Cybervators can use the cyber.beast they defeat or turn them into a new cyber.gems
 
-This hyperlinking also gives them the ability to communicate to the people from the same hub as them as that is the hub they are linked to and they have a stronger emotional attachment.  But they are not obligated to that hub and can link to a new hub at any time(when their contract ends).
+Cybervators can also use HyperLinking to relay messages between each other. Emotion Memories can more easily transverse space and time than anything else so the closer people are in relation and proximity the stronger the connection to another cybervator. This is taken advantage of in battles, which is why originally teams were composed of family members and couples until it was discovered being genetically similar to being [4th cousins was all that is needed](https://www.youtube.com/watch?v=bCIWB51zkJw). 
 
-Cybervators can also use HyperLinking to relay messages between each other. Emotion Memories can more easily transverse space and time than anything else so the closer people are in relation and proximity the stronger the connection to another cybervator. This is taken advantage of in battles, which is why originally teams were composed of family members until it was discovered being genetically similar to being [4th cousins was all that is needed](https://www.youtube.com/watch?v=bCIWB51zkJw). Although family members have the strongest connection as they share cells from each other minus the father. The downside is that the mother loses some gray matter in order to gain this connection.
-relatives can communicate because share piece of their brain(quantum computer) which is quantum entangled so when one changes ie thought so does the other but still needs to synced through eye contact. Because of this relatives and couples make stronger teams 
+Family members have the strongest connection as they [share the same brain cells minus the father](https://www.sciencenews.org/blog/growth-curve/children’s-cells-live-mothers). The downside is that the [mother loses some gray matter](https://www.scientificamerican.com/article/pregnancy-causes-lasting-changes-in-a-womans-brain/) in order to gain this connection.
+
+By simply making eye contact they can synergize. The shared pieces of their brain cells acting as quantum computer which is quantum entangled activates. So when one changes such as thought so does the other But still needs to synced through eye contact. Because of this relatives make stronger teams.
+
+This hyperlinking also gives them the ability to communicate to the people from the same hub as them as that is the hub they are linked to and they have a stronger emotional attachment.  But they are not obligated to that hub and can link to a new hub at any time(when their contract ends).
 
 “Your thoughts create endless ripples — even waves — of consequence all around you. While praying and/or meditating for a large portion of time, the level of your thoughts will elevate. And interesting things will begin happening. If you’re uncomfortable with the idea of miracles, you can think of it as luck. Whatever you call it, when you spend large portions of time every day in deep reflection mode, luck strikes. Stuff happens that is completely outside of your control for your benefit.” ―Benjamin P. Hardy  
 #### BurstDrive
