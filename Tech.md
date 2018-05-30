@@ -27,7 +27,7 @@ By simply making eye contact they can synergize. The shared pieces of their brai
 
 “Your thoughts create endless ripples — even waves — of consequence all around you. While praying and/or meditating for a large portion of time, the level of your thoughts will elevate. And interesting things will begin happening. If you’re uncomfortable with the idea of miracles, you can think of it as luck. Whatever you call it, when you spend large portions of time every day in deep reflection mode, luck strikes. Stuff happens that is completely outside of your control for your benefit.” ―Benjamin P. Hardy  
 #### BurstDrive
-This is when a Cybervator Synergizes with a cyber.beast in cyberspace.
+This is when a Cybervator Synergizes with a cyber.beast in cyberspace. In order to synergize a cybervator must mediate combining their energy with their cyber.beast's bitgems
 
 When going in to BurstDrive a spherical flower forms around the cybervator which breaks apart unveiling the cybervator. The [entire body glows](http://articles.mercola.com/sites/articles/archive/2009/08/15/Your-Body-Literally-Glows-With-Light.aspx) and the legs or arms emit the element of the cyber.beast and take the shape of its arms or legs. The hood forms the head of the Cyber.beast, for Red and Blue Cybervators they have a longer hood that covers their eyes and instead uses their third eye which gives more control to the cyber.beast. With the blinder giving the cyber.beast more control the cyber.beast will act on the primitive fight or flight instincts of the cybervator.
 
@@ -35,7 +35,9 @@ The Cyber.Beast will tap into a cybervator bark gene that is normally turn off a
 
 Each cyber.beast has an element and when a cybervator synergizes with them they inherit this element. This element is interlaced with the cyber.beast's bitgems. So when a cybervator attacks another cybervator the first firewall detects the element of the if it a weakness more bitgems are lost and vice versa for a strength. The lost of bitgems decreases the damage of preciding attacks since each attack still has 80% of a cyber.beast's bitgems using the rest for the sheild. The armor does not take any damage as the energy shield disintegrates the attack's element. Once a cybervator runs out of bitgems they come out off BurstDrive this is regardless of their 220 second synergy time. 
 
-Bitgems and energy is 2 separate components in fight energy is not 
+A Cybervator must combine their energy with their cyber.beast's bitgems when they synergize. This means Bitgems and energy is 2 separate components of a BurstDrive. Therefor Bitgems and not Energy is lost when damage is taken 
+
+When a cyber.beast is depleted of bitgems they must synergize with a different cyber.beast regardless of the 220 seconds synergy time. Once the cybervator has no more cyber.beast with bitgems they can no longer continue fighting.
 
 ### Delimiter
 Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast. It ensures that a Cyber.Beast does not use more energy than a Cybervator may have. And to make sure 80% of the cyber.beast is only distributed in 20% of the body this decrease the chance that the Cyber.Beast will take over the Cybervator. It limits the cyber.beast's power to the energy available in the tail of a cybervator at one time
