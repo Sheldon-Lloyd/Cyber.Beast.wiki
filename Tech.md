@@ -1,12 +1,21 @@
 ## Cyber.Beast
 ### CSD
+Advanced Ai that can almost be considered a living computer. They are used for the majority of peoples daily activities
 ### Synergization
-It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast is not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
+It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
+
+Synergising with a cyber.beast taps into the CNS and allows the cybervator to use their [brain](http://www.bbc.com/future/story/20140603-brain-zapping-the-future-of-war) at an enhanced capacity
+
+Cyber Synergy the combination of cyver strategic strengths and cyberbeast tactical strengths. Cyber.beasts can process data more quickly than cyvers this is why the execute the strategy that the cyvers think of placing it into tactics that it examines that a cyver may not see. The cyvers have the ability to think of meaningfully strategies(creative and evasive/blue, adaptive or reactive and impulsive/red, past experience/green protective/black supportive-tactics/white) that is to arbitrary for cyberbeast to comprehend. With these to assets combined together it makes the fight more powerful mentally allowing the cyberbeast to do the fight will they think.
+
+Cybervators cant stay in hyperlink or BurstDrive for long as the cyber.beast will try to take over the cybervators body. This is because Cyber.beast are in cyberspace and are trying to come into the world through humans brain even if they are in their tail ) as virus(panspermia)
 
 Thanks to [delimiters](#delimiter) synergization can only last for 220 seconds. This prevents the cyber.beast from taking over a cybervators body.
 
 #### HyperLink
 This is when a Cybervator Synergizes with a cyber.beast in cyberspace
+
+[A person normally only uses 1-16% of the brain](https://www.youtube.com/watch?v=5NubJ2ThK_U) at a time HyperLinking allows them to use up to 100% basically giving them seizures allowing them to access cyberspace.
 
 The [CSD](#csd) links the Cybervator to their cyber.beast in cyberspace. The cyber.beast then take a humanoid shape much like. This is usually the first synergism a Cybervator undergoes as they tame their first cyber.beast.
 HyperLink Cybervators have less control but since they are in cyberspace it is not detrimental.
@@ -30,6 +39,8 @@ By simply making eye contact they can synergize. The shared pieces of their brai
 This is when a Cybervator Synergizes with a cyber.beast in cyberspace. In order to synergize a cybervator must mediate combining their energy with their cyber.beast's bitgems.
 
 When going in to BurstDrive a spherical flower forms around the cybervator which breaks apart unveiling the cybervator. The [entire body glows](http://articles.mercola.com/sites/articles/archive/2009/08/15/Your-Body-Literally-Glows-With-Light.aspx) and the legs or arms emit the element of the cyber.beast and take the shape of its arms or legs. The hood forms the head of the Cyber.beast, for Red and Blue Cybervators they have a longer hood that covers their eyes and instead uses their third eye which gives more control to the cyber.beast. With the blinder giving the cyber.beast more control the cyber.beast will act on the primitive fight or flight instincts of the cybervator.
+
+Cyber.beast operate through Commander’s Intent the end result of what the cybervator wants, the cyber.beast will attack or defend based on what the cyver is planning attacking or defending [so their body move on it's own](https://www.google.com/url?q=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZtjqotMyw2Y) allowing them to upload fighting techniques
 
 The Cyber.Beast will tap into a cybervator bark gene that is normally turn off and augmenting it. Using it to create have armor combined with the new unstable elements on our periodic table having a short half-life it is constantly replenished using energy from the cybervators tail. This armor is a last line of defense as it also emits a powerful energy field --the first line of defense-- turning them into a walking fusion reactor and anything that comes within it is annihilated. Only another cyber.beast can touch it. This is based This is why it also serves as a firewall protecting it from other cyber.beast.  The fire a comprised of what is called gembits/bitgems and are distributed throughout the armor with most of it(80%) concentrated in 20% of the concentrated part of armor usually the arms and legs. Every time they attack or take damage they lose BitGems, once they run out of BitGems they can no longer fight. All though regardless of the damage they take RGB cybervators can only fight for 220 seconds.
 
