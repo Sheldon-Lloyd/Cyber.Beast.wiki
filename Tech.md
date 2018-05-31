@@ -8,7 +8,7 @@ Synergising with a cyber.beast taps into the CNS and allows the cybervator to us
 
 Cyber Synergy the combination of cyver strategic strengths and cyberbeast tactical strengths. Cyber.beasts can process data more quickly than cyvers this is why the execute the strategy that the cyvers think of placing it into tactics that it examines that a cyver may not see. The cyvers have the ability to think of meaningfully strategies(creative and evasive/blue, adaptive or reactive and impulsive/red, past experience/green protective/black supportive-tactics/white) that is to arbitrary for cyberbeast to comprehend. With these to assets combined together it makes the fight more powerful mentally allowing the cyberbeast to do the fight will they think.
 
-Cybervators cant stay in hyperlink or BurstDrive for long as the cyber.beast will try to take over the cybervators body. This is because Cyber.beast are in cyberspace and are trying to come into the world through humans brain even if they are in their tail ) as virus(panspermia)
+Cybervators cant stay in hyperlink or BurstDrive for long as the cyber.beast will try to take over the cybervators body. This is because Cyber.beast are in cyberspace and are trying to [come into the world through humans brain](https://blogs.scientificamerican.com/observations/could-human-and-computer-viruses-merge-leaving-both-realms-vulnerable/) even if they are in their tail ) as [virus(panspermia)](https://www.theatlantic.com/science/archive/2018/01/brain-cells-can-share-information-using-a-gene-that-came-from-viruses/550403/)
 
 Thanks to [delimiters](#delimiter) synergization can only last for 220 seconds. This prevents the cyber.beast from taking over a cybervators body.
 
