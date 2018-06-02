@@ -1,6 +1,7 @@
 ## Cyber.Beast
 ### CSD
 Advanced Ai that can almost be considered a living computer. They are used for the majority of peoples daily activities
+It is encompassed by a mini Hadron collider.
 ### Synergization
 It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
 
