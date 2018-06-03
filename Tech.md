@@ -1,7 +1,7 @@
 ## Cyber.Beast
+Advanced Ai that can almost be considered a living computer
 ### CSD
-Advanced Ai that can almost be considered a living computer. They are used for the majority of peoples daily activities
-It is encompassed by a mini Hadron collider.
+It houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
 ### Synergization
 It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
 
@@ -39,7 +39,7 @@ By simply making eye contact they can synergize. The shared pieces of their brai
 #### BurstDrive
 This is when a Cybervator Synergizes with a cyber.beast in cyberspace. In order to synergize a cybervator must mediate combining their energy with their cyber.beast's bitgems.
 
-When going in to BurstDrive a spherical flower forms around the cybervator which breaks apart unveiling the cybervator. The [entire body glows](http://articles.mercola.com/sites/articles/archive/2009/08/15/Your-Body-Literally-Glows-With-Light.aspx) and the legs or arms emit the element of the cyber.beast and take the shape of its arms or legs. The hood forms the head of the Cyber.beast, for Red and Blue Cybervators they have a longer hood that covers their eyes and instead uses their third eye which gives more control to the cyber.beast. With the blinder giving the cyber.beast more control the cyber.beast will act on the primitive fight or flight instincts of the cybervator.
+When going in to BurstDrive a spherical flower forms around the cybervator which breaks apart unveiling the cybervator. The [entire body glows](http://articles.mercola.com/sites/articles/archive/2009/08/15/Your-Body-Literally-Glows-With-Light.aspx) and the legs or arms emit the element of the cyber.beast and take the shape of its arms or legs. The hood forms the head of the Cyber.beast, for Red and Blue Cybervators they have a longer hood that covers their eyes and instead uses their third eye which gives more control to the cyber.beast. With the blinder giving the cyber.beast more control the cyber.beast will act on the primitive fight([red](../setting#red),[green](../setting#green)), flight([blue](../setting#blue),[white](../setting#white)), and freeze([black](../setting#black)) instincts of the cybervator.
 
 Cyber.beast operate through Commander’s Intent the end result of what the cybervator wants, the cyber.beast will attack or defend based on what the cyver is planning attacking or defending [so their body move on it's own](https://www.google.com/url?q=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZtjqotMyw2Y) allowing them to upload fighting techniques
 
@@ -55,11 +55,11 @@ When a cyber.beast is depleted of bitgems they must synergize with a different c
 Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast. It ensures that a Cyber.Beast does not use more energy than a Cybervator may have. And to make sure 80% of the cyber.beast is only distributed in 20% of the body this decrease the chance that the Cyber.Beast will take over the Cybervator. It limits the cyber.beast's power to the energy available in the tail of a cybervator at one time
 
 ### FistBump glove
-A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign DNA and cells.
+A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign blood cells and DNA along with it.
 ## Hubs
 ## Satellite
 ## Transportation
 ### Hyperloop
-An underground vacuum tube train system that is the main source of transportation for citizens. It is connected and to and circles the [hubs](#hubs) across the globe
+An underground [vacuum tube train system](https://en.wikipedia.org/wiki/Hyperloop_One) that is the main source of transportation for citizens. It is connected and to and circles the [hubs](#hubs) across the globe.
 ### Teleportation
 Only Cybervators can teleport when the situation calls for it they can teleport citizens as well. 
