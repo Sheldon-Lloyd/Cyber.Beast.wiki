@@ -52,7 +52,7 @@ A Cybervator must combine their energy with their cyber.beast's bitgems when the
 When a cyber.beast is depleted of bitgems they must synergize with a different cyber.beast regardless of the 220 seconds synergy time. Once the cybervator has no more cyber.beast with bitgems they can no longer continue fighting.
 
 ### Delimiter
-Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast. It ensures that a Cyber.Beast does not use more energy than a Cybervator may have. And to make sure 80% of the cyber.beast is only distributed in 20% of the body this decrease the chance that the Cyber.Beast will take over the Cybervator. It limits the cyber.beast's power to the energy available in the tail of a cybervator at one time
+Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast. It ensures that a Cyber.Beast does not use more energy than a Cybervator may have. And to make sure 80% of the cyber.beast is only distributed in 20% of the body this decrease the chance that the Cyber.Beast will take over the Cybervator. It limits the cyber.beast's power to the energy available in the tail of a cybervator at one time.
 
 ### FistBump glove
 A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign blood cells and DNA along with it.
@@ -62,4 +62,4 @@ A glove design to pierce the fist of another Cybervator of the same team. This t
 ### Hyperloop
 An underground [vacuum tube train system](https://en.wikipedia.org/wiki/Hyperloop_One) that is the main source of transportation for citizens. It is connected and to and circles the [hubs](#hubs) across the globe.
 ### Teleportation
-Only Cybervators can teleport when the situation calls for it they can teleport citizens as well. 
+Only Cybervators can teleport when the situation calls for it they can teleport citizens as well. They can only teleport to places that their CSD and cyber.beast is entangled with. This is why each citizen will have a CSD that is the mascot of their favorite CNS team --it allows cybervators of that team will teleport to them when they are in danger to [protect them](../socioeconomics/#law-enforcement).
