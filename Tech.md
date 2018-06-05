@@ -2,6 +2,47 @@
 Advanced Ai that can almost be considered a living computer
 ### CSD
 It houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
+
+CSD’s are given to each individual citizen functioning as drone like smart phones with advanced Ai. It floats and following their owner every where they go assisting its user. 
+
+It does this The Ai by reading the user's intent but not thoughts calculating what is needed based on the situation it sees, hear, and emotions of the person. It then provides suggestions visually and/or auditory. People with tails have complete synergy so it knows exactly what they are thinking.
+
+#### Primary Functions of the CSD
+**telecommunication:**
+It can be used to make video or non-video phone calls, send text based messages. It can also be used to browse the web as well.
+
+**Translation:**
+Not everyone speaks the same language everyone as each race has their own language. The translator which allows everyone to understand each other by syncing the audio through the device and into cyberspace. This means that their will be no lag time when relaying it back to all CSDs within audio range given that cyberspace defy the laws of spacetime. It is then link up into their headphone visor. This makes it sound like a normal conversation in real-time.
+
+**Learning:**
+instead of having to learn things data is uploaded to the device so they don’t have physical learn what is required for their occupations. This allows networks to upload only relevant data needed to complete a task so whenever they need a new product developed they just relay the info to their people on the CNS need to make it.
+**Health Care:**
+https://medium.com/neodotlife/rosalind-picard-tom-insel-and-smart-phones-for-mental-health-8bd20362e429: The CSD categorizes everyone so that they can have personalized health and education. provide with the health care they need based on their current behavior and the past behavior of their self and others. this also applies to education to maximize a citizens learning potential and guide them to what they will be best at. It also provides preventive care so they no what is the best diet for their color type.
+**Activity monitoring:**
+Networks can monitor all of what the people living there are doing where they are what they are saying if they are a cybervator what they are thinking. They know what they buy or what appliances they even know when someone deactivates their device. Each Cybervator is given Citizen to monitor who can in turn also monitor that Cybervator. Although they arent monitored 24/7 they never know when they are being watched in [panopticon](https://en.wikipedia.org/wiki/Panopticon). When in the privacy of their home they are not monitored visually or audibly, but this only applies when others aren't around.
+
+Put simply CSD's constantly live streams everyone. Thus everyone is watched panoptically by each other at all times whenever they leave their own house. This mirror our smart phone filled world in which you never know when some one could be filming you with their phone.
+
+
+**Money Transactions:**
+With everything being 3d print people don't buy and own items but instead rent the stock that controls that item. CSDs stores the key that serves prof for right to use of items.
+
+**Working: **
+citizens uses the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually does work from home.
+
+**3D printing:**
+the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite they are purchasing from.
+
+**Teleportation:**
+Although Cyber.Beast are housed In a Hub or tail they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
+
+**Weaponization:**
+Cyberbeast control- the  military CSD has app controls that enable the cybervater to direct the cyberbeast in mission in Wi range but if it plugged in they can go into any server connected to cyberspace. It also gives them the ability to hyper-drive and burst drive fuse. This is esentaily giving the user the ability to synergize Cyber.Beast abilities into a weapon.
+
+
+For normals it is only a 3D printer that gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the satellite but absorb its owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported.The cyber.beast of cybervators are mini hadron colliders and 3D printers. The CSD enables them to fuse with their cybervator connecting to their back after it is slammed into their chest. Some cybervator like do it with their hand while others let the cyber.beast selfdock. 
+
+
 ### Synergization
 It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
 
