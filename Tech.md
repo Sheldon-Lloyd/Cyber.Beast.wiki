@@ -17,30 +17,30 @@ Not everyone speaks the same language everyone as each race has their own langua
 **Learning:**
 instead of having to learn things data is uploaded to the device so they don’t have physical learn what is required for their occupations. This allows networks to upload only relevant data needed to complete a task so whenever they need a new product developed they just relay the info to their people on the CNS need to make it.
 **Health Care:**
-https://medium.com/neodotlife/rosalind-picard-tom-insel-and-smart-phones-for-mental-health-8bd20362e429: The CSD categorizes everyone so that they can have personalized health and education. provide with the health care they need based on their current behavior and the past behavior of their self and others. this also applies to education to maximize a citizens learning potential and guide them to what they will be best at. It also provides preventive care so they no what is the best diet for their color type.
+The CSD categorizes everyone so that they can have [personalized health](https://medium.com/neodotlife/rosalind-picard-tom-insel-and-smart-phones-for-mental-health-8bd20362e429) and education. provide with the health care they need based on their current behavior and the past behavior of their self and others. this also applies to education to maximize a citizens learning potential and guide them to what they will be best at. It also provides preventive care so they no what is the best diet for their color type.
 **Activity monitoring:**
-Networks can monitor all of what the people living there are doing where they are what they are saying if they are a cybervator what they are thinking. They know what they buy or what appliances they even know when someone deactivates their device. Each Cybervator is given Citizen to monitor who can in turn also monitor that Cybervator. Although they arent monitored 24/7 they never know when they are being watched in [panopticon](https://en.wikipedia.org/wiki/Panopticon). When in the privacy of their home they are not monitored visually or audibly, but this only applies when others aren't around.
+Networks can monitor all of what the people living there are doing where they are what they are saying, if they are a cybervator what they are thinking. They know what they buy or what appliances they even know when someone deactivates their device. Each Cybervator is given Citizen to monitor who can in turn also monitor that Cybervator. Although they arent monitored 24/7 they never know when they are being watched in [panopticon](https://en.wikipedia.org/wiki/Panopticon). When in the privacy of their home they are not monitored visually or audibly, but this only applies when others aren't around.
 
 Put simply CSD's constantly live streams everyone. Thus everyone is watched panoptically by each other at all times whenever they leave their own house. This mirror our smart phone filled world in which you never know when some one could be filming you with their phone.
-
 
 **Money Transactions:**
 With everything being 3d print people don't buy and own items but instead rent the stock that controls that item. CSDs stores the key that serves prof for right to use of items.
 
-**Working: **
+**Working:**
 citizens uses the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually does work from home.
 
 **3D printing:**
-the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite they are purchasing from.
+the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite that uses a hadron collider to convert light into the material they need to create the item. The CSD then creates the item on the spot and if it is cloths the will be printed directly on the customers body.
 
 **Teleportation:**
 Although Cyber.Beast are housed In a Hub or tail they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
 
 **Weaponization:**
-Cyberbeast control- the  military CSD has app controls that enable the cybervater to direct the cyberbeast in mission in Wi range but if it plugged in they can go into any server connected to cyberspace. It also gives them the ability to hyper-drive and burst drive fuse. This is esentaily giving the user the ability to synergize Cyber.Beast abilities into a weapon.
+The cyber.beast of cybervators are mini hadron colliders and 3D printers. The CSD enables them to fuse with their cybervator self-docking and connecting to their back. Some cybervator like dock the CSD it with their hand after it is slammed into their chest or other body parts as it wraps around their back. 
 
+CSD enables cybervators to control cyberbeast in cyberspace through hyperlink synergy. It also gives them the ability to burstDrive synergize. This is essentially gives them the ability to turn Cyber.Beast abilities into a weapon.
 
-For normals it is only a 3D printer that gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the satellite but absorb its owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported.The cyber.beast of cybervators are mini hadron colliders and 3D printers. The CSD enables them to fuse with their cybervator connecting to their back after it is slammed into their chest. Some cybervator like do it with their hand while others let the cyber.beast selfdock. 
+Although a citizen's CSD's 3D printer gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the hub and has its own Hadron collider as it absorbes it's owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported. 
 
 
 ### Synergization
