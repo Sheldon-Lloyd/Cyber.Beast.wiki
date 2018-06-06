@@ -99,6 +99,18 @@ Limits the strength of cyber.beast and limits how long Synergy can last between 
 A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign blood cells and DNA along with it.
 ## Hubs
 ## Satellite
+![quantum satellite teleportation](https://raw.githubusercontent.com/Sheldon-Lloyd/Cyber.Beast/master/images/Quantum_Comm_Large.jpg)
+
+_Image Source: https://www.wired.com/2012/10/quantum-satellite-teleportation/_
+
+***
+
+They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite contains a cyber.beast which are quantum computers so they can teleport information back down to be used by everyone else.
+
+They are made of multiple time crystals that's combined into a sphere and encircled by a solar cell.
+Satellites are what stores data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to store light as data and energy since these are time crystals the are more energy efficient and more efficient quantum computers
+
+The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it will be used to both store information and teleported back to hubs to be used as energy.
 ## Transportation
 ### Hyperloop
 An underground [vacuum tube train system](https://en.wikipedia.org/wiki/Hyperloop_One) that is the main source of transportation for citizens. It is connected and to and circles the [hubs](#hubs) across the globe.
