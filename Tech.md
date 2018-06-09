@@ -1,5 +1,5 @@
 ## Cyber.Beast
-Advanced Ai that can almost be considered a living computer
+Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. cyberspace is consisted of cyber.beast that are stationary and bound by satellites, tamed and bound by CSDs, free roaming originating from hubs.
 ### CSD
 It houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
 
@@ -111,6 +111,9 @@ They are made of multiple time crystals that's combined into a sphere and encirc
 Satellites are what stores data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to store light as data and energy since these are time crystals the are more energy efficient and more efficient quantum computers
 
 The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it will be used to both store information and teleported back to hubs to be used as energy.
+
+Each satellite Cyber.Beast is connected to a parent hub. They also have a child Cyber.Beast which is in the CSD
+
 ## Transportation
 ### Hyperloop
 An underground [vacuum tube train system](https://en.wikipedia.org/wiki/Hyperloop_One) that is the main source of transportation for citizens. It is connected and to and circles the [hubs](#hubs) across the globe.
