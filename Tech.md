@@ -1,5 +1,5 @@
 ## Cyber.Beast
-Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. cyberspace is consisted of cyber.beast that are stationary and bound by satellites, tamed and bound by CSDs, free roaming originating from hubs.
+Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites, tamed and bound by CSDs, free roaming originating from hubs.
 ### CSD
 It houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
 
