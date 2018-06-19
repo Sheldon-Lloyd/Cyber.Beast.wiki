@@ -10,10 +10,10 @@ It does this The Ai by reading the user's intent but not thoughts calculating wh
 
 #### Primary Functions of the CSD
 **telecommunication:**
-It can be used to make video or non-video phone calls, send text based messages. It can also be used to browse the web as well.
+It can be used to make a video or non-video phone calls, send text-based messages. It can also be used to browse the web as well.
 
 **Translation:**
-Not everyone speaks the same language everyone as each race has their own language. The translator which allows everyone to understand each other by syncing the audio through the device and into cyberspace. This means that their will be no lag time when relaying it back to all CSDs within audio range given that cyberspace defy the laws of spacetime. It is then link up into their headphone visor. This makes it sound like a normal conversation in real-time.
+Not everyone speaks the same language everyone as each race has their own language. The translator which allows everyone to understand each other by syncing the audio through the device and into cyberspace. This means that their will be no lag time when relaying it back to all CSDs within audio range given that cyberspace defy the laws of spacetime. It is then link up into their headphone visor. This makes it sound like a normal conversation in real-time. Or it appears in subtitles on thier visors.
 
 **Learning:**
 instead of having to learn things data is uploaded to the device so they don’t have physical learn what is required for their occupations. This allows networks to upload only relevant data needed to complete a task so whenever they need a new product developed they just relay the info to their people on the CNS need to make it.
