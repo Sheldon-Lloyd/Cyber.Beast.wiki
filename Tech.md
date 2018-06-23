@@ -2,7 +2,7 @@
 Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites, tamed and bound by CSDs, free roaming originating from hubs.
 do
 ### CSD
-It houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
+It syncs to the satellites houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
 
 CSD’s are given to each individual citizen functioning as drone like smart phones with advanced Ai. It floats and following their owner every where they go assisting its user. 
 
