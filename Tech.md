@@ -106,14 +106,14 @@ _Image Source: https://www.wired.com/2012/10/quantum-satellite-teleportation/_
 
 ***
 
-They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite contains a cyber.beast which are quantum computers so they can teleport information back down to be used by everyone else.
+They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite contains a cyber.beast which are like a quantum computers so they can teleport information back down to be used by everyone else.
 
 They are made of multiple time crystals that's combined into a sphere and encircled by a solar cell.
-Satellites are what stores data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to store light as data and energy since these are time crystals the are more energy efficient and more efficient quantum computers
+Satellites are what contains data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to store light as data and energy since these are time crystals the are more energy efficient and more efficient quantum computers.
 
-The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it will be used to both store information and teleported back to hubs to be used as energy.
+The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it can be stored as energy and also used to calculate and store information. Both the energy and information is teleported back to hubs to be used by cybervators and citzens.
 
-Each satellite Cyber.Beast is connected to a parent hub. They also have a child Cyber.Beast which is in the CSD
+Each satellite Cyber.Beast is connected to a parent hub. Each satellite is a parent to CSDs
 
 ## Transportation
 ### Hyperloop
