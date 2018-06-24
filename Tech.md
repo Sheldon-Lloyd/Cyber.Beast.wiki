@@ -106,14 +106,23 @@ _Image Source: https://www.wired.com/2012/10/quantum-satellite-teleportation/_
 
 ***
 
-They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite contains a cyber.beast which are like a quantum computers so they can teleport information back down to be used by everyone else.
+They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite houses a family of cyber.beast  which are like a quantum computers so they can teleport information back down to be used by everyone else.
 
 They are made of multiple time crystals that's combined into a sphere and encircled by a solar cell.
 Satellites are what contains data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to store light as data and energy since these are time crystals the are more energy efficient and more efficient quantum computers.
 
 The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it can be stored as energy and also used to calculate and store information. Both the energy and information is teleported back to hubs to be used by cybervators and citzens.
 
-Each satellite Cyber.Beast is connected to a parent hub. Each satellite is a parent to CSDs
+Each satellite's Cyber.Beast is connected to and owned by a parent hub. Each satellite is a parent to multiple CSDs.
+Cybervators are given access to one or more of the cyber.beast housed in the satelilte making them the owner/co-owner of that satellite. Given that satellites are limited most cybervators will only own one satellite but one satellite will often by owned by multiple cybervators.
+
+Whenever a cybervator goes into burstdrive thes satellite will teleport the cyber.beast along with solar energy and particles needed.
+
+Every Satellite represents a family of animal i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family everytime a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used eathier combinded or sepratly from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
+
+Each satellite represnts a company/agency.
+
+Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new cyber.beast core.
 
 ## Transportation
 ### Hyperloop
