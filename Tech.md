@@ -1,12 +1,12 @@
 ## Cyber.Beast
-Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites, tamed and bound by CSDs, free roaming originating from hubs.
+Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites but tamed CSDs or free roaming originating from hubs.
 do
 ### CSD
 It syncs to the satellites houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
 
-CSD’s are given to each individual citizen functioning as drone like smart phones with advanced Ai. It floats and following their owner every where they go assisting its user. 
+CSD’s are given to each individual citizen functioning as drone -- like smart phones with advanced Ai. It floats and following their owner every where they go assisting its user.
 
-It does this The Ai by reading the user's intent but not thoughts calculating what is needed based on the situation it sees, hear, and emotions of the person. It then provides suggestions visually and/or auditory. People with tails have complete synergy so it knows exactly what they are thinking.
+The Ai does this not by reading the user's thoughts but instead their intent calculating what is needed based on the situation it sees, hear, and emotions of the person. It then provides suggestions visually and/or auditory. People with tails have complete synergy so it knows exactly what they are thinking.
 
 #### Primary Functions of the CSD
 **telecommunication:**
@@ -118,11 +118,11 @@ Cybervators are given access to one or more of the cyber.beast housed in the sat
 
 Whenever a cybervator goes into burstdrive thes satellite will teleport the cyber.beast along with solar energy and particles needed.
 
-Every Satellite represents a family of animal i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family everytime a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used eathier combinded or sepratly from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
+Every Satellite represents an animal species i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family every time a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used either combinded or seperatly from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
 
 Each satellite represnts a company/agency.
 
-Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new cyber.beast core.
+Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new core cyber.beast.
 
 ## Transportation
 ### Hyperloop
