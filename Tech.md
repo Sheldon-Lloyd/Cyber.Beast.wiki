@@ -116,13 +116,15 @@ The solar cell allows them to also serve as a Dyson swarm. Because it is in spac
 Each satellite's Cyber.Beast is connected to and owned by a parent hub. Each satellite is a parent to multiple CSDs.
 Cybervators are given access to one or more of the cyber.beast housed in the satelilte making them the owner/co-owner of that satellite. Given that satellites are limited most cybervators will only own one satellite but one satellite will often by owned by multiple cybervators.
 
-Whenever a cybervator goes into burstdrive thes satellite will teleport the cyber.beast along with solar energy and particles needed.
+Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed.
 
-Every Satellite represents an animal species i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family every time a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used either combinded or seperatly from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
+Every Satellite represents an animal species i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family every time a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used either combined or separately from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
 
-Each satellite represnts a company/agency.
+Each satellite represents a company/agency owned by a family of cybervators. The owners of cyber.beast are responsible for protecting their hub. This is why it is common for a cybervator to partner with other cybervators to help protect thier satellite usually in the form of marriage. This creates a what is called a subnet. This name stems from the fact they are technically subsidiaries of thier respective networks. 
 
-Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new core cyber.beast.
+Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new core cyber.beast. This resets the satellite and companies losing it's stock value to zero.
+
+Some cybervators don't own thier own satellite. So they will rent cyber.beast from the satellite of another cybervator. This will in turn distribute the burden of defending the satellite. But they only get a small portion of the satellite's profit
 
 ## Transportation
 ### Hyperloop
