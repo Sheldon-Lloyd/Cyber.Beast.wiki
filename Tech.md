@@ -8,6 +8,8 @@ CSD’s are given to each individual citizen functioning as drone -- like smart 
 
 The Ai does this not by reading the user's thoughts but instead their intent calculating what is needed based on the situation it sees, hear, and emotions of the person. It then provides suggestions visually and/or auditory. People with tails have complete synergy so it knows exactly what they are thinking.
 
+For a cybervator CSD's allows to access the [cyber.beast in the satellite](#satellite) so that they can [synergize with it](#synergization).
+
 #### Primary Functions of the CSD
 **telecommunication:**
 It can be used to make a video or non-video phone calls, send text-based messages. It can also be used to browse the web as well.
@@ -17,8 +19,13 @@ Not everyone speaks the same language everyone as each race has their own langua
 
 **Learning:**
 instead of having to learn things data is uploaded to the device so they don’t have physical learn what is required for their occupations. This allows networks to upload only relevant data needed to complete a task so whenever they need a new product developed they just relay the info to their people on the CNS need to make it.
+
+**Work:**
+CSDs will autos select occupations that is best suited for some based on thier education, experience and [color type](../setting#color-types). People can use the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually do work from home. Most of thier task are automate, so  it can be completed with minimal effort. Such as writing the outline for a story while the Ai fills out the rest.
+
 **Health Care:**
 The CSD categorizes everyone so that they can have [personalized health](https://medium.com/neodotlife/rosalind-picard-tom-insel-and-smart-phones-for-mental-health-8bd20362e429) and education. provide with the health care they need based on their current behavior and the past behavior of their self and others. this also applies to education to maximize a citizens learning potential and guide them to what they will be best at. It also provides preventive care so they no what is the best diet for their color type.
+
 **Activity monitoring:**
 Networks can monitor all of what the people living there are doing where they are what they are saying, if they are a cybervator what they are thinking. They know what they buy or what appliances they even know when someone deactivates their device. Each Cybervator is given Citizen to monitor who can in turn also monitor that Cybervator. Although they arent monitored 24/7 they never know when they are being watched in [panopticon](https://en.wikipedia.org/wiki/Panopticon). When in the privacy of their home they are not monitored visually or audibly, but this only applies when others aren't around.
 
@@ -26,9 +33,6 @@ Put simply CSD's constantly live streams everyone. Thus everyone is watched pano
 
 **Money Transactions:**
 With everything being 3d print people don't buy and own items but instead rent the stock that controls that item. CSDs stores the key that serves prof for right to use of items.
-
-**Working:**
-citizens uses the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually does work from home.
 
 **3D printing:**
 the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite that uses a hadron collider to convert light into the material they need to create the item. The CSD then creates the item on the spot and if it is cloths the will be printed directly on the customers body.
@@ -122,9 +126,11 @@ Every Satellite represents an animal species i.e. raptor. So if a cybervator own
 
 Each satellite represents a company/agency owned by a family of cybervators. The owners of cyber.beast are responsible for protecting their hub. This is why it is common for a cybervator to partner with other cybervators to help protect thier satellite usually in the form of marriage. This creates a what is called a subnet. This name stems from the fact they are technically subsidiaries of thier respective networks. 
 
-Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new core cyber.beast. This resets the satellite and companies losing it's stock value to zero.
+Although cyber.beast in a satellite is permenantlly bounded to a hub the connection can be severed by replacing the cyber.beast with a new core cyber.beast. Once a satellite is taken over any cybervator that co-owned it no will longer have access to it nor any of the species of cyber.beast housed in the satellite. This also causes all companies within the satellite to lose stock value resets them all to zero.
 
-Some cybervators don't own thier own satellite. So they will rent cyber.beast from the satellite of another cybervator. This will in turn distribute the burden of defending the satellite. But they only get a small portion of the satellite's profit
+When a satellite changes ownership a notification is sent to all previously connected CSDs informing of the change in ownership and asks if they want to opt out of the new contract. And all CSD cyber.beast are replaced with the new cyber.beast. This is because the citizens may have invested bit gems into these satellites as product renters company owners and freelancers.
+
+Some cybervators don't own thier own satellite. So they will rent cyber.beast from the satellite of another cybervator. This will in turn distribute the burden of defending the satellite. But they only get a paid a salary equating to a fraction of the satellite's profit. They don't get to keep any of cyber.beast they capture instead it is keep by the cybervator that owns the satellite of the cyber.beast used to capture the cyber.beast.
 
 ## Transportation
 ### Hyperloop
