@@ -14,6 +14,8 @@ For a cybervator CSD's allows to access the [cyber.beast in the satellite](#sate
 **telecommunication:**
 It can be used to make a video or non-video phone calls, send text-based messages. It can also be used to browse the web as well.
 
+Cybervators are able to communicate telepathically via [hyperlinking](#hyperlink).
+
 **Translation:**
 Not everyone speaks the same language everyone as each race has their own language. The translator which allows everyone to understand each other by syncing the audio through the device and into cyberspace. This means that their will be no lag time when relaying it back to all CSDs within audio range given that cyberspace defy the laws of spacetime. It is then link up into their headphone visor. This makes it sound like a normal conversation in real-time. Or it appears in subtitles on thier visors.
 
@@ -21,7 +23,7 @@ Not everyone speaks the same language everyone as each race has their own langua
 instead of having to learn things data is uploaded to the device so they don’t have physical learn what is required for their occupations. This allows networks to upload only relevant data needed to complete a task so whenever they need a new product developed they just relay the info to their people on the CNS need to make it.
 
 **Work:**
-CSDs will autos select occupations that is best suited for some based on thier education, experience and [color type](../setting#color-types). People can use the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually do work from home. Most of thier task are automate, so  it can be completed with minimal effort. Such as writing the outline for a story while the Ai fills out the rest.
+CSDs will autos select occupations that is best suited for some based on thier education, experience and [color type](../setting#color-types). People can use the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually do work from home. Most of thier task are automate, so  it can be completed with minimal effort. Such as writing the outline for a story while the Ai fills out the rest. Or doing the bulk of the work(middle phase) for a drawing.
 
 **Health Care:**
 The CSD categorizes everyone so that they can have [personalized health](https://medium.com/neodotlife/rosalind-picard-tom-insel-and-smart-phones-for-mental-health-8bd20362e429) and education. provide with the health care they need based on their current behavior and the past behavior of their self and others. this also applies to education to maximize a citizens learning potential and guide them to what they will be best at. It also provides preventive care so they no what is the best diet for their color type.
