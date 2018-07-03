@@ -126,7 +126,7 @@ The solar cell allows them to also serve as a Dyson swarm. Because it is in spac
 Each satellite's Cyber.Beast is connected to and owned by a parent hub. Each satellite is a parent to multiple CSDs.
 Cybervators are given access to one or more of the cyber.beast housed in the satelilte making them the owner/co-owner of that satellite. Given that satellites are limited most cybervators will only own one satellite but one satellite will often by owned by multiple cybervators.
 
-Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed. Because it is 3 way quantum entanglement the cyber.beast can exist in 33 places at once. This is what makes CSDs, Hubs, and satellite [teleportation](#teleportation) possible.
+Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed. Because it is 3 way quantum entanglement the cyber.beast can exist in 3 places at once. This is what makes CSDs, Hubs, and satellite [teleportation](#teleportation) possible.
 
 Every Satellite represents an animal species i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family every time a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used either combined or separately from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
 
