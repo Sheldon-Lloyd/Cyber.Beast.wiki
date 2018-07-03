@@ -23,6 +23,8 @@ The average height is 6'-5" for men and 6'-0" for women. The average life span i
 There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people.
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
+### The Moons
+This where cybervators are taken to before they hatch and raised. This is also where they wait to be hired if they have no affiliation. It is also the base of the ReNet and BluNet Networks and is where they set the rules and manage currency.
 
 ## Color Types
 ### Red
