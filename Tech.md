@@ -23,7 +23,7 @@ Not everyone speaks the same language everyone as each race has their own langua
 instead of having to learn things data is uploaded to the device so they don’t have physical learn what is required for their occupations. This allows networks to upload only relevant data needed to complete a task so whenever they need a new product developed they just relay the info to their people on the CNS need to make it.
 
 **Work:**
-CSDs will autos select occupations that is best suited for some based on thier education, experience and [color type](../setting#color-types). People can use the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually do work from home. Most of thier task are automate, so  it can be completed with minimal effort. Such as writing the outline for a story while the Ai fills out the rest. Or doing the bulk of the work(middle phase) for a drawing.
+CSDs will autos select occupations that is best suited for some based on thier education, experience and [color type](../setting#color-types). People can use the CSD to connect to the Internet so they can use facilities equipment and transfer files with their this means everyone can usually do work from home. Most of thier task are automate, so  it can be completed with minimal effort. Such as writing the outline for a story while the Ai fills out the rest or turn a rough sketch into a final illustration.
 
 **Health Care:**
 The CSD categorizes everyone so that they can have [personalized health](https://medium.com/neodotlife/rosalind-picard-tom-insel-and-smart-phones-for-mental-health-8bd20362e429) and education. provide with the health care they need based on their current behavior and the past behavior of their self and others. this also applies to education to maximize a citizens learning potential and guide them to what they will be best at. It also provides preventive care so they no what is the best diet for their color type.
@@ -104,7 +104,11 @@ Limits the strength of cyber.beast and limits how long Synergy can last between 
 
 ### FistBump glove
 A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign blood cells and DNA along with it.
+
 ## Hubs
+Hubs are towers buried under the ground. They emit [pillars of light caused by crystals](http://en.wikipedia.org/wiki/Light_pillar) in side the hub. They first appeared as (craters around the world)[https://m.youtube.com/watch?v=ux4eFse-MCw]. They absorbed the planet's resources and energy to turned into underground towers and launched dyson spears also know as satellites. Each hub is comprised of multiple satellites. Hubs are what distributes the data, energy, and resources they get from cloud and sends it to all the CSDs connected, this works because Hub cyber.beast think the CSD and satellite cyber.beast are their children.
+In the past Hubs were taken over by defeating the cyber.beast on the lowest level of the hub. Each hub can have only a specific class of cyber.beast satellite that it controls.
+
 ## Satellite
 ![quantum satellite teleportation](https://raw.githubusercontent.com/Sheldon-Lloyd/Cyber.Beast/master/images/Quantum_Comm_Large.jpg)
 
@@ -112,17 +116,17 @@ _Image Source: https://www.wired.com/2012/10/quantum-satellite-teleportation/_
 
 ***
 
-They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite houses a family of cyber.beast  which are like a quantum computers so they can teleport information back down to be used by everyone else.
+They are [servers that are in space](https://www.geek.com/chips/connectx-wants-to-put-server-farms-in-space-1614728/) orbiting the planet so you can consider it to be literal cloud computing. Each satellite houses a family of cyber.beast  which are like a [quantum computers](http://mashable.com/2016/05/04/ibm-quantum-computing/#2GNPj_hDruqf) so they can teleport information back down to be used by everyone else.
 
 They are made of multiple time crystals that's combined into a sphere and encircled by a solar cell.
-Satellites are what contains data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to store light as data and energy since these are time crystals the are more energy efficient and more efficient quantum computers.
+Satellites are what contains data/gems the currency of this world they also act as a Dyson ring collecting energy from the sun (solar energy/particles/wind) and using time crystal state of matter to [store light as data and energy](https://www.youtube.com/watch?v=RkxlBKjCoA0) since these are [time crystals](https://www.youtube.com/watch?v=TjVi5L7cYLQ) the are more efficient in terms of quantum computing and storing energy.
 
 The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it can be stored as energy and also used to calculate and store information. Both the energy and information is teleported back to hubs to be used by cybervators and citzens.
 
 Each satellite's Cyber.Beast is connected to and owned by a parent hub. Each satellite is a parent to multiple CSDs.
 Cybervators are given access to one or more of the cyber.beast housed in the satelilte making them the owner/co-owner of that satellite. Given that satellites are limited most cybervators will only own one satellite but one satellite will often by owned by multiple cybervators.
 
-Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed.
+Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed. Because it is 3 way quantum entanglement teleportation CSDs, Hubs, and satellite is possible.
 
 Every Satellite represents an animal species i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family every time a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used either combined or separately from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
 
