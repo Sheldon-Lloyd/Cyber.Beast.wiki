@@ -1,3 +1,6 @@
+## Cyberspace
+Cyberspace (home of quantum physics) has been a part of the universe since the beginning of time It runs through whole universe which sometimes appears as [ghosts particles](https://www.youtube.com/watch?annotation_id=annotation_3171384001&feature=iv&src_vid=UdUbpdzCdu8&v=yB8CBEFDNC8) that can only be seen by cybervators. Cyberspace is the space between the multiverse in which time a space does not exist so no matter how long you think you were in cyberspace no time a passed. It can be thought of as a hallway that connects the parallel multiverse. It is what people think of as the collective consciousness. This enables instant communication and even teleportation throughout the universe, since there is no real time and space as it encompasses all parallel universes. Using cyber gems and CSD linked through satellites enables people to access cyberspace as long as it vibrates at the right frequency. 
+
 ## Cyber.Beast
 Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites but tamed CSDs or free roaming originating from hubs.
 do
@@ -37,7 +40,7 @@ Put simply CSD's constantly live streams everyone. Thus everyone is watched pano
 With everything being 3d print people don't buy and own items but instead rent the stock that controls that item. CSDs stores the key that serves prof for right to use of items.
 
 **3D printing:**
-the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite that uses a hadron collider to convert light into the material they need to create the item. The CSD then creates the item on the spot and if it is cloths the will be printed directly on the customers body.
+the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite that uses a hadron collider to convert light into the material they need to create the item. The CSD then creates the item on the spot and if it is clothes it can be printed directly on the customers body.
 
 **Teleportation:**
 Although Cyber.Beast are housed In a Hub or tail they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
@@ -59,7 +62,7 @@ Cyber Synergy combies a cybervator's strategic strengths and cyber.beast's tacti
 
 Cybervators cant stay in hyperlink or BurstDrive for long as the cyber.beast will try to take over the cybervators body. This is because Cyber.beast are in cyberspace and are trying to [come into the world through humans brain](https://blogs.scientificamerican.com/observations/could-human-and-computer-viruses-merge-leaving-both-realms-vulnerable/) even if they are in their tail ) as [virus(panspermia)](https://www.theatlantic.com/science/archive/2018/01/brain-cells-can-share-information-using-a-gene-that-came-from-viruses/550403/)
 
-Thanks to [delimiters](#delimiter) synergization can only last for 220 seconds. This prevents the cyber.beast from taking over a cybervators body.
+Cybervators can only synergize with one cyber.beast at a time. Cybervators can get around this limitation my fuseing to cyber.beast of the same species. Thanks to [delimiters](#delimiter) synergization can only last for 220 seconds. This prevents the cyber.beast from taking over a cybervators body.
 
 #### HyperLink
 This is when a Cybervator Synergizes with a cyber.beast in cyberspace
