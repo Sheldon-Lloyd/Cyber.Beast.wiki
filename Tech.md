@@ -1,10 +1,7 @@
 ## Cyberspace
 Cyberspace (home of quantum physics) has been a part of the universe since the beginning of time It runs through whole universe which sometimes appears as [ghosts particles](https://www.youtube.com/watch?annotation_id=annotation_3171384001&feature=iv&src_vid=UdUbpdzCdu8&v=yB8CBEFDNC8) that can only be seen by cybervators. Cyberspace is the space between the multiverse in which time a space does not exist so no matter how long you think you were in cyberspace no time a passed. It can be thought of as a hallway that connects the parallel multiverse. It is what people think of as the collective consciousness. This enables instant communication and even teleportation throughout the universe, since there is no real time and space as it encompasses all parallel universes. Using cyber gems and CSD linked through satellites enables people to access cyberspace as long as it vibrates at the right frequency. 
 
-## Cyber.Beast
-Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites but tamed CSDs or free roaming originating from hubs.
-do
-### CSD
+## CSD
 It syncs to the satellites houses the Cyber.Beast and is encompassed by a mini Hadron collider. They are used for the majority of peoples daily activities.
 
 CSD’s are given to each individual citizen functioning as drone -- like smart phones with advanced Ai. It floats and following their owner every where they go assisting its user.
@@ -13,7 +10,7 @@ The Ai does this not by reading the user's thoughts but instead their intent cal
 
 For a cybervator CSD's allows to access the [cyber.beast in the satellite](#satellite) so that they can [synergize with it](#synergization).
 
-#### Primary Functions of the CSD
+### Primary Functions of the CSD
 **telecommunication:**
 It can be used to make a video or non-video phone calls, send text-based messages. It can also be used to browse the web as well.
 
@@ -51,6 +48,26 @@ The CSDs of cybervators have mini hadron colliders along with the 3D printer whi
 CSD enables cybervators to control cyberbeast in cyberspace through hyperlink synergy. It also gives them the ability to burstDrive synergize. This is essentially gives them the ability to turn Cyber.Beast abilities into a weapon.
 
 Although a citizen's CSD's 3D printer gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the hub and has its own Hadron collider as it absorbes it's owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported. 
+
+## Cyber.Beast
+Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites but tamed CSDs or free roaming originating from hubs.
+do
+
+### Abilities
+[Delimiters](#delimiter) limit the strength and speed of the Cyber.Beast from 1-100%, depending on the cybervators experience and skill level and tail length. To prevent cybervators from going berserk limiters stop at 50% for each attribute. If the cyber.beast and fighter has a speed or strength ability compatibility then they can go up to 100% for that attribute and they start at 50%. Normal absorption is limited to 2%, but  someone with the rare absorption ability can absorb up to 100% damage of negated damage! Normal flight is 1% allowing high jumps. Its is a person fight or flight response that determine weather they have speed or strength
+
+All though there are more; the 5 basic cyber.beast abilities that Cybervators can use to its full potential by providing the energy are:
+**Recovery**
+The rate at which energy is recovered and converted into synergy while fighting
+**Speed**
+Use Lepton particles for varying levels of speed only Max can use Tachyons
+**Strength**
+Use Lepton or Boson(gravity) particles for varying levels of strength (mass) 
+**Quantum Field [1](https://www.quora.com/What-is-quantum-field-theory/answer/Barak-Shoshany), [2](https://www.youtube.com/watch?v=at-mgqQq9Ds)**
+The field which allows a cybervator to absorb or rebound energy from an attack depending on the cybervators type/Cyber.Beast. The more dense the field the more energy that is deviated before damage is taken. Some cyberbeast require more energy to create a field. The quantum field only absorbs attacks if they are not weak against a particular element and will absorb more energy if they strong against the element
+Use Boson particles for absorbing energy (gravity) 
+**Flight**
+Only people with flying cyber.beast becomes flyers. It allows them to fly their self and others between the moon, planet and [satellites](#satellites). Because of this only they can go on it uses a emdrive ([dark energy, dark matter](http://www.forbes.com/sites/startswithabang/2016/11/30/could-dark-matter-be-powering-the-emdrive/#354ed12e1e53), or antimatter). They don’t use or need a spacesuit as being plants they can survive in space for a decent amount of time [1](https://www.newscientist.com/article/mg20927953-500-vacuum-of-space-no-match-for-the-mighty-radish/), [2](http://www.dnaindia.com/scitech/report-scientists-find-how-some-plants-can-survive-near-vacuum-conditions-1494871). Technically everyone can fly but it is such a short duration that it is considered jumping. The higher someone's flight ability the longer they can fly.
 
 ### Synergization
 It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
@@ -109,12 +126,15 @@ The Delimiter Limits the strength of cyber.beast ensureing that a Cyber.Beast do
 
 This is because Cyber.beast are in cyberspace and are trying to [come into the world through humans brain](https://blogs.scientificamerican.com/observations/could-human-and-computer-viruses-merge-leaving-both-realms-vulnerable/) even if they are in their tail ) as [virus(panspermia)](https://www.theatlantic.com/science/archive/2018/01/brain-cells-can-share-information-using-a-gene-that-came-from-viruses/550403/).
 
+### RAM Capacity
+The amount of gems  from a Cyber.Beast a cybervator can process based on the length of their tails
+
 ### FistBump glove
 A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign blood cells and DNA along with it.
 
 ## Hubs
 Hubs are towers buried under the ground. They emit [pillars of light caused by crystals](http://en.wikipedia.org/wiki/Light_pillar) in side the hub. They first appeared as (craters around the world)[https://m.youtube.com/watch?v=ux4eFse-MCw]. They absorbed the planet's resources and energy to turned into underground towers and launched dyson spears also know as satellites. Each hub is comprised of multiple satellites. Hubs are what distributes the data, energy, and resources they get from cloud and sends it to all the CSDs connected, this works because Hub cyber.beast think the CSD and satellite cyber.beast are their children.
-In the past Hubs were taken over by defeating the cyber.beast on the lowest level of the hub. Each hub can have only a specific class of cyber.beast satellite that it controls.
+In the past Hubs were taken over by defeating the cyber.beast on the lowest level of the hub. Each hub can have only a specific class of cyber.beast satellite that it can control. They are Mammals, reptiles, amphibians, fish, birds, and insects.
 
 ## Satellite
 ![quantum satellite teleportation](https://raw.githubusercontent.com/Sheldon-Lloyd/Cyber.Beast/master/images/Quantum_Comm_Large.jpg)
