@@ -46,12 +46,11 @@ the CSD serves as a 3D printer teleporting the resource to 3D print the item the
 Although Cyber.Beast are housed In a Hub or tail they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
 
 **Weaponization:**
-The cyber.beast of cybervators are mini hadron colliders and 3D printers. The CSD enables them to fuse with their cybervator self-docking and connecting to their back. Some cybervator like dock the CSD it with their hand after it is slammed into their chest or other body parts as it wraps around their back. 
+The CSDs of cybervators have mini hadron colliders along with the 3D printer which is carried on the cybervator back when in BurstDrive turning energy into amour and elements for the cybervator. The CSD enables them to fuse with their cybervator self-docking and connecting to their back. Some cybervator like dock the CSD it with their hand after it is slammed into their chest or other body parts as it wraps around their back. 
 
 CSD enables cybervators to control cyberbeast in cyberspace through hyperlink synergy. It also gives them the ability to burstDrive synergize. This is essentially gives them the ability to turn Cyber.Beast abilities into a weapon.
 
 Although a citizen's CSD's 3D printer gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the hub and has its own Hadron collider as it absorbes it's owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported. 
-
 
 ### Synergization
 It's the link between a cybervator and a cyber.beast. Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast.
@@ -104,6 +103,9 @@ When a cyber.beast is depleted of bitgems they must synergize with a different c
 
 ### Delimiter
 Limits the strength of cyber.beast and limits how long Synergy can last between a Cybervator and their cyber.beast. It ensures that a Cyber.Beast does not use more energy than a Cybervator may have. And to make sure 80% of the cyber.beast is only distributed in 20% of the body this decrease the chance that the Cyber.Beast will take over the Cybervator. It limits the cyber.beast's power to the energy available in the tail of a cybervator at one time.
+
+Cyber.Beast are essentially viruses. Delimiters keep them mostly contained and thus [stored in the DNA](http://thenextweb.com/insider/2016/04/28/microsoft-turning-dna-ultimate-storage-device/) of the cybervator’s tail. Like a virus can't live long without a host, Cyber.Beast cannot live long outside of cyber.space without a host. Since cyber.beast are viruses they adapt to it’s user body like viruses becoming one with their DNA and giving them [new abilities sometimes stolen](https://www.washingtonpost.com/news/speaking-of-science/wp/2016/10/12/this-virus-may-have-stolen-deadly-dna-from-black-widow-spiders/?utm_term=.f823e9779def) from other cyber.beast. They have a symbiotic relationship similar to jellyfish and algae (providing sun for algae which gives the jellyfish glucose) as the cybervator provide energy and Cyber.Beast will convert that energy into power. But this needs to be limited otherwise the cyber.beast would try to deplete cybervator of every drop of energy they have killing them in the process
+
 
 ### FistBump glove
 A glove design to pierce the fist of another Cybervator of the same team. This temporarily allows them to share cyber.beast and hyperlink with each other. This accomplished by their blood being exchanged between them provide them with the needed DNA and cells. The effect does not last long because the immune system will eventually destroy the foreign blood cells and DNA along with it.
