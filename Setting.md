@@ -124,7 +124,7 @@ They have an affinity for using cyber.beast with high strong Q-fields and like t
 ### Cybervators
 Cybervators are are just like every one but they have a mutation that cause them to grow a tail. The tail is a transparent and jellyfish like which filled with cyber crystals. It is like the RAM for a computer but in this case allows them to contain the data for their cyber.beast. It also enables them to see and control Cyber.Beast. 
 
-The tail allows them to store extra energy which they use specifically for the cyber.beast who are attracted to the energy that radiates within these tails. This allows them to use AQP instead of ATP for energy with bitgems serving as the 4th source of energy. Because they have this [tail to store energy](https://en.wikipedia.org/wiki/African_fat-tailed_gecko) they also can't get fat. This means that the more they eat the longer their tail can potentially become.
+The tail allows them to store extra energy which they use specifically for the cyber.beast who are attracted to the energy that radiates within these tails. This allows them to use AQP instead of ATP for energy with bitgems serving as the 4th source of energy. Because they have this [tail to store energy](https://en.wikipedia.org/wiki/African_fat-tailed_gecko) they also can't get fat. Instead the more they eat the longer their tail can potentially become, which is why they eat more than the average citzen.
 
 They have the reproductive system of the air plant so they can only have one to two children once in their life time, but because it is combined with the birch tree they don't die after giving birth. This means they are dependent on citizens to maintain a stable population.
 
