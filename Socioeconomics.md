@@ -19,11 +19,10 @@ Everyone's CSD is also their own personal police droid being able to stun a pers
 
 ## Marriage
 mates/partners are determined by see if sparks(static shocks) literally fly between the two people and they usually have complementary/compatible elements
-As marriage is arranged it is done to unite subnets and insure genetic variation between color-types, children can have multiple parents and are selected based on gene compatibility: http://www.genepeeks.com/how_it_works/what_we_do_and_dont_do/?iau=false. This is determined by computers to predict the best outcome of genes and subnet potential 
+As marriage is arranged it is done to unite subnets and insure genetic variation between color-types, children can have two or more parents who are [paired based on gene compatibility](https://medcitynews.com/2014/01/digital-babies-steer-future-moms-toward-safer-sperm-donors/). This is determined by computers to predict the best outcome of genes and subnet potential 
 each mother will always have twins and can only have kids once.
-women taste a mans DNA when kissing so when a says a man a good kisser its actually their DNA they like
-http://www.eurekalert.org/pub_releases/2013-10/uoo-khu100913.php  
-https://www.youtube.com/watch?v=ixQbCXLUUj8  https://www.youtube.com/watch?v=iJjl9gHQ5FU 
+women taste a mans DNA when kissing so when a says a man a good kisser its actually their DNA they like [1](http://www.eurekalert.org/pub_releases/2013-10/uoo-khu100913.php), [2](https://www.youtube.com/watch?v=ixQbCXLUUj8), [3](https://www.youtube.com/watch?v=iJjl9gHQ5FU).
+
 Women have children by kissing a man or women and biting their tongue sucking their blood and saliva acts as pollen she can bit multiple tongues increasing the child genetic fitness. After some time she then loses her breast in which two children sometimes more if identical hatch from the seed. When the breast fall off they grow new breast. This allow them to breast feed the new born who can't photosynthesis yet.
 
 
