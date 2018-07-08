@@ -1,4 +1,6 @@
 ## Government
+Although the world has united two major companies have monoplized the world making them the new world order meaning they make the rules and if you dont live by them you are excommunicated( www.washingtonpost.com/news/posteverything/wp/2017/08/31/i-criticized-google-it-got-me-fired-thats-how-corporate-power-works/) . Even though it is decentralizedd these two companies manged to gain control of the world by owning all of these destralized companies that also have its own economy( https://www.technologyreview.com/s/610809/lets-destroy-bitcoin/ )
+
 Every network has a board of advisors that were former and retired presidents of the network their primary job is to help guide and develop new presidents. They also give them advice and vote on ideas but in the end the final decision is made by the president. Once you become a board member you can no longer compete to become the president.
 All elder council members are apart of both NRA and their respective networks they are all over 200 they are the ones that established the current society. They is a secret government is only the head of hubs know about it. Everyone else thinks they are a group of freelancers
 
@@ -15,7 +17,11 @@ The company can select the best content and pay that freelancer a bonus for that
 
 ### Law enforcement
 Everyone's CSD is also their own personal police droid being able to stun a person and if needed teleport a Cybervator to the scene. The CSD also lets cybervators monitor the citizens. There are 4 threat levels monitored by the CSD green(safe) yellow(possible threat) orange(probable threat) red(certain threat) once threat level reaches red a cybervator is teleported to the scene within seconds.
+
+https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving: The NRSA stops people from getting on the train if they have raised too many orange and yellow flags basically putting them on house arrest
+
 ## Cybervators
+The population of cybervators are limited not because of population control but because of elitism. since being a cybervator also means being limited to 2 children the population a cybervator don't grow. This is made worse by the fact that the marriage of citizens to cybervators is discourage and is called appropriation. Only when the population of cybervator decline will they allow the children of citizens to appropriate cybervator genes
 
 ## Marriage
 mates/partners are determined by see if sparks(static shocks) literally fly between the two people and they usually have complementary/compatible elements
