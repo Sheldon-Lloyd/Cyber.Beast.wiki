@@ -23,10 +23,14 @@ The benefits for subnets sponsoring people is that they(other freelancers/entrep
 ## Taxes
 BluNet and ReNet donate 20% of their income to their fans. Since the more money networks they make the more fans will make. This encourages people to work for them and instead of investing all of their time and effort in the CNS 
 
-Every one else is taxed 10% and they can choose what thier money goes towards such as basic health care or the basic income.
+Every one else is taxed 10% but can choose what thier money goes towards such as basic health care or the basic income.
 
 ## Universal Basic Income (UBI)
-The majority of UBI is donated by people who are encouraged to donate by creating a stock market for cybervators(or cybervator cyber.beast). It's paired with memorabilia/endorsements that could then be bought in the off season and traded during the season. The better the cybervator the higher the price which can go up and down during the season based on performance.
+The majority of UBI is donated by people who are encouraged to donated by creating a stock market for cybervators(or cybervator cyber.beast).
+
+Each season fans buy token of a chosen cybervator/team. The tokens can be used for memorabilia/endorsements or traded during the season. The better the cybervator the higher the price which can go up and down during the season based on performance.
+
+Cybervators can keep up to 50% of the money given to them through the CNS but they can take less if they want. The rest of the money is distributed amongst their fans
 
 ### Work life 
 The company can select the best content and pay that freelancer a bonus for that month/week. People use avatars to interact with other hubs that materialize and is controlled
@@ -36,8 +40,8 @@ Everyone's CSD is also their own personal police droid being able to stun a pers
 
 https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving: The NRSA stops people from getting on the train if they have raised too many orange and yellow flags basically putting them on house arrest
 
-## Cybervators
-The NRSA requires Cybervators to become the personal cybervator of their fans so with the help of AI they become responsible for monitoring and protecting their fans. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched. They also get to follow their favorite cybervator throughout the day.(although some of this footage is fake ie hiding the war)
+## Cybervators 
+The NRSA requires Cybervators to become the personal cybervator of their fans that paid for them. With the help of AI they become responsible for monitoring and protecting their fans. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched. They also get to follow their favorite cybervator throughout the day.(although some of this footage is fake ie hiding the war)
 
 The population of cybervators are limited not because of population control but because of elitism. since being a cybervator also means being limited to 2 children the population a cybervator don't grow. This is made worse by the fact that the marriage of citizens to cybervators is discourage and is called appropriation. Only when the population of cybervator decline will they allow the children of citizens to appropriate cybervator genes
 
