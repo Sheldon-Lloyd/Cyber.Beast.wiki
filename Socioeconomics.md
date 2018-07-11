@@ -6,11 +6,27 @@ All elder council members are apart of both NRA and their respective networks th
 
 ## Economics
 Citizens freelance their services on the net. Along with everyone being a freelancer. All products are open source but sponsored by a subnet/Hub. ReNet and BluNet both have differnt rules for keeping a ubi and maybe even each hub. To be ubi eligible People must be learning in some form or contribute to something even if it is a comment/review, donation or upvote, at least once a year or working on their own on project. They can apply for a project sponsor in hopes of getting sponsored and the best will get paid based on weekly contribution points. Education is free and decentralized but they must choose education under a hub based on their color type for a career that fits them. The skills can then be used to earn money as a top contributor. 
+
+The company can select the best content and pay that freelancer a bonus for that month/week. Companies like to use freelancers/agencies so that they can shift the blame to them instead to help hide the truth from the public.
+People use avatars to interact with other hubs that materialize and is controlled
+
 They can choose although they don’t have as their CSD will auto select hubs based on earning potential for the citizen. The subnet/hub they choose provides everyone with basic income ― thanks to the CNS in which each person income is also based on how much the network they are contracted with on a whole makes, this incentives people to work when they are not making enough money and ensures that when all jobs needed are filled those that can’t find one gets enough income to survive. Necessities in which they are given money for living essentials including security (cyber police) and housing is not and if they blow their money and can't afford rent they lose their income security and privacy. They have nothing but a CSD mainly so they can be monitored. 
+
 Everything is based on a freemium and patreon model where if someone wants the better version they can get premium subscriptions or buy the items.
+
 Whenever someone has an idea for a product they pick and pay a one time initial gem offering (transferring part of that citizens CSD gems) to a cybervator. The fresher the cybervator/cyber.beast the cheaper it is but this also means the company will worth less. It then becomes the job of the cybervator to endorse the sponsor for customers and freelancers. The same way a producer would do for a movie.
+
 People can switch subnets at any time by trading or selling their stock in the subnets satellite. This usually happens when a satellite changes owners or sometimes I'll be it rarely a cybervator changes teams/networks
+
 The benefits for subnets sponsoring people is that they(other freelancers/entrepreneurs) teach the prospective freelancers and entrepreneurs the skills they need to contribute and provide a safety net enabling to work at their best own whatever they want. Getting a portion 5-30% of the freelancer/entrepreneurs/gig worker profit if they make money as a fee for using the subnet. Therefore cybervator invest in citizens as they invest in them
+
+## Taxes
+BluNet and ReNet donate 20% of their income to their fans. Since the more money networks they make the more fans will make. This encourages people to work for them and instead of investing all of their time and effort in the CNS 
+
+Every one else is taxed 10% and they can choose what thier money goes towards such as basic health care or the basic income.
+
+## Universal Basic Income (UBI)
+The majority of UBI is donated by people who are encouraged to donate by creating a stock market for cybervators(or cybervator cyber.beast). It's paired with memorabilia/endorsements that could then be bought in the off season and traded during the season. The better the cybervator the higher the price which can go up and down during the season based on performance.
 
 ### Work life 
 The company can select the best content and pay that freelancer a bonus for that month/week. People use avatars to interact with other hubs that materialize and is controlled
@@ -21,6 +37,8 @@ Everyone's CSD is also their own personal police droid being able to stun a pers
 https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving: The NRSA stops people from getting on the train if they have raised too many orange and yellow flags basically putting them on house arrest
 
 ## Cybervators
+The NRSA requires Cybervators to become the personal cybervator of their fans so with the help of AI they become responsible for monitoring and protecting their fans. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched. They also get to follow their favorite cybervator throughout the day.(although some of this footage is fake ie hiding the war)
+
 The population of cybervators are limited not because of population control but because of elitism. since being a cybervator also means being limited to 2 children the population a cybervator don't grow. This is made worse by the fact that the marriage of citizens to cybervators is discourage and is called appropriation. Only when the population of cybervator decline will they allow the children of citizens to appropriate cybervator genes
 
 ## Marriage
