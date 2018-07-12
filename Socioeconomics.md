@@ -28,7 +28,7 @@ Every one else is taxed 10% but can choose what thier money goes towards such as
 ## Universal Basic Income (UBI)
 The majority of UBI is donated by people who are encouraged to donated by creating a stock market for cybervators(or cybervator cyber.beast).
 
-Each season fans buy token of a chosen cybervator/team. The tokens can be used for memorabilia/endorsements or traded during the season. The better the cybervator the higher the price which can go up and down during the season based on performance.
+Each season fans buy token of a chosen cybervator/team. The tokens can be used for memorabilia/endorsements or traded during the season. The better the cybervator/team the higher the price of the tokens which can go up and down during the season based on performance.
 
 Cybervators can keep up to 50% of the money given to them through the CNS but they can take less if they want. The rest of the money is distributed amongst their fans
 
