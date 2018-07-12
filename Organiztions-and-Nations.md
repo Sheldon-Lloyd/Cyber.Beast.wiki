@@ -11,7 +11,12 @@ As things currently stands the NRSA make many of the basic laws for the entire w
 
 ## Old world order
 ### Red Nation
+They are similar to the Blue nation in that they are very emotional. The difference is that they are more proactive and impulsive in thier action as a nation. They also have a habit of unintentionally pressing buttons they are paranoid of everyone
+
 ### Green Nation
+They are capitalistic and believe in every man for their self and have no problem stepping on the small guy they . Many times join or create the war to monetize on it like the newly discovered cyber technology.
 ### Blue Nation
+They want to have open borders they think knowledge and tech makes the world better. They are similar to the Blue nation in that they are very emotional. Despite being just as emotion driven as the Red nation they teach children to cut off their emotion in an attempt to make the nation more logical. This gives them perception of being calm when they actually depressed. Because they believe in repressing emotions they don't like the red nation who embrace emotions. They reactive, actively try to not hurt peoples feelings, and give everyone the benefit of the doubt.
+
 ### Black Nation
 ## White Nation
