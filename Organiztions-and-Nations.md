@@ -8,3 +8,10 @@ As things currently stands the NRSA make many of the basic laws for the entire w
 ## ReNet
 ## BluNet
 ## CNS
+
+## Old world order
+### Red Nation
+### Green Nation
+### Blue Nation
+### Black Nation
+## White Nation
