@@ -28,8 +28,7 @@ This where cybervators are taken to before they hatch and raised. This is also w
 
 ## Color Types
 ### Red
-proactive they are a combo of all the nation which i what sparks the civil war and are very emotional and are close to the  blue except they are more disjointed 
-They can see seconds into the future but can only see one possible future this what makes them more proactive to the point of being impulsive--acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. Being emotional makes them easy to manipulate even though despite being paranoid of everyone especially when it comes to trusting authority. They have a habit of pressing actual and metaphorical buttons
+They can see [seconds into the future](https://www.quantamagazine.org/to-make-sense-of-the-present-brains-may-predict-the-future-20180710/) but can only see one possible future this what makes them more proactive to the point of being impulsive--acting first and not thinking later. An artist type but aggressive in nature with high emotions, they tend to work in entertainment. Since they are extroverts and think best collaborating and building on the ideas of others. They come up with new ideas and concepts impulsively so it is not refined. This makes them great testers to make improvements. Being emotional makes them easy to manipulate even though despite being paranoid of everyone especially when it comes to trusting authority. They have a habit of pressing actual and metaphorical buttons
 
 
 **Physical description:**
@@ -76,7 +75,7 @@ Not having an affinity to any cyber.beast in particular using the one that fits 
 ### Blue
 They believe the path to a better world is through knowledge and technology. They tend to taper their emotion giving the perception of being calm when they are actually depressed. They don't like red people because they don't like emotions. They actively try to not hurt peoples feelings.
 
-They​ ​can​ ​see​ ​two​ ​possible​ ​futures​ this makes them trends towards being more reactive. This  They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
+They​ ​can​ ​see​ ​two​ [​possible​ ​futures](http://www.dailymail.co.uk/sciencetech/article-2029189/We-CAN-predict-future-The-brain-knows-whats-going-happen-does.html)​ this makes them trends towards being more reactive. This  They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
 
 **Fighting Style:**
 They form their cyber.beast and element on their legs. They​ ​fight​ ​in​ ​a passive​ ​style, they'll use close to mid range fast past style that focuses on counter moves and dodging rather than heavy defense. Given that they use their legs to fight they aren’t good at close quarter combat. The main reason being that they use distance and their perception of time​ ​slowing​ ​down​ ​for​ ​them​ ​​plan and then react to attacks. This​ ​ ​makes​ ​them are​ ​more​ ​tactical​ ​when​ ​fighting​ ​as​ ​they​ ​must​ ​decide​ ​which​ ​future to act on.​ ​
