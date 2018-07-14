@@ -8,11 +8,15 @@ As things currently stands the NRSA make many of the basic laws for the entire w
 ## ReNet
 A company who origins is rooted in the Red Nation, so most of the networks rule are based on it.
 
-The hold tournament based elections for chief
+The hold tournament based elections for Chief. The have never had a Blue Cybervator serve as the Chief
+
 ## BluNet
 A company who origins is rooted in the Blue Nation, so most of the networks rule are based on it. A network predicated on knowledge they require any on contracted to them to have a education in order to work as well as be eligible fore a UBI.
 
 The companies within this network get pay a UBI while learning but once they have completed the course they must take and pass a test to be able to contribute and get paid by the company. Some test are graded on a a curve in that they always only take the top percentile regardless of their score.
+
+The have never had a Red Cybervator serve as the Chief
+
 ## CNS
 
 ## Old world order
