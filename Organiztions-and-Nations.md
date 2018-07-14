@@ -6,7 +6,13 @@ The NRSA is headed by the former Networks chiefs of ReNet and BluNet. It's other
 As things currently stands the NRSA make many of the basic laws for the entire world including Citizens and Cybervators alike
 
 ## ReNet
+A company who origins is rooted in the Red Nation, so most of the networks rule are based on it.
+
+The hold tournament based elections for chief
 ## BluNet
+A company who origins is rooted in the Blue Nation, so most of the networks rule are based on it. A network predicated on knowledge they require any on contracted to them to have a education in order to work as well as be eligible fore a UBI.
+
+The companies within this network get pay a UBI while learning but once they have completed the course they must take and pass a test to be able to contribute and get paid by the company. Some test are graded on a a curve in that they always only take the top percentile regardless of their score.
 ## CNS
 
 ## Old world order
@@ -19,4 +25,6 @@ They are capitalistic and believe in every man for their self and have no proble
 They want to have open borders they think knowledge and tech makes the world better. They are similar to the Blue nation in that they are very emotional. Despite being just as emotion driven as the Red nation they teach children to cut off their emotion in an attempt to make the nation more logical. This gives them perception of being calm when they actually depressed. Because they believe in repressing emotions they don't like the red nation who embrace emotions. They reactive, actively try to not hurt peoples feelings, and give everyone the benefit of the doubt.
 
 ### Black Nation
-## White Nation
+They are protective sometimes to the determinant of society. This because they only protect the people they care about people. This makes them more tribal, which means they don't like outsiders. At times they have killed outsiders they have perceive to be a threat.
+### White Nation
+The opposite of the Black Nation they are overly altruistic, always wanting to be the white knight. This makes them constantly unhappy with the world as are looking for the next "villain" to take down.
