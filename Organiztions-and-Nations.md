@@ -8,19 +8,23 @@ As things currently stands the NRSA make many of the basic laws for the entire w
 ## ReNet
 A company who origins is rooted in the Red Nation, so most of the networks rule are based on it.
 
-The hold tournament based elections for Chief. The have never had a Blue Cybervator serve as the Chief
+The requirement for their UBI is that you must have contributed to a hub. The majority of Hub require that you not only contribute but that a contribution was accepted at least once in that year. Others just require that something gets accepted once as they give you a royalty of the products sell for a citizens contribution. This can even include selling your data for a UBI.
+
+They hold tournament based elections for Chief. The have never had a Blue Cybervator serve as the Chief.
 
 ## BluNet
 A company who origins is rooted in the Blue Nation, so most of the networks rule are based on it. A network predicated on knowledge they require any on contracted to them to have a education in order to work as well as be eligible fore a UBI.
 
 The companies within this network get pay a UBI while learning but once they have completed the course they must take and pass a test to be able to contribute and get paid by the company. Some test are graded on a a curve in that they always only take the top percentile regardless of their score.
 
-The have never had a Red Cybervator serve as the Chief
+The have never had a Red Cybervator serve as the Chief.
 
 ## CNS
 A recently founded organization first company in hundreds of years to not be owned by ReNet or BluNet. The CNS in a way is third Network although they don't act like it as they don't directly compete with them. Instead they act as an indifferent market place to trade and compete for cyber.beast.
 
 It is a sports league created specifically for the purpose of redistributing wealth creating a true UBI. As a side effect it has also kept the world at peace providing an outlet for mankinds desire for war.
+
+Tournaments are held 12 times a year Hubs can compete in by wagering one of their cyber.beast paired with thier best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Every one gets one match for each cyber.beast they have. If this means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12 week a champoinship match is is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
 
 ## Old world order
 ### Red Nation
