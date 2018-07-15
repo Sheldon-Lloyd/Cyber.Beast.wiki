@@ -18,6 +18,9 @@ The companies within this network get pay a UBI while learning but once they hav
 The have never had a Red Cybervator serve as the Chief
 
 ## CNS
+A recently founded organization first company in hundreds of years to not be owned by ReNet or BluNet. The CNS in a way is third Network although they don't act like it as they don't directly compete with them. Instead they act as an indifferent market place to trade and compete for cyber.beast.
+
+It is a sports league created specifically for the purpose of redistributing wealth creating a true UBI. As a side effect it has also kept the world at peace providing an outlet for mankinds desire for war.
 
 ## Old world order
 ### Red Nation
