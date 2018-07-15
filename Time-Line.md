@@ -33,8 +33,15 @@ This power allowed Bursun and the rest of the cybervators to not only gain freed
 Years after the wars the world has united into a borderless world devoid of conflict. What is left of the war is BluNet and ReNet to companies who's roots come from the blue and red nations.
 ## Year Zero
 
-The first cyberbeast is tamed
+The first cyber.beast is tamed
 
 ***
 
 > Bursun tames the first cyber.beast followed by Yaharia
+
+## Year TBD
+
+CNS Established
+***
+
+> the CNS sports league is created
