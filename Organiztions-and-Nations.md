@@ -20,11 +20,13 @@ The companies within this network get pay a UBI while learning but once they hav
 The have never had a Red Cybervator serve as the Chief.
 
 ## CNS
-A recently founded organization first company in hundreds of years to not be owned by ReNet or BluNet. The CNS in a way is third Network although they don't act like it as they don't directly compete with them. Instead they act as an indifferent market place to trade and compete for cyber.beast.
+A recently founded organization first company in hundreds of years to not be owned by ReNet or BluNet. The CNS in a way is third Network although they don't act like it as they don't directly compete with them. Mostly because it is composed of one hub and one/two satellite and has never tried to grow. Instead they act as an indifferent market place to trade and compete for cyber.beast.
 
 It is a sports league created specifically for the purpose of redistributing wealth creating a true UBI. As a side effect it has also kept the world at peace providing an outlet for mankinds desire for war.
 
-Tournaments are held 12 times a year Hubs can compete in by wagering one of their cyber.beast paired with thier best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Every one gets one match for each cyber.beast they have. If this means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12 week a champoinship match is is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
+Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with thier best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Every one gets one match for each cyber.beast they have. If this means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week a championship match is is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
+
+In the week prior to each tournament Hubs will select their best cybervators and a cyber.beast to compete. Citizens can wager on which team they think will win and is given token stocks for that teams cyber.beast
 
 ## Old world order
 ### Red Nation
