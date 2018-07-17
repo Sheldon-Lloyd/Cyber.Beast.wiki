@@ -30,7 +30,9 @@ Tournaments are held 4 times a year Hubs can compete in by wagering one of their
 
 In the week prior to each tournament Hubs will select their best cybervators and a cyber.beast to compete. Citizens can wager on which team they think will win and is given token stocks for that teams cyber.beast.
 
-Since the team that that gets the most donations is the one that wins. People have always assumed that more  gems equals more power. However this is not the case instead it is a quantum effect[1](https://www.youtube.com/watch?v=mJh-bcaw7SY), [](https://www.youtube.com/watch?v=kOcPHOJ7GAQ) in which more fans equal more power. This is because more people want and expect that team to win making them more likely to win
+Since the team that that gets the most donations is the one that wins. People have always assumed that more  gems equals more power. However this is not the case instead it is a quantum effect[1](https://www.youtube.com/watch?v=mJh-bcaw7SY), [2](https://www.youtube.com/watch?v=kOcPHOJ7GAQ) in which more fans equal more power. This is because more people want and expect that team to win making them more likely to win.
+
+Like ReNet and BluNet the CNS also allows monitoring but monitoring goes both ways as fans can monitor the Cybervators of a team and Cybervator can monitor their fans. This is what allows fans to watch the match of the teams they bought tokens from. The NRSA has also required Cybervators to [protect the fans](../Socioeconomics#Policing) that have bought their tokens.
 
 ### Teams
 Teams consist of 5 Cybervators usually one red, green, blue, black, and white  cybervators
