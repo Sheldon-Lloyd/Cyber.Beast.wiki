@@ -17,7 +17,7 @@ A company who origins is rooted in the Blue Nation, so most of the networks rule
 
 The companies within this network get pay a UBI while learning but once they have completed the course they must take and pass a test to be able to contribute and get paid by the company. Some test are graded on a a curve in that they always only take the top percentile regardless of their score.
 
-Where ReNet inventivenesses people to give up their data BluNet secretly takes their  data
+Where ReNet insentives people to give up their data BluNet secretly takes their  data
 
 The have never had a Red Cybervator serve as the Chief.
 
@@ -28,7 +28,9 @@ It is a sports league created specifically for the purpose of redistributing wea
 
 Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with thier best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Every one gets one match for each cyber.beast they have. If this means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week a championship match is is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
 
-In the week prior to each tournament Hubs will select their best cybervators and a cyber.beast to compete. Citizens can wager on which team they think will win and is given token stocks for that teams cyber.beast
+In the week prior to each tournament Hubs will select their best cybervators and a cyber.beast to compete. Citizens can wager on which team they think will win and is given token stocks for that teams cyber.beast.
+
+Since the team that that gets the most donations is the one that wins. People have always assumed that more  gems equals more power. However this is not the case instead it is a [quantum effect](https://www.youtube.com/watch?v=mJh-bcaw7SY) in which more fans equal more power. This is because more people want and expect that team to win making them more likely to win
 
 ### Teams
 Teams consist of 5 Cybervators usually one red, green, blue, black, and white  cybervators
