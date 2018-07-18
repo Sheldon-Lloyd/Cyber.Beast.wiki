@@ -8,7 +8,7 @@ As things currently stands the NRSA make many of the basic laws for the entire w
 ## ReNet
 A company who origins is rooted in the Red Nation, so most of the networks rule are based on it.
 
-The requirement for their UBI is that you must have contributed to a hub. The majority of Hub require that you not only contribute but that a contribution was accepted at least once in that year. Others just require that something gets accepted once as they give you a royalty of the products sell for a citizens contribution. This can even include selling your data for a UBI.
+The requirement for their UBI is that you must have contributed to a hub. The majority of Hub require that you not only contribute but that a contribution was accepted at least once in that year. Others just require that something gets accepted once as they give you a royalty of the products sell for a citizens contribution. This can even include [selling your data](https://www.economist.com/the-world-if/2018/07/07/what-if-people-were-paid-for-their-data) for a UBI.
 
 They hold tournament based elections for Chief. The have never had a Blue Cybervator serve as the Chief.
 
