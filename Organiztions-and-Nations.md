@@ -24,15 +24,21 @@ The have never had a Red Cybervator serve as the Chief.
 ## CNS
 A recently founded organization first company in hundreds of years to not be owned by ReNet or BluNet. The CNS in a way is third Network although they don't act like it as they don't directly compete with them. Mostly because it is composed of one hub and one/two satellite and has never tried to grow. Instead they act as an indifferent market place to trade and compete for cyber.beast.
 
-It is a sports league created specifically for the purpose of redistributing wealth creating a true UBI. As a side effect it has also kept the world at peace providing an outlet for mankinds desire for war.
+It is a sports league created specifically for the purpose of incentivising redistributing wealth creating a true UBI with no strings attached. As a side effect it has also kept the world at peace providing an outlet for mankind's desire for war.
 
-Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with thier best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Every one gets one match for each cyber.beast they have. If this means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week a championship match is is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
+People are encouraged to donate by turning it into a stock market for cybervators/cyber.beast paired with tokens that can be used for memorabilia and endorsements that could then be bought in the off season and traded during the season. The better the cybervator/cyber.beast the higher the price which can go up and down during the season based on performance. The citizens CSD turns into the cyber.beast of their personal cybervator.
+
+Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with thier best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Every one gets one match for each cyber.beast they have. This means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week a championship match is is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
 
 In the week prior to each tournament Hubs will select their best cybervators and a cyber.beast to compete. Citizens can wager on which team they think will win and is given token stocks for that teams cyber.beast.
 
+The fans of the team that wins the championship
+
 Since the team that that gets the most donations is the one that wins. People have always assumed that more  gems equals more power. However this is not the case instead it is a quantum effect[1](https://www.youtube.com/watch?v=mJh-bcaw7SY), [2](https://www.youtube.com/watch?v=kOcPHOJ7GAQ) in which more fans equal more power. This is because more people want and expect that team to win making them more likely to win.
 
-Like ReNet and BluNet the CNS also allows monitoring but monitoring goes both ways as fans can monitor the Cybervators of a team and Cybervator can monitor their fans. This is what allows fans to watch the match of the teams they bought tokens from. The NRSA has also required Cybervators to [protect the fans](../Socioeconomics#Policing) that have bought their tokens.
+Like ReNet and BluNet the CNS also allows monitoring but monitoring goes both ways as fans can monitor the Cybervators of a team and Cybervator can monitor their fans. This is what allows fans to watch the match of the teams they bought tokens from. They also get to follow their favorite Cybervator throughout the day. The NRSA has also required Cybervators to monitor and [protect the fans](../Socioeconomics#Policing) that have bought their tokens. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched.
+
+With CNS incentivised the live streaming cybervators 24/7 are notified whenever and to whoever is watching, although people mostly watch during the matches. This is required in order for cybervator to participate. The first cybervators that joined was mostly rookies as it provided easy cash and a UBI. Usually they wouldn't have any much money until they found and mine cyber.beast.
 
 ### Teams
 Teams consist of 5 Cybervators usually one red, green, blue, black, and white  cybervators
