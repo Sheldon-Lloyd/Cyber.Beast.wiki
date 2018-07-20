@@ -3,10 +3,12 @@ Although the world has united two major companies called networks have monopoliz
 
 These two companies have become so big to the point in which they have become powerful enough to rule over people like [pseudo-governments](https://www.theatlantic.com/magazine/archive/2018/07/lina-khan-antitrust/561743/). As they are fully ingrained into everyones life as the serve as their [customers, suppliers, investees and employees](https://www.washingtonpost.com/business/is-amazon-getting-too-big/2017/07/28/ff38b9ca-722e-11e7-9eac-d56bd5568db8_story.html).
 
-Every network has a board of advisors that were former and retired presidents of the network their primary job is to help guide and develop new presidents. They also give them advice and vote on ideas but in the end the final decision is made by the president. Once you become a board member you can no longer compete to become the president.
+Every network is headed by a Chief and has a board of advisors that were former and retired Cheif of the network their primary job is to help guide and develop new presidents. They also give them advice and vote on ideas but in the end the final decision is made by the Chief. Once you become a board member you can never again become the Chief.
 All elder council members are apart of both NRA and their respective networks they are all over 200 they are the ones that established the current society. They is a secret government is only the head of hubs know about it. Everyone else thinks they are a group of freelancers
 
 BluNet and ReNet had been competing with each other before they were even monopolies. Them became who they are today is as a result of their competitiveness combined with the fall of the [old world order](../organizations-and-nations#old-world-order). with the collapse people need someone to lead them that leadership came in the form of hundreds corporations. Each company competed to be the ones on top. Eventually it dwindled to just two as all the other corporation either went bankrupt or was but be ReNet and BluNet. If was not for the intense rivalry between these two companies it may have only be one dominating corporation.
+
+Having no borders ReNet and and BluNet are more like political parties than countries in terms of the way people enteract with them. Some people are loyal to either ReNet or BluNet while others are completely impartial.
 
 ## Economics
 Citizens freelance their services on the net. Along with everyone being a freelancer. All products are open source but sponsored by a subnet/Hub. ReNet and BluNet both have differnt rules for keeping a ubi and maybe even each hub. To be ubi eligible People must be learning in some form or contribute to something even if it is a comment/review, donation or upvote, at least once a year or working on their own on project. They can apply for a project sponsor in hopes of getting sponsored and the best will get paid based on weekly contribution points. Education is free and decentralized but they must choose education under a hub based on their color type for a career that fits them. The skills can then be used to earn money as a top contributor. 
@@ -40,9 +42,16 @@ Cybervators can keep up to 50% of the money given to them through the CNS but th
 The company can select the best content and pay that freelancer a bonus for that month/week. People use avatars to interact with other hubs that materialize and is controlled
 
 ### Law enforcement
+Living in a border less world does not mean that everyone lives by one set of laws. Instead every person lives by the set of rules for what ever [Subnet](#subnet) they are affiliated with which they can change anytime. This means each person live by the different laws of that Subnet but the CSD will inform other of them. 
+
+Thanks to teleportation they are afforded the protection of that Subnet. Breaking the rules depending on severity will trigger intervention by Cybervators who can teleport to the scene.
+
 Everyone's CSD is also their own personal police droid being able to stun a person and if needed teleport a Cybervator to the scene. The CSD also lets cybervators monitor the citizens. There are 4 threat levels monitored by the CSD green(safe) yellow(possible threat) orange(probable threat) red(certain threat) once threat level reaches red a cybervator is teleported to the scene within seconds.
 
-https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving: The NRSA stops people from getting on the train if they have raised too many orange and yellow flags basically putting them on house arrest
+Punishment from breaking certain rules can mean being jail time for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or acces to the train[[1](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)] The NRSA stops people from getting on the train if they have raised too many orange and yellow flags basically putting them on house arrest.
+
+
+
 
 ## Cybervators 
 The population of cybervators are limited not because of population control but because of elitism. since being a cybervator also means being limited to 2 children the population a cybervator don't grow. This is made worse by the fact that the marriage of citizens to cybervators is discourage and is called appropriation. Only when the population of cybervator decline will they allow the children of citizens to appropriate Cybervator genes
@@ -51,8 +60,8 @@ The population of cybervators are limited not because of population control but 
 The NRSA requires Cybervators to become the personal cybervator of their fans that paid for them. With the help of AI they become responsible for monitoring and protecting their fans. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched. They also get to follow their favorite cybervator throughout the day.
 ### Endorsements
 
-
-## Marriage
+## Family
+### Marriage
 mates/partners are determined by see if sparks(static shocks) literally fly between the two people and they usually have complementary/compatible elements
 As marriage is arranged it is done to unite subnets and insure genetic variation between color-types, children can have two or more parents who are [paired based on gene compatibility](https://medcitynews.com/2014/01/digital-babies-steer-future-moms-toward-safer-sperm-donors/). This is determined by computers to predict the best outcome of genes and subnet potential 
 each mother will always have twins and can only have kids once.
