@@ -5,6 +5,8 @@ The planet only has a winter on the north and south poles. No one lives on these
 
 The planet has 24 hour days and 365 day years.
 
+Everyone lives on a single super continent with the only continent of the planet other ice masses on the north and south poles.
+
 The inhabitants of the world call their planet earth like our own. Despite calling their self humans these [people have evolved from planets](https://www.pri.org/stories/2014-01-09/new-research-plant-intelligence-may-forever-change-how-you-think-about-plants) instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy. They have wooden bones
 
 ## Inhabitants
@@ -22,7 +24,7 @@ They kept their dodder plant muscular system which sits in between the wood(bone
 
 The average height is 6'-5" for men and 6'-0" for women. The average life span is 200 years.
 
-There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people.
+There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people. They each speak a different language but thanks to the [translation abilities of the CSD](../tech#csd) their are no language barriers.
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
 ### The Moons
@@ -129,4 +131,4 @@ The tail allows them to store extra energy which they use specifically for the c
 
 They have the reproductive system of the air plant so they can only have one to two children once in their life time, but because it is combined with the birch tree they don't die after giving birth. This means they are dependent on citizens to maintain a stable population.
 
-When a cybervator comes of age they choose a hub that will allow them to rent a cyber.beast. If thier family owns a satellite they are given them co-ownership their first [satellite](../socioeconomics#cybervator/endorsement). Cybervators use cyber.beast through a process called synergization. This gives them extraordinary abilities unique to each cyber.beast. They also augment abilities they already a have one of which is the ability to grow an armor. Most of humans of the the cyber suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue cybervators can see a clearer picture of the future. Black and white Cybervators can see a future into the past of others. Green Cybervators can more easily read the present thoughts of others.
+When a cybervator comes of age they choose a hub that will allow them to rent a cyber.beast. If thier family owns a satellite they are given them co-ownership their first [satellite](../socioeconomics#cybervator). Cybervators use cyber.beast through a process called synergization. This gives them extraordinary abilities unique to each cyber.beast. They also augment abilities they already a have one of which is the ability to grow an armor. Most of humans of the the cyber suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue cybervators can see a clearer picture of the future. Black and white Cybervators can see a future into the past of others. Green Cybervators can more easily read the present thoughts of others.
