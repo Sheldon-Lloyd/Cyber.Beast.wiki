@@ -24,7 +24,7 @@ They kept their dodder plant muscular system which sits in between the wood(bone
 
 The average height is 6'-5" for men and 6'-0" for women. The average life span is 200 years.
 
-There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people. They each speak a different language but thanks to the [translation abilities of the CSD](../tech#csd) their are no language barriers.
+There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people. They each speak a different language but thanks to the [translation abilities of the CSD](../tech#primary-functions-of-the-csd) their are no language barriers.
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
 ### The Moons
