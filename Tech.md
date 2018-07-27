@@ -160,7 +160,7 @@ Satellites are what contains data/gems the currency of this world they also act 
 The solar cell allows them to also serve as a Dyson swarm. Because it is in space it can collect solar energy, particles, and wind. Once collected it can be stored as energy and also used to calculate and store information. Both the energy and information is teleported back to hubs to be used by cybervators and citzens.
 
 Each satellite's Cyber.Beast is connected to and owned by a parent hub. Each satellite is a parent to multiple CSDs.
-Cybervators are given access to one or more of the cyber.beast housed in the satelilte making them the owner/co-owner of that satellite. Given that satellites are limited most cybervators will only own one satellite but one satellite will often by owned by multiple cybervators.
+Cybervators are given access to one or more of the cyber.beast housed in the satelilte making them the owner/co-owner of that satellite. Given that satellites are limited most cybervators will only own one satellite but one satellite will often by owned by multiple cybervators all  contracted to the same hub.
 
 Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed. Because it is 3 way quantum entanglement the cyber.beast can exist in 3 places at once. This is what makes CSDs, Hubs, and satellite [teleportation](#teleportation) possible.
 
