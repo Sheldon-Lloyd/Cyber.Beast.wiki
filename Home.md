@@ -1,5 +1,5 @@
 Welcome to the Cyber.Beast wiki!
-This is comprehensive wiki for the Cyber.Beast universe so to be warned you may run across spoilers
+This is a comprehensive wiki for the Cyber.Beast universe so to be warned you may run across spoilers
 
 Cyber.Beast is a creative commons webcomic that is meant to expanded upon.
 
