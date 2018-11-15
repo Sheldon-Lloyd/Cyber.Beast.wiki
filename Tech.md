@@ -1,3 +1,6 @@
+## Cyber.Beast
+Cyber.Beast can almost be considered a living computer as they are advanced Ai that has a will of their own. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites but tamed CSDs or free roaming originating from hubs.
+
 ## Cyberspace
 Cyberspace (home of quantum physics) has been a part of the universe since the beginning of time It runs through whole universe which sometimes appears as [ghosts particles](https://www.youtube.com/watch?annotation_id=annotation_3171384001&feature=iv&src_vid=UdUbpdzCdu8&v=yB8CBEFDNC8) that can only be seen by cybervators. Cyberspace is the space between the multiverse in which time a space does not exist so no matter how long you think you were in cyberspace no time a passed. It can be thought of as a hallway that connects the parallel multiverse. It is what people think of as the collective consciousness. This enables instant communication and even teleportation throughout the universe, since there is no real time and space as it encompasses all parallel universes. Using cyber gems and CSD linked through satellites enables people to access cyberspace as long as it vibrates at the right frequency. 
 
@@ -48,10 +51,6 @@ The CSDs of cybervators have mini hadron colliders along with the 3D printer whi
 CSD enables cybervators to control cyberbeast in cyberspace through hyperlink synergy. It also gives them the ability to burstDrive synergize. This is essentially gives them the ability to turn Cyber.Beast abilities into a weapon.
 
 Although a citizen's CSD's 3D printer gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the hub and has its own Hadron collider as it absorbes it's owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported. 
-
-## Cyber.Beast
-Advanced Ai that can almost be considered a living computer. They exist in both cyberspace and spacetime. Cyberspace is consisted of cyber.beast that are stationary and bound by satellites but tamed CSDs or free roaming originating from hubs.
-do
 
 ### Abilities
 [Delimiters](#delimiter) limit the strength and speed of the Cyber.Beast from 1-100%, depending on the cybervators experience and skill level and tail length. To prevent cybervators from going berserk limiters stop at 50% for each attribute. If the cyber.beast and fighter has a speed or strength ability compatibility then they can go up to 100% for that attribute and they start at 50%. Normal absorption is limited to 2%, but  someone with the rare absorption ability can absorb up to 100% damage of negated damage! Normal flight is 1% allowing high jumps. Its is a person fight or flight response that determine weather they have speed or strength
