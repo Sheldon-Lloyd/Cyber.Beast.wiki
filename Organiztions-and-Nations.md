@@ -34,6 +34,8 @@ In the week prior to each tournament Hubs will select their best cybervators and
 
 The fans of the team that wins the championship
 
+The rules of cyberspace fights are regulated and enforced by the fans in a crowd sourced manner
+
 Since the team that that gets the most donations is the one that wins. People have always assumed that more  gems equals more power. However this is not the case instead it is a quantum effect[1](https://www.youtube.com/watch?v=mJh-bcaw7SY), [2](https://www.youtube.com/watch?v=kOcPHOJ7GAQ) in which more fans equal more power. This is because more people want and expect that team to win making them more likely to win.
 
 Like ReNet and BluNet the CNS also allows monitoring but monitoring goes both ways as fans can monitor the Cybervators of a team and Cybervator can monitor their fans. This is what allows fans to watch the match of the teams they bought tokens from. They also get to follow their favorite Cybervator throughout the day. The NRSA has also required Cybervators to monitor and [protect the fans](../Socioeconomics#Policing) that have bought their tokens. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched.
