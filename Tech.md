@@ -142,7 +142,7 @@ A glove design to pierce the fist of another Cybervator of the same team. This t
 
 ## Hubs
 Hubs are towers buried under the ground. They emit [pillars of light caused by crystals](http://en.wikipedia.org/wiki/Light_pillar) in side the hub. They first appeared as (craters around the world)[https://m.youtube.com/watch?v=ux4eFse-MCw]. They absorbed the planet's resources and energy to turned into underground towers and launched dyson spears also know as satellites. Each hub is comprised of multiple satellites. Hubs are what distributes the data, energy, and resources they get from cloud and sends it to all the CSDs connected, this works because Hub cyber.beast think the CSD and satellite cyber.beast are their children.
-In the past Hubs were taken over by defeating the cyber.beast on the lowest level of the hub. Each hub can have only a specific class of cyber.beast satellite that it can control. They are Mammals, reptiles, amphibians, fish, birds, and insects.
+In the past Hubs were taken over by defeating the cyber.beast on the lowest level of the hub.
 
 ## Satellite
 ![quantum satellite teleportation](https://raw.githubusercontent.com/Sheldon-Lloyd/Cyber.Beast/master/images/Quantum_Comm_Large.jpg)
@@ -163,7 +163,7 @@ Cybervators are given access to one or more of the cyber.beast housed in the sat
 
 Whenever a cybervator goes into burstdrive there satellite will teleport the cyber.beast along with solar energy and particles needed. Because it is 3 way quantum entanglement the cyber.beast can exist in 3 places at once. This is what makes CSDs, Hubs, and satellite [teleportation](#teleportation) possible.
 
-Every Satellite represents an animal species i.e. raptor. So if a cybervator owns a cyber.beast in the raptor family every time a cybervators they defeat a cyber.beast in the raptor family they can store it in that satellite to be used either combined or separately from the raptor cyber.beast they already own in that cyber.beast. If they capture a cyber.beast outside of that satellites family the cyber.beast will simply become bitgems for the satellite.
+Every Satellite represents can have only a specific class of cyber.beast. They are Mammals, reptiles, amphibians, fish, birds, and insects. So if a cybervator owns a cyber.beast in the bird class every time they defeat a bird class cyber.beast they can store it in that satellite to be used either combined or separately from the bird cyber.beast they already own in that satellite. If they capture a cyber.beast outside of that satellites class the cyber.beast will simply become bitgems for the satellite.
 
 Each satellite represents a company/agency owned by a family of cybervators. The owners of cyber.beast are responsible for protecting their hub. This is why it is common for a cybervator to partner with other cybervators to help protect their satellite usually in the [form of marriage](../wiki/Socioeconomics#marriage). This creates a what is called a subnet. This name stems from the fact they are technically subsidiaries of their respective networks. 
 
