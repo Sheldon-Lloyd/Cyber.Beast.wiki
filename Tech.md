@@ -56,16 +56,21 @@ Although a citizen's CSD's 3D printer gets its resources teleported from the hub
 [Delimiters](#delimiter) limit the strength and speed of the Cyber.Beast from 1-100%, depending on the cybervators experience and skill level and tail length. To prevent cybervators from going berserk limiters stop at 50% for each attribute. If the cyber.beast and fighter has a speed or strength ability compatibility then they can go up to 100% for that attribute and they start at 50%. Normal absorption is limited to 2%, but  someone with the rare absorption ability can absorb up to 100% damage of negated damage! Normal flight is 1% allowing high jumps. Its is a person fight or flight response that determine weather they have speed or strength
 
 All though there are more; the 5 basic cyber.beast abilities that Cybervators can use to its full potential by providing the energy are:
-**Recovery**
+
+**Recovery:**
 The rate at which energy is recovered and converted into synergy while fighting
-**Speed**
+
+**Speed:**
 Use Lepton particles for varying levels of speed only Max can use Tachyons
-**Strength**
+
+**Strength:**
 Use Lepton or Boson(gravity) particles for varying levels of strength (mass) 
-**Quantum Field [1](https://www.quora.com/What-is-quantum-field-theory/answer/Barak-Shoshany), [2](https://www.youtube.com/watch?v=at-mgqQq9Ds)**
+
+**Quantum Field [1](https://www.quora.com/What-is-quantum-field-theory/answer/Barak-Shoshany), [2](https://www.youtube.com/watch?v=at-mgqQq9Ds):**
 The field which allows a cybervator to absorb or rebound energy from an attack depending on the cybervators type/Cyber.Beast. The more dense the field the more energy that is deviated before damage is taken. Some cyberbeast require more energy to create a field. The quantum field only absorbs attacks if they are not weak against a particular element and will absorb more energy if they strong against the element
 Use Boson particles for absorbing energy (gravity) 
-**Flight**
+
+**Flight:**
 Only people with flying cyber.beast becomes flyers. It allows them to fly their self and others between the moon, planet and [satellites](#satellites). Because of this only they can go on it uses a emdrive ([dark energy, dark matter](http://www.forbes.com/sites/startswithabang/2016/11/30/could-dark-matter-be-powering-the-emdrive/#354ed12e1e53), antimatter, or [magnetic fields](https://www.theatlantic.com/science/archive/2018/07/the-electric-flight-of-spiders/564437/)). They don’t use or need a spacesuit as being plants they can survive in space for a decent amount of time [1](https://www.newscientist.com/article/mg20927953-500-vacuum-of-space-no-match-for-the-mighty-radish/), [2](http://www.dnaindia.com/scitech/report-scientists-find-how-some-plants-can-survive-near-vacuum-conditions-1494871). Technically everyone can fly but it is such a short duration that it is considered jumping. The higher someone's flight ability the longer they can fly.
 
 ### Synergization
