@@ -70,7 +70,8 @@ The surname comes from the family that has the most wealth at the inception of t
 each mother will always have twins and can only have kids once.
 women taste a mans DNA when kissing so when a says a man a good kisser its actually their DNA they like [[8](http://www.eurekalert.org/pub_releases/2013-10/uoo-khu100913.php)], [[9](https://www.youtube.com/watch?v=ixQbCXLUUj8)], [[10](https://www.youtube.com/watch?v=iJjl9gHQ5FU)].
 
-Women have children by kissing a man or women and biting their tongue sucking their blood and saliva acts as pollen she can bit multiple tongues increasing the child genetic fitness. After some time she then loses her breast in which two children sometimes more if identical hatch from the seed. When the breast fall off they grow new breast. This allow them to breast feed the new born who can't photosynthesis yet.
+Women have children by kissing a man or women and biting their tongue sucking their blood and saliva acts as pollen she can bit multiple tongues increasing the child genetic fitness. After some time she then loses her breast in which two children sometimes more if identical hatch from the seed. When the breast fall off they grow new breast. This allow them to breast feed the newborn who can't photosynthesis yet.
 
+Since kissing produces babies for cyber universe human holding hands is akin to kissing.
 
 Cybervators are not necessarily permanently affiliated with a network but rather they sign contracts with subnets they want to work for. Although many are loyal due to family ties if a family owns a subnet in that network. Subnets are family owned and can merge through marriage and becomes a new company when the child takes over. If the marriage if with the other network the child gets to choose which to affiliate with. These subnets are semi permanently affiliated with a network and have collection of satellites which basically a subsidiary company. They then give their children satellites
