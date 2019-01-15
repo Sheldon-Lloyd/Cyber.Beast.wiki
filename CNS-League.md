@@ -1,0 +1,2 @@
+## Rules
+You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
