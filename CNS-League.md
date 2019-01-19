@@ -16,6 +16,8 @@ The winning team keeps satellites from all losing teams
 
 Matches are fought until one team remains who is declared the champion
 
+Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with their best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Everyone gets one match for each cyber.beast they have. This means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week, a championship match is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
+
 ### Rules
 You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
 
@@ -24,3 +26,6 @@ Rosters can have substitutions in between matches if a team member resigns(IR). 
 Trades can also be made during the tournament most of which are within the same Network
 
 Roster Substitutions cannot be made during matches
+
+## Cyberspace
+The rules of cyberspace fights are regulated and enforced by the fans in a crowdsourced manner
