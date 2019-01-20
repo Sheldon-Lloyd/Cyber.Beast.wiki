@@ -1,24 +1,28 @@
 ## World
 The planet sits in a 3 star solar system orbiting them in a way that prevents night from ever occurring. It dos however have two moons causing quit frequent eclipses this is the only "night fall" that can be experienced.
 
-The planet only has a winter on the north and south poles. No one lives on these poles so people don't ever experience winter.
+The planet only has winter on the north and south poles. No one lives on these poles so people don't ever experience winter.
 
 The planet has 24 hour days and 365 day years.
 
-Everyone lives on a single super continent with the only continent of the planet other ice masses on the north and south poles.
+Everyone lives on a single supercontinent with the only continent of the planet other ice masses on the north and south poles.
 
 The inhabitants of the world call their planet earth like our own. Despite calling their self humans these [people have evolved from planets](https://www.pri.org/stories/2014-01-09/new-research-plant-intelligence-may-forever-change-how-you-think-about-plants) instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy. They have wooden bones
 
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit.
 
-They are a combination of birch tree, [air plant](https://shop.pistilsnursery.com/blogs/the-care-blog/18673779-air-plant-care-how-to-care-for-air-plants-aeriums-and-tillandsia-mounts), and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. 
+They are a combination of the birch tree, [air plant](https://shop.pistilsnursery.com/blogs/the-care-blog/18673779-air-plant-care-how-to-care-for-air-plants-aeriums-and-tillandsia-mounts), and dodder plant. It is theorized that they began as [dodder plants and took the DNA](http://www.livescience.com/47375-vampire-plants-suck-victims-genes.html) of the air plant and birch tree. 
 
 This gave them the wood which became the skeletal system of the birch tree. Because the [cambium](https://www.britannica.com/science/cambium) of the birch tree evolved to serve their circulatory system and skin they don't have a central heart. 
 
-Having the digestive system of the air planet means they don't need to be rooted to the ground and only need water and light to survive, but they still partially inherited a dodder digestive system meaning they have an appetite for other plants. If they over eat in a short period of time they will become fat but if they slightly overeat over a extended duration they will grow in height instead. Because they enjoy food it is a large part of their economy and is [endorsed by cybervators](../wiki/socioeconomics#endorsements)
+Having the digestive system of the air planet means they don't need to be rooted to the ground and only need water and light to survive, but they still partially inherited a dodder digestive system meaning they have an appetite for other plants. They only need to eat in order to grow through a process called kleptoplasty. This is when they (take chloroplasts)[https://en.wikipedia.org/wiki/Kleptoplasty] from the plants they eat making it into their own.
 
-Only the women develop a reproductive system they reproduce after taking the DNA of another man or woman by biting them on the tongue. Once they get new DNA their breast will turn into seeds or embryos. Once fully grown the seed will essentially become the brain located in the head. This means in order for them to be killed they have brain damage. Otherwise their body parts will grow back including the entire body if the head will grow back. 
+Once they reach maturity their growth slow significantly. If they overeat in a short period of time they will become fat but if they slightly overeat over an extended duration they will grow in height instead. Because they enjoy food it is a large part of their economy and is [endorsed by cybervators](../wiki/socioeconomics#endorsements). The weight they gain is extremly deficult to lose and is only lost from cell damage along with fasting. This will cause the fat to be turned it what ever organ is damaged -- Making the micro tears of muscle from exersise the best and maybe only way for a non-cybervator to lose weight.
+
+Only the women develop a reproductive system they reproduce after taking the DNA of another man or woman by biting them on the tongue. Once they get new DNA their breast will turn into seeds or embryos. Once fully grown the seed will essentially become the brain located in the head. 
+
+The brain also serves as the heart. This means in order for them to be killed they need to have their brain damage or head cut off. All organ damage is healed over time and can grow back upon removal. However, only a Cybervator's limbs can grow back and only while synergizing. 
 
 They kept their dodder plant muscular system which sits in between the wood(bones) and cambium(skin).
 
@@ -38,13 +42,13 @@ They can see [seconds into the future](https://www.quantamagazine.org/to-make-se
 **Physical description:**
 They have red hair, eyes, and ears and tend to be shorter in stature compared to others
 
-**Fighting style for cybervators:**
-Both hands can emit energy but it gets a large amount since no other part of their body has it. Most if their energy when they are synergized forms around their upper body utilizing its abilities and elements at high capacities. Red class fighters are often aggressive,  due to the Cyber.Beast synergising  closer to their head. They have an affinity for using cyber.beast with high strength and like to divert the most of their energy toward strength
+**Fighting style for Cybervators:**
+Both hands can emit energy but it gets a large amount since no other part of their body has it. Most of their energy when they are synergized forms around their upper body utilizing its abilities and elements at high capacities. Red class fighters are often aggressive, due to the Cyber.Beast synergizing closer to their head. They have an affinity for using cyber.beast with high strength and like to divert the most of their energy toward strength
 An aggressive style that tries to beat their opponent before they have a chance to fight back using power attacks, attacking first and asking questions later they specialize in the use of hands to fight. Their specialty is the grinding(grunt work) weakening defenses. They like fighting close quarter not giving their opponents a chance to react and so they can react faster. 
 
 Offense: Attacks are widespread affecting all of an opponents armor at once. They attack multiple times with every hit building momentum from the last hit.
 
-Defense:Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
+Defense: Their defensive strategy is blocking attacks with attacks. Focusing on cross blocking techniques and attacking before they are hit first
 
 ### Green
 they are capitalistic and believe in every man for their self and have no problem stepping on the small guy. Therefore are always at peace with state of the world as long as they have a way monetize on it.
@@ -79,7 +83,7 @@ Not having an affinity to any cyber.beast in particular using the one that fits 
 ### Blue
 They believe the path to a better world is through knowledge and technology. They tend to taper their emotion giving the perception of being calm when they are actually depressed. They don't like red people because they don't like emotions. They actively try to not hurt peoples feelings.
 
-They​ ​can​ ​see​ ​two​ [​possible​ ​futures](http://www.dailymail.co.uk/sciencetech/article-2029189/We-CAN-predict-future-The-brain-knows-whats-going-happen-does.html)​ this makes them trends towards being more reactive. This  They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
+They can see two [possible futures](http://www.dailymail.co.uk/sciencetech/article-2029189/We-CAN-predict-future-The-brain-knows-whats-going-happen-does.html) this makes them trends towards being more reactive. This  They are a masters infiltration. Their skill set is that of a designer working with constraints thus their career path would architects and engineers. In the field of research and development they and are the ones that innovate on future concepts. They tend to be very patient people which allow them to do the things they do. 
 
 **Fighting Style:**
 They form their cyber.beast and element on their legs. They​ ​fight​ ​in​ ​a passive​ ​style, they'll use close to mid range fast past style that focuses on counter moves and dodging rather than heavy defense. Given that they use their legs to fight they aren’t good at close quarter combat. The main reason being that they use distance and their perception of time​ ​slowing​ ​down​ ​for​ ​them​ ​​plan and then react to attacks. This​ ​ ​makes​ ​them are​ ​more​ ​tactical​ ​when​ ​fighting​ ​as​ ​they​ ​must​ ​decide​ ​which​ ​future to act on.​ ​
@@ -110,7 +114,7 @@ They have an affinity for using cyber.beast with strong Q-Fields and like to div
 ### White
 They are protective and does not discriminate, although they can be overly altruistic when trying to protect the weak. It can be questioned if they truly want to help other and change the world as they claim or if they just want to look good in the process. This is especially true in that it seems they are always finding faults in the current state of the world. Many times they were the ones that initiated the change created the state the become unsatisfied with.
 
-This does however make them great with people. Along with being observant and the analytical type that strategize and plans ahead. They make great doctors, surgeons, and scientists. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life.  They are often savvy in things of the past as they do a lot of research from the past. 
+This does not, however, make them great with people. Along with being observant and the analytical type that strategize and plans ahead. They make great doctors, surgeons, and scientists. They are often the ones that bring the concepts and ideas of those with blue style and innovations of the red style to life.  They are often savvy in things of the past as they do a lot of research from the past. 
 
 **Fighting Style:**
 When fighting or performing other attacks they are very inefficient at using energy as every shot they take uses up 20% of their energy. Because of their ability to see the past of others they can strategize and plan around it before making an attack. They are best when giving long range support taking out enemies from a distance. While an ally is on the sidelines they can combine their elements and abilities to attack with. Although their Cyber.Beast are essentially sniper riffles it also doubles as a short range weapon. Using it as a short range weapon is more efficient although damage dealt is minimum. They can also use it to block attack which can rebound the damage back but it requires a great amount of precision. The big drawback of snipping is that they must recharge for long time intervals after every shot. What makes them special is that they can fuse the energies of other Cyber.Beast and Cybervators with theirs and use them in their attacks. Their vision and precession makes prefect for the job of disarming traps and removing poisons created by Green Cybervators.
@@ -125,9 +129,9 @@ Defense: They will use their weapon to block rebounding attacks and then retreat
 They have an affinity for using cyber.beast with high strong Q-fields and like to divert most of their energy toward speed
 
 ### Cybervators
-Cybervators are are just like every one but they have a mutation that cause them to grow a tail. The tail is a transparent and jellyfish like which filled with cyber crystals. It is like the RAM for a computer but in this case allows them to contain the data for their cyber.beast. It also enables them to see and control Cyber.Beast. 
+Cybervators are just like everyone else but they have a mutation that causes them to grow a tail. The tail is a transparent and jellyfish like which filled with cyber crystals. It is like the RAM for a computer but in this case, allows them to contain the data for their cyber.beast. It also enables them to see and control Cyber.Beast. 
 
-The tail allows them to store extra energy which they use specifically for the cyber.beast who are attracted to the energy that radiates within these tails. This allows them to use AQP instead of ATP for energy with bitgems serving as the 4th source of energy. Because they have this [tail to store energy](https://en.wikipedia.org/wiki/African_fat-tailed_gecko) they also can't get fat. Instead the more they eat the longer their tail can potentially become, which is why they eat more than the average citzen.
+The tail allows them to store extra energy which they use specifically for the cyber.beast who are attracted to the energy that radiates within these tails. This allows them to use AQP instead of ATP for energy with bitgems serving as the 4th source of energy. Because they have this [tail to store energy](https://en.wikipedia.org/wiki/African_fat-tailed_gecko) they also can't get fat. Instead the more they eat the longer their tail can potentially become, which is why they eat more than the average citizen.
 
 Although they don't get fat Cybervator can get drunk/high from eating too much food. This can be detrimental to theirheir performance.
 
