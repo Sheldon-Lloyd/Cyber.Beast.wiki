@@ -125,7 +125,7 @@ This is why it also serves as a firewall protecting it from other cyber.beast.  
 
 Each cyber.beast has an element and when a cybervator synergizes with them they inherit this element. This element is interlaced with the cyber.beast's bitgems. So when a cybervator attacks another cybervator the first firewall detects the element of the if it a weakness more bitgems are lost and vice versa for a strength. The lost of bitgems decreases the damage of preceding attacks since each attack still has 80% of a cyber.beast's bitgems using the rest for the shield. The armor does not take any damage as the energy shield disintegrates the attack's element. Once a cybervator runs out of bitgems they come out off BurstDrive this is regardless of their 220 second synergy time. 
 
-A Cybervator must combine their energy with their cyber.beast's bitgems when they synergize. This means Bitgems and energy is 2 separate components of a BurstDrive. Therefor Bitgems and not Energy is lost when damage is taken 
+A Cybervator must combine their energy with their cyber.beast's bitgems when they synergize. This is because Bitgems and energy is 2 separate components of a BurstDrive. Therefore Bitgems and not Energy is lost when damage is taken 
 
 When a cyber.beast is depleted of bitgems they must synergize with a different cyber.beast regardless of the 220 seconds synergy time. Once the cybervator has no more cyber.beast with bitgems they can no longer continue fighting.
 
