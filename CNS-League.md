@@ -10,6 +10,8 @@ Sports unify people in a way that transcends race and crosscuts group identities
 ## Tournament
 Every Subnet/hub sends the best Cybervators to compete (4 for ReNet 4 for BluNet)
 
+The rankings are determined by a computer in which no one fully understands
+
 Each team is matched up with one of the opposing networks
 
 The winning team keeps satellites from all losing teams
