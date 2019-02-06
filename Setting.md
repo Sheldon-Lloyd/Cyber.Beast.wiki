@@ -7,7 +7,7 @@ The planet has 24 hour days and 365 day years.
 
 Everyone lives on a single supercontinent with the only continent of the planet other ice masses on the north and south poles.
 
-The inhabitants of the world call their planet earth like our own. Despite calling their self humans these [people have evolved from planets](https://www.pri.org/stories/2014-01-09/new-research-plant-intelligence-may-forever-change-how-you-think-about-plants) instead of animals. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy. They have wooden bones
+The inhabitants of the world call their planet earth like our own. Despite calling their self humans these [people have evolved from planets](https://www.pri.org/stories/2014-01-09/new-research-plant-intelligence-may-forever-change-how-you-think-about-plants) instead of animals so they have wooden bones. Have 3 Sun in living in an environment in which the temperature is always bordering around 100 degrees they have brown skin. But it is not brown to block the suns rays but rather to help them better absorb light to use as energy. As they age they get darker to help them better absorb the sun.
 
 ## Inhabitants
 The binary star solar system is perfect for the inhabitants as they have evolved from planets instead of animals. Essentially being dryad's they only need water and sunlight to stay alive although they do require some nutrients which they get from fruit.
