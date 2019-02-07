@@ -29,5 +29,26 @@ Trades can also be made during the tournament most of which are within the same 
 
 Roster Substitutions cannot be made during matches
 
+## Positions
+**Breacher:**
+The role that is usually taken by a Blue Cybervator.
+
+**Sniper/Marksmen:**
+A role that is most often taken by White Cybervators
+
+**Striker/Center:**
+This role is always taken by a Green Cybervator.
+
+**Front Guard/Striker:**
+The role that is usually taken by the Red Cybervator
+
+**(Rear) Guard:**
+A role that is mostly taken by Black Cybervators
+### Offense
+Consists of the Breacher, Sniper/Marksmen, Striker/Center
+
+### Defense
+Consists of the Front Guard/Striker, (Rear) Guard, Striker/Center
+
 ## Cyberspace
 The rules of cyberspace fights are regulated and enforced by the fans in a crowdsourced manner
