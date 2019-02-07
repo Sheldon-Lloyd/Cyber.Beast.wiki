@@ -31,19 +31,20 @@ Roster Substitutions cannot be made during matches
 
 ## Positions
 **Breacher:**
-The role that is usually taken by a Blue Cybervator.
+This role can only be taken by a Blue Cybervator. As an offensive position, they are responsible for creating openings allowing teammates to get points.
 
 **Sniper/Marksmen:**
-A role that is most often taken by White Cybervators
+An offensive role that is most often taken by White Cybervators
 
 **Striker/Center:**
-This role is always taken by a Green Cybervator.
+This role is always taken by a Green Cybervator. Usually the leader of the team they contribute on both the offensive and defensive teams. They select teammates and the Cyber.Beast and equipment they will use for each round of a match.
 
 **Front Guard/Striker:**
-The role that is usually taken by the Red Cybervator
+The role that is usually taken by the Red Cybervator. This is a defensive position.
 
 **(Rear) Guard:**
-A role that is mostly taken by Black Cybervators
+A defensive role which is mostly taken by Black Cybervators.
+
 ### Offense
 Consists of the Breacher, Sniper/Marksmen, Striker/Center
 
