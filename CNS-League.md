@@ -3,7 +3,7 @@ Combining Cyber.Beast and Cybervator the CNS League has become the central basis
 Yaharia created the CNS to prevent war with two networks ReNet and BluNet which also prevented society from becoming unbalanced. If too many people shift too far to one side or the other society risks radicalizing. Because people tend to have a tribal mentality one side having too much leads the oppression of those not in power. Even those that appear to be in the center may actually lean toward the side or the other. Having two Networks ensures if one side goes too far the other Network will be there to keep them in check.
 
 The CNS satisfies and harnesses this tribal nature for the good of society. 
-Competition breeds innovation this includes war creating new technology the may serve beneficial to the survival of Humans in the future. The CNS provides this need competition in the absence of war through sports.
+Competition breeds innovation this includes war creating new technology the may serve beneficial to the survival of Humans in the future. The CNS provides this needed competition in the absence of war through sports.
 
 Sports unify people in a way that transcends race and crosscuts group identities. Yaharia knew this was important for a time period in which nations and its people generally had strong ethnic national ties.
 
@@ -11,6 +11,8 @@ Sports unify people in a way that transcends race and crosscuts group identities
 Every Subnet/hub sends the best Cybervators to compete (4 for ReNet 4 for BluNet)
 
 The rankings are determined by a computer in which no one fully understands
+
+BuNet does not always choose the top 2 Cybervators for each position as sometimes they pick alternative Cybervators depending on strategies.
 
 Each team is matched up with one of the opposing networks
 
