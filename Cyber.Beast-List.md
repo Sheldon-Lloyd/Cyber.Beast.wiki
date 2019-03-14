@@ -1,0 +1,1 @@
+Here you will find a list a Cyber.Beast and their abilities as well as Cybervators that has used them.
