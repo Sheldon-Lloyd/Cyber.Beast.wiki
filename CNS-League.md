@@ -25,20 +25,25 @@ Tournaments are held 4 times a year Hubs can compete in by wagering one of their
 ### Rules
 You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
 
+Only Blue Cybervators can enter a ring undetected all other Cybervators are auto teleported out as being in the ring too long will cause the Cyber.Beast being defended to awaken. or Cyber.Beast connected to the satellite to appear there
+
+To keep up with traditions started by the war it is an unwriten rule that blue Cybervators fight along with white cybervator on offense and Red along with black as this was the best way at the time to get these 4 nations to work together on the same team.
+
+#### Rosters
 Rosters can have substitutions in between matches if a team member resigns(IR). This means they can not come back in for later matches. 
 
 Trades can also be made during the tournament most of which are within the same Network
 
 Roster Substitutions cannot be made during matches
 
-## Positions
-**Breacher:**
+##### Positions
+**Breacher/Striker:**
 This role can only be taken by a Blue Cybervator. Green Cybervators will sometimes take up this role when there is no one else that can. As an offensive position, they are responsible for creating openings allowing teammates to get points. 
 
 **Sniper/Marksmen:**
 An offensive role that is most often taken by White Cybervators
 
-**Striker/Center:**
+**Center:**
 This role is always taken by a Green Cybervator. Usually the leader of the team they contribute on both the offensive and defensive teams. They select teammates and the Cyber.Beast and equipment they will use for each round of a match.
 
 **Front Guard/Striker:**
@@ -47,10 +52,10 @@ The role that is usually taken by the Red Cybervator. Green Cybervators will som
 **(Rear) Guard:**
 A defensive role which is mostly taken by Black Cybervators.
 
-### Offense
+##### Offense
 Consists of the Breacher, Sniper/Marksmen, Striker/Center
 
-### Defense
+##### Defense
 Consists of the Front Guard/Striker, (Rear) Guard, Striker/Center
 
 ## Cyberspace
