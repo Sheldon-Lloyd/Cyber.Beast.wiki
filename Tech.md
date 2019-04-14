@@ -84,8 +84,10 @@ When a cybervator hyperlinks the mind of the Cyber.Beast and the Cybervator beco
 
 Cybervators can only synergize with one cyber.beast at a time. Cybervators can get around this limitation my fusing to cyber.beast of the same species. Thanks to [delimiters](#delimiter) synergization can only last for 220 seconds. This prevents the cyber.beast from taking over a cybervators body.
 
+Each cyber.beast has different skills switching allows a cybervator use a differnt skill set. Having multiple cyber.beast(of the same class/type) allows for multple skills. Each having their own(elemental) strength and weakness.
+
 #### HyperLink
-This is when a Cybervator Synergizes with a cyber.beast in cyberspace
+This is when a Cybervator Synergizes with a cyber.beast outside of cyberspace.
 
 [A person normally only uses 1-16% of the brain](https://www.youtube.com/watch?v=5NubJ2ThK_U) at a time HyperLinking allows them to use up to 100% basically giving them seizures allowing them to access cyberspace.
 
