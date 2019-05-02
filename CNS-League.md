@@ -44,7 +44,7 @@ This role can only be taken by a Blue Cybervator. Green Cybervators will sometim
 An offensive role that is most often taken by White Cybervators
 
 **Center:**
-This role is always taken by a Green Cybervator. Usually the leader of the team they contribute on both the offensive and defensive teams. They select teammates and the Cyber.Beast and equipment they will use for each round of a match.
+This role is always taken by a Green Cybervator. Usually the leader of the team they contribute on both the offensive and defensive teams. They select teammates and the Cyber.Beast and equipment they will use for each round of a match. During rounds they will often sub in for the Front Guard/Striker and Breacher
 
 **Front Guard/Striker:**
 The role that is usually taken by the Red Cybervator. Green Cybervators will sometimes take up this role when there is no one else that can. This is a defensive position. They are the primary defense against Breachers.
@@ -53,10 +53,10 @@ The role that is usually taken by the Red Cybervator. Green Cybervators will som
 A defensive role which is mostly taken by Black Cybervators.
 
 ##### Offense
-Consists of the Breacher, Sniper/Marksmen, Striker/Center
+Consists of the Breacher, Sniper/Marksmen, Center
 
 ##### Defense
-Consists of the Front Guard/Striker, (Rear) Guard, Striker/Center
+Consists of the Front Guard/Striker, (Rear) Guard, Center
 
 ## Cyberspace
 The rules of cyberspace fights are regulated and enforced by the fans in a crowdsourced manner
