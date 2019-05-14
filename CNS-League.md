@@ -10,9 +10,9 @@ Sports unify people in a way that transcends race and crosscuts group identities
 ## Tournament
 Every Subnet/hub sends the best Cybervators to compete (4 for ReNet 4 for BluNet)
 
-The rankings are determined by a computer in which no one fully understands
+The rankings are determined by a algorithm in which no one fully understands.
 
-BuNet does not always choose the top 2 Cybervators for each position as sometimes they pick alternative Cybervators depending on strategies.
+The algorithm does not always choose the top 2 Cybervators for each position as some speculate that the algorithm pick alternative Cybervators that will best complement each other strategically. Other believe that it set up to ensure one side or the other losses--in order to maintain balance.
 
 Each team is matched up with one of the opposing networks
 
