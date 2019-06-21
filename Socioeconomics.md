@@ -57,10 +57,12 @@ Punishment from breaking certain rules can mean being jail time for the most sev
 
 
 ## Cybervators 
-The population of cybervators are limited not because of population control but because of elitism. since being a cybervator also means being limited to 2 children the population a cybervator don't grow. This is made worse by the fact that the marriage of citizens to cybervators is discourage and is called appropriation. Only when the population of cybervator decline will they allow the children of citizens to appropriate Cybervator genes
+All Red and Blue people are considered Cybervators. Their population is limited not because of population control but because of elitism. Since the way, their reproduction functions they limited to 2 children so population a cybervator don't grow. This is made worse by the fact that people are rarely pared outside of their race and that interracial marriage(appropriation) is discouraged. Only when the population of Red and Blue people declines will they allow the children of citizens to appropriate their genes.
+
+When a Cybervator comes of age they choose a hub that will allow them to rent a cyber.beast. If their family owns a satellite they are given them co-ownership their first satellite. Cybervators [use Cyber.Beast](../wiki/Tech#synergization) through a process called synergization. This gives them extraordinary abilities unique to each cyber.beast. 
 
 ### Policing
-The NRSA requires Cybervators to become the personal cybervator of their fans that paid for them. With the help of AI they become responsible for monitoring and protecting their fans. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched. They also get to follow their favorite cybervator throughout the day.
+The NRSA requires Cybervators to become the personal Cybervator of their fans that paid for them. With the help of AI, they become responsible for monitoring and protecting their fans. This makes citizens feel more comfortable being monitored as they can choose who watches and feel like they are being protected rather than watched. They also get to follow their favorite Cybervator throughout the day.
 ### Endorsements
 
 ## Family
