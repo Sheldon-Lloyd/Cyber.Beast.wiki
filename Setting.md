@@ -128,7 +128,7 @@ Defense: They will use their weapon to block rebounding attacks and then retreat
 **Cyber.Beast Affinity:**
 They have an affinity for using cyber.beast with high strong Q-fields and like to divert most of their energy toward speed
 
-### RGB GenoType
+### Berserker GenoType
 The people with this gene are just like everyone else but they have a mutation that causes them to grow a tail. The tail is transparent and jellyfish-like which is filled with cyber crystals. It is like the RAM for a computer but in this case, allows them to contain the data for their cyber.beast. It also enables them to see and control Cyber.Beast. 
 
 All Red and Blue people have this gene. Although this gene is also present in Green people it is dormant. It must be turned on before puberty in order for a Green Cybervator to have abilities on par with a Red and Blue Cybervators.
