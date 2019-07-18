@@ -10,9 +10,9 @@ Sports unify people in a way that transcends race and crosscuts group identities
 ## Tournament
 Every Subnet/hub sends the best Cybervators to compete (4 for ReNet 4 for BluNet)
 
-The rankings are determined by a algorithm in which no one fully understands.
+The rankings are determined by an algorithm in which no one fully understands. The only part the people clearly know about it is that it favors Cybervators that have more fans and bitgems. Some speculate that it is formulated in a way that is most likely to keep peace and order
 
-The algorithm does not always choose the top 2 Cybervators for each position as some speculate that the algorithm pick alternative Cybervators that will best complement each other strategically. Other believe that it set up to ensure one side or the other losses--in order to maintain balance.
+The algorithm does not always choose the top 2 Cybervators for each position as some speculate that the algorithm picks alternative Cybervators that will best complement each other strategically. Other believe that it set up to ensure one side or the other losses--in order to maintain balance.
 
 Each team is matched up with one of the opposing networks
 
@@ -23,11 +23,15 @@ Matches are fought until one team remains who is declared the champion
 Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with their best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Everyone gets one match for each cyber.beast they have. This means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week, a championship match is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
 
 ### Rules
-You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
+Each team waggers a satellite which is shared by all five Cybervators during the match. When the satellite is being used in a match all of its jobs and storefronts are temporally shut down until the match is complete and the satellite restored. Teammates all share this satellite and must try to corrupt their opponents 
+
 
 Only Blue Cybervators can enter a ring undetected all other Cybervators are auto teleported out as being in the ring too long will cause the Cyber.Beast being defended to awaken. or Cyber.Beast connected to the satellite to appear there
 
 To keep up with traditions started by the war it is an unwriten rule that blue Cybervators fight along with white cybervator on offense and Red along with black as this was the best way at the time to get these 4 nations to work together on the same team.
+
+#### Saftey
+You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
 
 #### Rosters
 Rosters can have substitutions in between matches if a team member resigns(IR). This means they can not come back in for later matches. 
