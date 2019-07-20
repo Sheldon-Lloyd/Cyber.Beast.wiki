@@ -10,7 +10,7 @@ Sports unify people in a way that transcends race and crosscuts group identities
 ## Tournament
 Every Subnet/hub sends the best Cybervators to compete (4 for ReNet 4 for BluNet)
 
-The rankings are determined by an algorithm in which no one fully understands. The only part the people clearly know about it is that it favors Cybervators that have more fans and bitgems. Some speculate that it is formulated in a way that is most likely to keep peace and order
+The rankings are determined by an algorithm in which no one fully understands. The only part the people clearly know about it is that it favors Cybervators that have more fans and bitgems. Some speculate that it is formulated in a way that is most likely to keep peace and order. Through means of wealth distribution and creating a proxy enemy
 
 The algorithm does not always choose the top 2 Cybervators for each position as some speculate that the algorithm picks alternative Cybervators that will best complement each other strategically. Other believe that it set up to ensure one side or the other losses--in order to maintain balance.
 
@@ -28,7 +28,7 @@ Each team waggers a satellite which is shared by all five Cybervators during the
 
 Only Blue Cybervators can enter a ring undetected all other Cybervators are auto teleported out as being in the ring too long will cause the Cyber.Beast being defended to awaken. or Cyber.Beast connected to the satellite to appear there
 
-To keep up with traditions started by the war it is an unwriten rule that blue Cybervators fight along with white cybervator on offense and Red along with black as this was the best way at the time to get these 4 nations to work together on the same team.
+To keep up with traditions started by the war it is an unwritten rule that blue Cybervators fight along with white cybervator on offense and Red along with black as this was the best way at the time to get these 4 nations to work together on the same team.
 
 #### Saftey
 You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
