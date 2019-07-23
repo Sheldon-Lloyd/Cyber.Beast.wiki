@@ -24,7 +24,7 @@ Tournaments are held 4 times a year Hubs can compete in by wagering one of their
 
 ### Format
 #### Version 1
-
+Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beast
 
 #### Verion 2
 
