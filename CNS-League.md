@@ -22,6 +22,12 @@ Matches are fought until one team remains who is declared the champion
 
 Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with their best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Everyone gets one match for each cyber.beast they have. This means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week, a championship match is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
 
+### Format
+#### Version 1
+
+
+#### Verion 2
+
 ### Rules
 Each team waggers a satellite which is shared by all five Cybervators during the match. When the satellite is being used in a match all of its jobs and storefronts are temporally shut down until the match is complete and the satellite restored. Teammates all share this satellite and must try to corrupt their opponents 
 
