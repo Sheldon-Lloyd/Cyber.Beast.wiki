@@ -22,6 +22,8 @@ Matches are fought until one team remains who is declared the champion
 
 Tournaments are held 4 times a year Hubs can compete in by wagering one of their cyber.beast paired with their best Cybervators as representatives. This allows other hubs the opportunity to win the cyber.beast of other hubs. Everyone gets one match for each cyber.beast they have. This means if they lose in the first round they can no longer compete as they have no more cyber.beast. Each week a ReNet and BluNet team are matched up against based on the number of cyber.beast they have earned. By the 12th week, a championship match is held between the ReNet and BluNet teams that have won the most Cyber.Beast.
 
+None of the matches are officially televised but are instead stream from the first person view of a cybervator. It can also be viewed from the stream of the CSD of an attendee which is usually a professional broadcaster. Championships are expressive so it is only atteneded by cybervators and the best broadcasters(who are will and able to pay)
+
 ### Format
 #### Version 1
 Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beast
