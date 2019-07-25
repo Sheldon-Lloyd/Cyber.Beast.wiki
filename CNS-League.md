@@ -26,7 +26,7 @@ None of the matches are officially televised but are instead stream from the fir
 
 ### Format
 #### Version 1
-Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beast
+Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beasts. When a team runs out of bitgems they lose either through depletion or corruption. The satellite is always recharging as long as some of its bitgems remains uncorrupted.
 
 #### Verion 2
 
