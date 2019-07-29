@@ -2,16 +2,16 @@
 Cyber.Beast can almost be considered a living computer as they are advanced Ai that has a will of their own. They exist in both cyberspace and spacetime. Cyberspace consists of cyber.beast that are stationary and bound by satellites but tamed CSDs or free-roaming originating from hubs.
 
 ## Cyberspace
-Cyberspace (home of quantum physics) has been a part of the universe since the beginning of time It runs through the whole universe which sometimes appears as [ghosts particles](https://www.youtube.com/watch?annotation_id=annotation_3171384001&feature=iv&src_vid=UdUbpdzCdu8&v=yB8CBEFDNC8) that can only be seen by cybervators. Cyberspace is the space between the multiverse in which time space does not exist so no matter how long you think you were in cyberspace no time a passed. It can be thought of as a hallway that connects the parallel multiverse. It is what people think of as collective consciousness. This enables instant communication and even teleportation throughout the universe, since there is no real time and space as it encompasses all parallel universes. Using cyber gems and CSD linked through satellites enables people to access cyberspace as long as it vibrates at the right frequency. 
+Cyberspace (home of quantum physics) has been a part of the universe since the beginning of time It runs through the whole universe which sometimes appears as [ghosts particles](https://www.youtube.com/watch?annotation_id=annotation_3171384001&feature=iv&src_vid=UdUbpdzCdu8&v=yB8CBEFDNC8) that can only be seen by cybervators. Cyberspace is the space between the multiverse in which time space does not exist so no matter how long you think you were in cyberspace no time a passed. It can be thought of as a hallway that connects the parallel multiverse. It is what people think of as collective consciousness. This enables instant communication and even teleportation throughout the universe, since there is no real-time and space as it encompasses all parallel universes. Using cyber gems and CSD linked through satellites enables people to access cyberspace as long as it vibrates at the right frequency. 
 
 ## CSD
-It syncs to the satellites houses the Cyber.Beast and is encompassed by a mini Hadron Collider. They are used for the majority of peoples daily activities.
+It houses the Cyber.Beast and is encompassed by a mini Hadron Collider. They are used for the majority of peoples daily activities.
 
 CSD’s are given to each individual citizen functioning as drone-like smartphones with advanced Ai. It floats and following their owner everywhere they go assisting its user.
 
 The Ai does this not by reading the user's thoughts but instead their intent calculating what is needed based on the situation it sees, hear, and emotions of the person. It then provides suggestions visually and/or auditory. People with tails have complete synergy so it knows exactly what they are thinking.
 
-For a cybervator CSD's allows to access the [cyber.beast in the satellite](#satellite) so that they can [synergize with it](#synergization).
+For a cybervator CSD's allows to access the [cyber.beast in the satellite](#satellite) so that they can [synergize with it](#Cyber.Fusion).
 
 ### Primary Functions of the CSD
 **telecommunication:**
@@ -43,12 +43,12 @@ With everything being 3d print people don't buy and own items but instead rent t
 the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite that uses a hadron collider to convert light into the material they need to create the item. The CSD then creates the item on the spot and if it is clothes it can be printed directly on the customers body.
 
 **Teleportation:**
-Although Cyber.Beast are housed In a Hub or tail they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
+Although Cyber.Beast are housed In a Hub or CSD they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
 
 **Weaponization:**
 The CSDs of cybervators have mini hadron colliders along with the 3D printer which is carried on the cybervator back when in BurstDrive turning energy into amour and elements for the cybervator. The CSD enables them to fuse with their cybervator self-docking and connecting to their back. Some cybervator like dock the CSD it with their hand after it is slammed into their chest or other body parts as it wraps around their back. 
 
-CSD enables cybervators to control cyberbeast in cyberspace through hyperlink synergy. It also gives them the ability to burstDrive synergize. This is essentially gives them the ability to turn Cyber.Beast abilities into a weapon.
+CSD enables cybervators to control cyberbeast in cyberspace through hyperlink Cyber.Fusion. It also gives them the ability to burstDrive mode Cyber.Fusion. This essentially gives them the ability to turn Cyber.Beast abilities into a weapon.
 
 Although a citizen's CSD's 3D printer gets its resources teleported from the hub which is the hadron collider that got its resources and energy from its satellites. A CSD paired with a cybervator however does not get energy from the hub and has its own Hadron collider as it absorbes it's owner's tail energy when in BurstDrive mode, but it does get its gems from that hub no matter where they are in the universe since it is quantum teleported. 
 
@@ -73,8 +73,8 @@ Use Boson particles for absorbing energy (gravity)
 **Flight:**
 Only people with flying cyber.beast becomes flyers. It allows them to fly their self and others between the moon, planet and [satellites](#satellites). Because of this only they can go on it uses a emdrive ([dark energy, dark matter](http://www.forbes.com/sites/startswithabang/2016/11/30/could-dark-matter-be-powering-the-emdrive/#354ed12e1e53), antimatter, or [magnetic fields](https://www.theatlantic.com/science/archive/2018/07/the-electric-flight-of-spiders/564437/)). They don’t use or need a spacesuit as being plants they can survive in space for a decent amount of time [1](https://www.newscientist.com/article/mg20927953-500-vacuum-of-space-no-match-for-the-mighty-radish/), [2](http://www.dnaindia.com/scitech/report-scientists-find-how-some-plants-can-survive-near-vacuum-conditions-1494871). Technically everyone can fly but it is such a short duration that it is considered jumping. The higher someone's flight ability the longer they can fly.
 
-### Synergization
-It's the link between a cybervator and a cyber.beast. They also augment abilities they already a have one of which is the ability to grow an armor. Humans of the Cyber Suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue Cybervators can see a clearer picture of the future. Black and white Cybervators can see into the past of others. Green Cybervators can more easily read the present thoughts of others.
+### Cyber.Fusion
+It's the fusion between a cybervator and a cyber.beast. They activate genes they already a have one of which gives them the ability to grow an armor. Humans of the Cyber Suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue Cybervators can see a clearer picture of the future. Black and white Cybervators can see into the past of others. Green Cybervators can more easily read the present thoughts of others.
 
 Compatibility is highly important when comes to pairing a cybervator and cyber.beast. If the cybervator and cyber.beast are not compatible they will both die. Compatibility is determined by cybervators affinity for a cyber.beast and just as important is a cyber.beast's preference for a particular cyber.beast. A Cyber.Beast chooses a Cybervator just as much as a cybervator chooses a Cyber.Beast. If one rejects the other while synergizing they both die. This comptiblty is partially based on their on shared goals. This can be related not only to a animals personality but goals of all previous owners of that Cyber.Beast.
 
