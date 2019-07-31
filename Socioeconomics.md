@@ -30,12 +30,12 @@ People can switch subnets at any time by trading or selling their stock in the s
 The benefits for subnets sponsoring people is that they(other freelancers/entrepreneurs) teach the prospective freelancers and entrepreneurs the skills they need to contribute and provide a safety net enabling to work at their best own whatever they want. Getting a portion 5-30% of the freelancer/entrepreneurs/gig worker profit if they make money as a fee for using the subnet. Therefore cybervator invest in citizens as they invest in them
 
 ## Taxes
-BluNet and ReNet donate 20% of their income to their fans. Since the more money networks they make the more fans will make. This encourages people to work for them and instead of investing all of their time and effort in the CNS 
+BluNet and ReNet donate 20% of their income to their fans. The more money networks make the more fans will make. This encourages people to work for them and instead of investing all of their time and effort in the CNS 
 
-Every one else is taxed 10% but can choose what thier money goes towards such as basic health care or the basic income.
+Everyone else is taxed 10% but can choose what their money goes towards such as basic health care or the basic income.
 
 ## Universal Basic Income (UBI)
-The majority of UBI is donated by people who are encouraged to donated by creating a stock market for cybervators(or cybervator cyber.beast).
+The majority of a UBI is funded by people who are encouraged to donate by creating a stock market for cybervators(or cybervator cyber.beast).
 
 Each season fans buy token of a chosen cybervator/team. The tokens can be used for memorabilia/endorsements or traded during the season. The better the cybervator/team the higher the price of the tokens which can go up and down during the season based on performance.
 
