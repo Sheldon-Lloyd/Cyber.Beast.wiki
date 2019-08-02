@@ -1,11 +1,16 @@
-Combining Cyber.Beast and Cybervator the CNS League has become the central basis of civilization.
+Combining Cyber.Beast and Cybervator the CNS League has become the central basis of civilization. It is integrated into virtually every aspect of society. It is aimed at the prevention of war by taping in to the vice of humans and using thwm for good.
+- **Politics:** The more Bitgems a Cybervator has the stronger they are. This means citizen essentially vote for their preferred Cybervators when they choose the ones they work for, buy from, and sponsor. With this in mind, cybervator must act with citizens interest in mind doing otherwise would mean less support which means fewer Bitgems and ultimately less power. Without power, a Cybervator will be unable to defend their satellite allowing another Cybervator who may have more bitgem for their citizens supports to take it instead. Since a satellite is like a territory which includes citizens they lose them as well. This prevents tribal and anger-driven conflict
+- **Economy:** Taking advantage of greed the gambling that fuels the CNS ensures distribution of wealth this means that a resource-based war is far less likely. And the ability for Cybervator to mine Cyber.Beast and take satellites strengthen this aspect of the CNS ability to prevent war.
+- **Surveillance:** used under the guise connecting fans with the Cybervators they love is actually a way for both citizens and Cybervators to keep each under surveillance. This allows the NRA to manipulate its people and prevent any forms of insurgency before it happens. Citizens are more willing to accept this system because they are allowed to choose their Cybervator who is tasked with protecting them and giving them a UBI. Cybervators accept it because it allows them to compete in the CNS.
 
 Yaharia created the CNS to prevent war similar to how the Iroquois used [lacrosse](https://en.m.wikipedia.org/wiki/History_of_lacrosse). Having two networks ReNet and BluNet also prevented society from becoming unbalanced. If too many people shift too far to one side or the other society risks radicalizing. Because people tend to have a tribal mentality one side having too much leads the oppression of those not in power. Even those that appear to be in the center may actually lean toward the side or the other. Having two Networks ensures if one side goes too far the other Network will be there to keep them in check.
 
 The CNS satisfies and harnesses this tribal nature for the good of society. 
 Competition breeds innovation this includes war creating new technology the may serve beneficial to the survival of Humans in the future. The CNS provides this needed competition in the absence of war through sports.
 
-Sports unify people in a way that transcends race and crosscuts group identities. Yaharia knew this was important for a time period in which nations and its people generally had strong ethnic national ties.
+Sports unify people in a way that transcends race and crosscuts group identities. Yaharia knew this was important for a time period in which nations and its people generally had strong ethnic-national ties.
+
+
 
 ## Tournament
 Every Subnet/hub sends the best Cybervators to compete (4 for ReNet 4 for BluNet)
