@@ -30,10 +30,12 @@ Tournaments are held 4 times a year Hubs can compete in by wagering one of their
 None of the matches are officially televised but are instead stream from the first person view of a cybervator. It can also be viewed from the stream of the CSD of an attendee which is usually a professional broadcaster. Championships are expressive so it is only atteneded by cybervators and the best broadcasters(who are will and able to pay)
 
 ### Format
-#### Version 1
-Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beasts. When a team runs out of bitgems they lose either through depletion or corruption. The satellite is always recharging as long as some of its bitgems remains uncorrupted.
+#### Version 1a
+Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beasts. When a team runs out of bitgems they lose either through depletion or corruption. The satellite is always recharging as long as some of its bitgems remain uncorrupted.
 
-#### Verion 2
+Matches are 5 on 5. Both teams take turns attacking one another's Satellite. Black & White Cybervators of the offensive team are positioned on the satellite while the Red, Green, and Blue Cybervators try to score by charging in. The opposing Defense will attempt to defend their satellite from attack with their Re, Green, & Blue Cybervators serving as the first line of defense. As soon a point is scored time runs out or the offense runs out of energy a change of "possession" is initiated.
+
+#### Version 2
 
 ### Rules
 Each team waggers a satellite which is shared by all five Cybervators during the match. When the satellite is being used in a match all of its jobs and storefronts are temporally shut down until the match is complete and the satellite restored. Teammates all share this satellite and must try to corrupt their opponents 
