@@ -30,12 +30,17 @@ Tournaments are held 4 times a year Hubs can compete in by wagering one of their
 None of the matches are officially televised but are instead stream from the first person view of a cybervator. It can also be viewed from the stream of the CSD of an attendee which is usually a professional broadcaster. Championships are expressive so it is only atteneded by cybervators and the best broadcasters(who are will and able to pay)
 
 ### Format
-#### Version 1a
 Each team has a satellite they must defend. The satellite contains solar infused bitgems which is used to power the team's Cyber.Beasts. When a team runs out of bitgems they lose either through depletion or corruption. The satellite is always recharging as long as some of its bitgems remain uncorrupted.
 
+#### Version 1a
 Matches are 5 on 5. Both teams take turns attacking one another's Satellite. Black & White Cybervators of the offensive team are positioned on the satellite while the Red, Green, and Blue Cybervators try to score by charging in. The opposing Defense will attempt to defend their satellite from attack with their Re, Green, & Blue Cybervators serving as the first line of defense. As soon a point is scored time runs out or the offense runs out of energy a change of "possession" is initiated.
 
-#### Version 2
+#### Version 2.1
+Matches are in Hubs and are 5 on 5. Each but instead of attacking each other's satellite they attack each other. Each attack depletes the bitgems of the opposing team and the first team to run out of bitgems loses. Only one fighter from each team is allowed in the arena for more than .25 seconds at a time. Also only when switching with a teammate are 2 fighters from one team allowed in the same arena.
+
+#### Version 2.2
+Matches are in space and are 5 on 5. Each but instead of attacking each other's satellite they attack each other. Each attack depletes the bitgems of the opposing teams Cyber.Beast and the first team to run out of bitgems loses. Only one fighter from each team is allowed in the arena for more than .25 seconds at a time. Also only when switching with a teammate are 2 fighters from one team allowed in the same arena. All of the Cybervators share the same Flying/swimming based Cyber.Beast. The team's fighter uses their own usually Beast type personal Cyber.Beast along with the Flying/Swimming based. The support fighters of the team are only able to use the Flying/swimming based Cyber.Beast as they are easier to tame without fusion. They share Cyber.Beast by fist-bumping the team captain which allows them to temporally use it.
+
 
 ### Rules
 Each team waggers a satellite which is shared by all five Cybervators during the match. When the satellite is being used in a match all of its jobs and storefronts are temporally shut down until the match is complete and the satellite restored. Teammates all share this satellite and must try to corrupt their opponents 
@@ -43,7 +48,7 @@ Each team waggers a satellite which is shared by all five Cybervators during the
 
 Only Blue Cybervators can enter a ring undetected all other Cybervators are auto teleported out as being in the ring too long will cause the Cyber.Beast being defended to awaken. or Cyber.Beast connected to the satellite to appear there
 
-To keep up with traditions started by the war it is an unwritten rule that blue Cybervators fight along with white cybervator on offense and Red along with black as this was the best way at the time to get these 4 nations to work together on the same team.
+To keep up with traditions started by the war it is an unwritten rule that blue Cybervators fight along with white Cybervator on offense and Red along with black as this was the best way at the time to get these 4 nations to work together on the same team.
 
 #### Saftey
 You are not allowed to hit the head and neck area this is to prevent the accidental killing of Cybervators when they don't have enough energy to shield their self. since all vital organs are in the head a blow to the head or decapitation could kill a Cybervator. Other limbs are able to grow back.
