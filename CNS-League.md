@@ -26,7 +26,9 @@ The algorithm does not always choose the top 2 Cybervators for each position as 
 
 Each team is matched up with one of the opposing networks
 
-The winning team keeps satellites from all losing teams
+The winning team keeps satellites from all losing teams.
+
+Because the tournament is single-elimination members of the team that lost also lose their cyber.beast as well. This means they must get a new Cyber.Beast and start from 0 and can take years until they can qualify to compete in the CNS tournament again and are not always guaranteed to find another team. This means losing a match can mean the end of a fighter's career
 
 Matches are fought until one team remains who is declared the champion
 
