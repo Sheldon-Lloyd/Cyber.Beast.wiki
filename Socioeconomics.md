@@ -51,7 +51,7 @@ Thanks to teleportation they are afforded the protection of that Subnet. Breakin
 
 Everyone's CSD is also their own personal police droid being able to stun a person and if needed teleport a Cybervator to the scene. The CSD also lets cybervators monitor the citizens. There are 4 threat levels monitored by the CSD green(safe) yellow(possible threat) orange(probable threat) red(certain threat) once threat level reaches red a cybervator is teleported to the scene within seconds.
 
-Punishment from breaking certain rules can mean being jail time for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or access to "public" transportation like the train[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)] Raising too many orange and yellow flags basically puts a citizen under house arrest.
+Punishment from breaking certain rules can mean jail time or house arrest for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or access to "public" transportation like the train[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)] Raising too many orange and yellow flags basically puts a citizen under house arrest. People also lose access to the use of currencies.
 
 
 
