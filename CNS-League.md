@@ -70,7 +70,7 @@ Roster Substitutions cannot be made during matches
 **Breacher/Striker:**
 This role can only be taken by a Blue Cybervator. Green Cybervators will sometimes take up this role when there is no one else that can. As an offensive position, they are responsible for creating openings allowing teammates to get points. 
 
-**Sniper/Marksmen:**
+**Gunner:**
 An offensive role that is most often taken by White Cybervators
 
 **Center:**
