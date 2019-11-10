@@ -53,11 +53,16 @@ Everyone's CSD is also their own personal police droid being able to stun a pers
 
 Punishment from breaking certain rules can mean jail time or house arrest for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or access to "public" transportation like the train[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)] Raising too many orange and yellow flags basically puts a citizen under house arrest. People also lose access to the use of currencies.
 
+Rehabilitation for repeat offenders includes making a person disgusted by the thought of a crime they are considered susceptible to.
 
+In the past, criminals were forced to mine the moon or fight for their freedom if they are Cybervators. They work for the very companies that fund the prison system. They fight and mine for what turns out to be a secret corporate war.
 
+After serving in said war a Cybervator's tail was removed this prevented them from being able to use Cyber.Beast. It also prevented the Cybervator from exposing the secret war to the public.
+
+In the post-war age, tails are still removed from Cybervators but this is reserved for the most egregious of crimes. This is because removing someone's tail erases their memory. Otherwise a Cybervators right to use a Cyber.Beast is removed instead.
 
 ## Cybervators 
-All Red and Blue people are considered Cybervators. Their population is limited not because of population control but because of elitism. Since the way, their reproduction functions they limited to 2 children so population a cybervator don't grow. This is made worse by the fact that people are rarely pared outside of their race and that interracial marriage(appropriation) is discouraged. Only when the population of Red and Blue people declines will they allow the children of citizens to appropriate their genes.
+All Red and Blue people are considered Cybervators. Their population is limited not because of population control but because of elitism. Since the way, their reproduction functions they limited to 2 children limiting the population of cybervator can grow. This is made worse by the fact that people are rarely pared outside of their race and that interracial marriage(appropriation) is discouraged. Only when the population of Red and Blue people declines will they allow the children of citizens to appropriate their genes.
 
 When a Cybervator comes of age they choose a hub that will allow them to rent a cyber.beast. If their family owns a satellite they are given them co-ownership their first satellite. Cybervators [use Cyber.Beast](../wiki/Tech#synergization) through a process called synergization. This gives them extraordinary abilities unique to each cyber.beast. 
 
