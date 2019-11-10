@@ -44,14 +44,16 @@ Cybervators can keep up to 50% of the money given to them through the CNS but th
 ### Work life 
 The company can select the best content and pay that freelancer a bonus for that month/week. People use avatars to interact with other hubs that materialize and is controlled
 
-### Law enforcement
-Living in a border less world does not mean that everyone lives by one set of laws. Instead every person lives by the set of rules for what ever [Subnet](#subnet) they are affiliated with which they can change anytime. This means each person live by the different laws of that Subnet but the CSD will inform other of them. 
+### Criminal Justice System
+Living in a borderless world does not mean that everyone lives by one set of laws. Instead, every person lives by the set of rules for whatever [Subnet](#subnet) they are affiliated with which they can change anytime. This means each person lives by the different laws of that Subnet and the CSD will inform other of them. 
 
 Thanks to teleportation they are afforded the protection of that Subnet. Breaking the rules depending on severity will trigger intervention by Cybervators who can teleport to the scene.
 
 Everyone's CSD is also their own personal police droid being able to stun a person and if needed teleport a Cybervator to the scene. The CSD also lets cybervators monitor the citizens. There are 4 threat levels monitored by the CSD green(safe) yellow(possible threat) orange(probable threat) red(certain threat) once threat level reaches red a cybervator is teleported to the scene within seconds.
 
-Punishment from breaking certain rules can mean jail time or house arrest for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or access to "public" transportation like the train[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)] Raising too many orange and yellow flags basically puts a citizen under house arrest. People also lose access to the use of currencies.
+There is no judge or jury and instead handled by AI[[11]](https://www.wired.com/story/can-ai-be-fair-judge-court-estonia-thinks-so/)
+
+Punishment from breaking certain rules can mean house arrest or jail time for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or access to transportation like the train cart/railway of the network whose rules were broken[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)]. If a person raise too many orange and yellow flags they can lose access from that subnet and some times that entire network and use of its currencies. People are basically excommunicated and lose privileges and must find another network or form one with "better rules".
 
 Rehabilitation for repeat offenders includes making a person disgusted by the thought of a crime they are considered susceptible to.
 
@@ -59,7 +61,13 @@ In the past, criminals were forced to mine the moon or fight for their freedom i
 
 After serving in said war a Cybervator's tail was removed this prevented them from being able to use Cyber.Beast. It also prevented the Cybervator from exposing the secret war to the public.
 
-In the post-war age, tails are still removed from Cybervators but this is reserved for the most egregious of crimes. This is because removing someone's tail erases their memory. Otherwise a Cybervators right to use a Cyber.Beast is removed instead.
+In the post-war age, tails are still removed from Cybervators but this is reserved for the most egregious of crimes. This is because removing someone's tail erases their memory. Otherwise a Cybervators right to use a Cyber.Beast is removed instead. 
+
+Execution of tail removal is carried out by a guillotine-like machine
+
+Once someone is criminally prosecuted of any crime they digitally branded until they are proven innocent or until their sentencing has ended. This serves as a warning to anyone that person interacts with that they a criminal. It also deters others from committing a crime.
+
+People's fear of Eclipse and/or the Cyvolters is what made citizens more will to accept the survalince system that was put in place. Eclipse Killing people prompts the NRSA to monitor everyone rather they are in their house or in public. surveillance systems do not work during eclipses. Those who are deemed to be siding with the Cyvolters in any way will risk losing the right to be protected.
 
 ## Cybervators 
 All Red and Blue people are considered Cybervators. Their population is limited not because of population control but because of elitism. Since the way, their reproduction functions they limited to 2 children limiting the population of cybervator can grow. This is made worse by the fact that people are rarely pared outside of their race and that interracial marriage(appropriation) is discouraged. Only when the population of Red and Blue people declines will they allow the children of citizens to appropriate their genes.
