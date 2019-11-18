@@ -49,11 +49,13 @@ Living in a borderless world does not mean that everyone lives by one set of law
 
 Thanks to teleportation they are afforded the protection of that Subnet. Breaking the rules depending on severity will trigger intervention by Cybervators who can teleport to the scene.
 
+Though everyone is all ways under surveillance it is mostly by Ai and some times by other humans or Cybervators
+
 Everyone's CSD is also their own personal police droid being able to stun a person and if needed teleport a Cybervator to the scene. The CSD also lets cybervators monitor the citizens. There are 4 threat levels monitored by the CSD green(safe) yellow(possible threat) orange(probable threat) red(certain threat) once threat level reaches red a cybervator is teleported to the scene within seconds.
 
 There is no judge or jury and instead handled by AI[[11]](https://www.wired.com/story/can-ai-be-fair-judge-court-estonia-thinks-so/)
 
-Punishment from breaking certain rules can mean house arrest or jail time for the most severe crimes. Losing employment privileges and even losing the right to use things like items you rented or access to transportation like the train cart/railway of the network whose rules were broken[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)]. If a person raise too many orange and yellow flags they can lose access from that subnet and some times that entire network and use of its currencies. People are basically excommunicated and lose privileges and must find another network or form one with "better rules".
+Punishment from breaking certain rules can mean house arrest or jail time for the most severe crimes. Some punishment include fines or increased taxation. Losing employment privileges and even losing the right to use things like items you rented or access to transportation like the train cart/railway of the network whose rules were broken[[5]](https://www.economist.com/news/leaders/21737501-policymakers-must-apply-lessons-horseless-carriage-driverless-car-self-driving)[[6](https://www.buzzfeednews.com/article/mattstoller2/as-democracy-suffers-digital-dictators-are-seizing-power)]. If a person raise too many orange and yellow flags they can lose access from that subnet and some times that entire network and use of its currencies. People are basically excommunicated and lose privileges and must find another network or form one with "better rules".
 
 Rehabilitation for repeat offenders includes making a person disgusted by the thought of a crime they are considered susceptible to.
 
@@ -65,7 +67,7 @@ In the post-war age, tails are still removed from Cybervators but this is reserv
 
 Execution of tail removal is carried out by a guillotine-like machine
 
-Once someone is criminally prosecuted of any crime they digitally branded until they are proven innocent or until their sentencing has ended. This serves as a warning to anyone that person interacts with that they a criminal. It also deters others from committing a crime.
+Once someone is criminally prosecuted of any crime they digitally branded until they are proven innocent or until their sentencing has ended. This serves as a warning to anyone that person interacts with that they a criminal. It also deters others from committing a crime. They are placed in a database by which CSDs can read the exact crime commited and when as time passes less of the crime is revealed. When the are first let back it society this is one of the things that they must deal with. This cause them to be osctrisised as most don't  want to associate with a criminal
 
 People's fear of Eclipse and/or the Cyvolters is what made citizens more will to accept the survalince system that was put in place. Eclipse Killing people prompts the NRSA to monitor everyone rather they are in their house or in public. surveillance systems do not work during eclipses. Those who are deemed to be siding with the Cyvolters in any way will risk losing the right to be protected.
 
