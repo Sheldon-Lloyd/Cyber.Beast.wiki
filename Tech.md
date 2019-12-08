@@ -100,7 +100,7 @@ Normally sleeping activates a Cybervators tail putting them into a state of cons
 
 HyperLinking with cyber.beast gives them the ability to fight other cyber.beast as well as other hyperlinked Cybervators while in cyberspace. When hyperLinked the paired cyber.beast will act on behalf of the Cybervator doing whatever the cybervator is thinking.
 
-Battling cyber.beast in cyberspace while hyperLinked can resemble a turn-based strategy game as the Cybervators cyber.beast travel from node to node trough railspace protecting hubs from free cyber.beast this is within a hub or throughout the planet. Cybervators can use the cyber.beast they defeat or turn them into a new cyber.gems
+For a Green type controling a Cybervator battling cyber.beast in cyberspace while hyperLinked can resemble a turn-based strategy game as the Cybervators travel from node to node trough railspace protecting hubs from "free cyber.beast" this is within a hub or throughout the planet. Cybervators can use the cyber.beast they defeat or turn them into a new cyber.gems
 
 Cybervators can also use HyperLinking to relay messages between each other. Emotion Memories can more easily transverse space and time than anything else so the closer people are in relation and proximity the stronger the connection to another cybervator. This is taken advantage of in battles, which is why originally teams were composed of family members and couples until it was discovered being genetically similar to being [4th cousins was all that is needed](https://www.youtube.com/watch?v=bCIWB51zkJw). 
 
@@ -188,4 +188,4 @@ Some cybervators don't own thier own satellite. So they will rent cyber.beast fr
 ### Hyperloop
 An underground [vacuum tube train system](https://en.wikipedia.org/wiki/Hyperloop_One) that is the main source of transportation for citizens. It is connected and to and circles the [hubs](#hubs) across the globe.
 ### Teleportation
-Only Cybervators can teleport when the situation calls for it they can teleport citizens as well. They can only teleport to places that their CSD and cyber.beast is entangled with. This is why each citizen will have a CSD that is the mascot of their favorite CNS team --it allows cybervators of that team will teleport to them when they are in danger to [protect them](../socioeconomics/#law-enforcement).
+The black hole found inside of satellites is what enables quantum teleportation as a worm whole will be opened by any connected CSD. Only Cybervators can teleport when the situation calls for it they can teleport citizens as well. They can only teleport to places that their CSD and cyber.beast is entangled with. This is why each citizen will have a CSD that is the mascot of their favorite CNS team --it allows cybervators of that team will teleport to them when they are in danger to [protect them](../socioeconomics/#law-enforcement).
