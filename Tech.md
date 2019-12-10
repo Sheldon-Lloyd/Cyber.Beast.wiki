@@ -43,7 +43,10 @@ With everything being 3d print people don't buy and own items but instead rent t
 the CSD serves as a 3D printer teleporting the resource to 3D print the item they want from the hub/satellite that uses a hadron collider to convert light into the material they need to create the item. The CSD then creates the item on the spot and if it is clothes it can be printed directly on the customers body.
 
 **Teleportation:**
-Although Cyber.Beast are housed In a Hub or CSD they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area
+Although Cyber.Beast are housed In a Hub or CSD they exist in two place at once it's hub and it's satellites or its tail and its satellite and CSDs this is why it can teleport itself and items to other areas that the CSD or satellite it is connected to is in that area.
+
+**Flight:**
+Despite not having an obivious propulsion system CSDs are able to fly using a emdrive ([dark energy, dark matter](http://www.forbes.com/sites/startswithabang/2016/11/30/could-dark-matter-be-powering-the-emdrive/#354ed12e1e53), antimatter, or [magnetic fields](https://www.theatlantic.com/science/archive/2018/07/the-electric-flight-of-spiders/564437/)). It same technology they used at one point to the moon and [satellites](#satellites).
 
 **Weaponization:**
 The CSDs of cybervators have mini hadron colliders along with the 3D printer which is carried on the cybervator back when in BurstDrive turning energy into amour and elements for the cybervator. The CSD enables them to fuse with their cybervator self-docking and connecting to their back. Some cybervator like dock the CSD it with their hand after it is slammed into their chest or other body parts as it wraps around their back. 
@@ -69,9 +72,6 @@ Use Lepton or Boson(gravity) particles for varying levels of strength (mass)
 **Quantum Field [1](https://www.quora.com/What-is-quantum-field-theory/answer/Barak-Shoshany), [2](https://www.youtube.com/watch?v=at-mgqQq9Ds):**
 The field which allows a cybervator to absorb or rebound energy from an attack depending on the cybervators type/Cyber.Beast. The more dense the field the more energy that is deviated before damage is taken. Some cyberbeast require more energy to create a field. The quantum field only absorbs attacks if they are not weak against a particular element and will absorb more energy if they strong against the element
 Use Boson particles for absorbing energy (gravity) 
-
-**Flight:**
-Only people with flying cyber.beast becomes flyers. It allows them to fly their self and others between the moon, planet and [satellites](#satellites). Because of this only they can go on it uses a emdrive ([dark energy, dark matter](http://www.forbes.com/sites/startswithabang/2016/11/30/could-dark-matter-be-powering-the-emdrive/#354ed12e1e53), antimatter, or [magnetic fields](https://www.theatlantic.com/science/archive/2018/07/the-electric-flight-of-spiders/564437/)). They don’t use or need a spacesuit as being plants they can survive in space for a decent amount of time [1](https://www.newscientist.com/article/mg20927953-500-vacuum-of-space-no-match-for-the-mighty-radish/), [2](http://www.dnaindia.com/scitech/report-scientists-find-how-some-plants-can-survive-near-vacuum-conditions-1494871). Technically everyone can fly but it is such a short duration that it is considered jumping. The higher someone's flight ability the longer they can fly.
 
 ### Cyber.Fusion
 It's the fusion between a cybervator and a cyber.beast. They activate genes they already a have one of which gives them the ability to grow an armor. Humans of the Cyber Suniverse have lost their ability to grow bark. Cyber.Beast turning this gene back on Cybervator and making it stronger than was in the past. It also increases their ability to transcend time and space. So Red and Blue Cybervators can see a clearer picture of the future. Black and white Cybervators can see into the past of others. Green Cybervators can more easily read the present thoughts of others.
