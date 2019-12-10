@@ -31,6 +31,9 @@ The average height is 6'-5" for men and 6'-0" for women. The average life span i
 There are 5 races that are classified by the color of their hair, eyes, ears, and freckles if they have any. These 5 races are Red, Green, Blue, Black and White people. They each speak a different language but thanks to the [translation abilities of the CSD](../wiki/tech#primary-functions-of-the-csd) their are no language barriers.
 
 There are two classes of people. Citizens who are the majority and Cybervators who are the minority. Even though people can only become Cybervators if the are born with a tail it is not considered a race but a mutation. This mutation gives them tails and allows them to survive on solar energy alone as their body can convert photons into all that their body requires.
+
+Being plants they can survive in the vacum of space for a decent amount of time [1](https://www.newscientist.com/article/mg20927953-500-vacuum-of-space-no-match-for-the-mighty-radish/), [2](http://www.dnaindia.com/scitech/report-scientists-find-how-some-plants-can-survive-near-vacuum-conditions-1494871) so they developed spacesuit technology. 
+
 ### The Moons
 This where cybervators are taken to before they hatch and raised. This is also where they wait to be hired if they have no affiliation. It is also the base of operation for the ReNet and BluNet Networks and is where they set the rules and manage the currency.
 
